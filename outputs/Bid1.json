@@ -1,0 +1,259 @@
+{
+  "bid_id": "Bid1",
+  "fields": {
+    "Bid Number": {
+      "value": "JA-207652",
+      "sources": [
+        {
+          "file": "Student and Staff Computing Devices __SOURCING #168884__ - Bid Information - {3} _ BidNet Direct.html",
+          "page": null,
+          "quote": "Solicitation Number JA-207652",
+          "chunk_id": null
+        }
+      ],
+      "confidence": 1.0,
+      "notes": ""
+    },
+    "Title": {
+      "value": "Student and Staff Computing Devices",
+      "sources": [
+        {
+          "file": "Student and Staff Computing Devices __SOURCING #168884__ - Bid Information - {3} _ BidNet Direct.html",
+          "page": null,
+          "quote": "Title Student and Staff Computing Devices **SOURCING #168884**",
+          "chunk_id": null
+        }
+      ],
+      "confidence": 1.0,
+      "notes": ""
+    },
+    "Bid Submission Type": {
+      "value": "Electronic or Manual",
+      "sources": [
+        {
+          "file": "Addendum 1 RFP JA-207652 Student and Staff Computing Devices.pdf",
+          "page": 4,
+          "quote": "If responding electronically, a pdf version is not required. Manual responses should have direct edits on the PDF",
+          "chunk_id": null
+        }
+      ],
+      "confidence": 0.95,
+      "notes": ""
+    },
+    "contact_info": {
+      "value": "Sherri Williams (shewilli@dallasisd.org) for procurement questions; Oracle Finance Development Team (DGOracleFDTeam@dallasisd.org) for technical questions",
+      "sources": [
+        {
+          "file": "JA-207652 Student and Staff Computing Devices FINAL.pdf",
+          "page": 61,
+          "quote": "Please direct all procurement questions to Sherri Williams at shewilli@dallasisd.org.\nPlease direct all technical questions to Oracle Finance Development Team at DGOracleFDTeam@dallasisd.org.",
+          "chunk_id": null
+        }
+      ],
+      "confidence": 1.0,
+      "notes": ""
+    },
+    "company_name": {
+      "value": "Dallas Independent School District",
+      "sources": [
+        {
+          "file": "Student and Staff Computing Devices __SOURCING #168884__ - Bid Information - {3} _ BidNet Direct.html",
+          "page": null,
+          "quote": "Issuing Organization Dallas Independent School District",
+          "chunk_id": null
+        }
+      ],
+      "confidence": 1.0,
+      "notes": ""
+    },
+    "Due Date": {
+      "value": "July 9, 2024 at 2:00 PM CST",
+      "sources": [
+        {
+          "file": "Addendum 2 RFP JA-207652 Student and Staff Computing Devices.pdf",
+          "page": 1,
+          "quote": "The new due date for this RFP will be July 9, 2024 at 2:00 PM CST.",
+          "chunk_id": null
+        }
+      ],
+      "confidence": 0.99,
+      "notes": "Overridden by addendum: Addendum 2 explicitly extends the proposal due date to July 9, 2024 at 2:00 PM CST. (Prior value: 'Unspecified original due date')"
+    },
+    "Term of Bid": {
+      "value": null,
+      "sources": [],
+      "confidence": 0.0,
+      "notes": "Not found in documents"
+    },
+    "Pre Bid Meeting": {
+      "value": "06/10/2024 03:00 PM EDT",
+      "sources": [
+        {
+          "file": "Student and Staff Computing Devices __SOURCING #168884__ - Bid Information - {3} _ BidNet Direct.html",
+          "page": null,
+          "quote": "Event Type Prebid Conference Attendance N/A Event date 06/10/2024 03:00 PM EDT",
+          "chunk_id": null
+        }
+      ],
+      "confidence": 1.0,
+      "notes": ""
+    },
+    "Delivery Date": {
+      "value": null,
+      "sources": [],
+      "confidence": 0.0,
+      "notes": "Not found in documents"
+    },
+    "Payment Terms": {
+      "value": null,
+      "sources": [],
+      "confidence": 0.0,
+      "notes": "Not found in documents"
+    },
+    "Bid Bond Requirement": {
+      "value": null,
+      "sources": [],
+      "confidence": 0.0,
+      "notes": "Not found in documents"
+    },
+    "Installation": {
+      "value": "Both etching and asset tagging are required for each device",
+      "sources": [
+        {
+          "file": "Addendum 1 RFP JA-207652 Student and Staff Computing Devices.pdf",
+          "page": 3,
+          "quote": "30. SCOPE: Does Dallas ISD need to etch and asset tag each device or is it one or the other?\nAnswer:\nBoth are required.",
+          "chunk_id": null
+        }
+      ],
+      "confidence": 0.99,
+      "notes": "Overridden by addendum: Clarifies that both etching and asset tagging are mandatory requirements for each device. (Prior value: 'Unspecified whether etching, asset tagging, or both are required')"
+    },
+    "Any Additional Documentation Required": {
+      "value": "Resellers must submit a copy of all factory-authorized repair and maintenance certifications, along with demonstrated competencies and references (past projects, reference letters, project plans). Vendors must also include a detailed tracking and deployment plan, and submit Form 1295 (Certificate of Interested Parties) with the RFP response.",
+      "sources": [
+        {
+          "file": "JA-207652 Student and Staff Computing Devices FINAL.pdf",
+          "page": 3,
+          "quote": "For proposing vendors who are resellers, a copy of all factory-authorized repair and maintenance certifications must be submitted with each proposal. Vendors must provide demonstrated competencies and references in delivering the magnitude of devices listed on the price sheet. This supporting documentation may include details of past projects, statements in reference letters, and/or project plans.",
+          "chunk_id": null
+        },
+        {
+          "file": "JA-207652 Student and Staff Computing Devices FINAL.pdf",
+          "page": 3,
+          "quote": "Each submission must include a detailed plan as to how the vendor will track all shipped products and provide deployment services.",
+          "chunk_id": null
+        },
+        {
+          "file": "Addendum 1 RFP JA-207652 Student and Staff Computing Devices.pdf",
+          "page": 4,
+          "quote": "The Form 1295 should be submitted with the RFP response.",
+          "chunk_id": null
+        }
+      ],
+      "confidence": 0.95,
+      "notes": ""
+    },
+    "MFG for Registration": {
+      "value": null,
+      "sources": [],
+      "confidence": 0.0,
+      "notes": "Not found in documents"
+    },
+    "Contract or Cooperative to use": {
+      "value": "Central Texas Purchasing Alliance (CTPA)",
+      "sources": [
+        {
+          "file": "JA-207652 Student and Staff Computing Devices FINAL.pdf",
+          "page": 20,
+          "quote": "Dallas ISD is a member of the Central Texas Purchasing Alliance (CTPA), an alliance of school districts in the central Texas area that share information, services, and contractual opportunities.",
+          "chunk_id": null
+        }
+      ],
+      "confidence": 0.95,
+      "notes": ""
+    },
+    "Model_no": {
+      "value": null,
+      "sources": [],
+      "confidence": 0.0,
+      "notes": "Not found in documents"
+    },
+    "Part_no": {
+      "value": null,
+      "sources": [],
+      "confidence": 0.0,
+      "notes": "Not found in documents"
+    },
+    "Product": {
+      "value": "Student and Staff Computing Devices",
+      "sources": [
+        {
+          "file": "JA-207652 Student and Staff Computing Devices FINAL.pdf",
+          "page": 36,
+          "quote": "Request For Proposal 168884  JA-207652 Student and Staff Computing Devices",
+          "chunk_id": null
+        }
+      ],
+      "confidence": 1.0,
+      "notes": ""
+    },
+    "Bid Summary": {
+      "value": "Request For Proposal 168884 for Student and Staff Computing Devices issued by Dallas ISD.",
+      "sources": [
+        {
+          "file": "JA-207652 Student and Staff Computing Devices FINAL.pdf",
+          "page": 36,
+          "quote": "Request For Proposal 168884  JA-207652 Student and Staff Computing Devices\nDallas ISD rev 2.0",
+          "chunk_id": null
+        }
+      ],
+      "confidence": 0.95,
+      "notes": ""
+    },
+    "Product Specification": {
+      "value": "All warranty options must be official manufacturer warranties",
+      "sources": [
+        {
+          "file": "Addendum 1 RFP JA-207652 Student and Staff Computing Devices.pdf",
+          "page": 3,
+          "quote": "28. In the RFP \u201cScope and Specifications of the Proposal\u201d section, can you please verify that all warranty options need to be official manufacturer warranties?\nAnswer:\nYes.",
+          "chunk_id": null
+        }
+      ],
+      "confidence": 0.99,
+      "notes": "Overridden by addendum: Clarifies that all warranty options submitted must be official manufacturer warranties. (Prior value: 'Unspecified requirement regarding manufacturer warranty type')"
+    }
+  },
+  "addendum_changes": [
+    {
+      "field_name": "Due Date",
+      "original_value": "Unspecified original due date",
+      "new_value": "July 9, 2024 at 2:00 PM CST",
+      "source_file": "Addendum 2 RFP JA-207652 Student and Staff Computing Devices.pdf",
+      "source_page": 1,
+      "reason": "Addendum 2 explicitly extends the proposal due date to July 9, 2024 at 2:00 PM CST."
+    },
+    {
+      "field_name": "Product Specification",
+      "original_value": "Unspecified requirement regarding manufacturer warranty type",
+      "new_value": "All warranty options must be official manufacturer warranties",
+      "source_file": "Addendum 1 RFP JA-207652 Student and Staff Computing Devices.pdf",
+      "source_page": 3,
+      "reason": "Clarifies that all warranty options submitted must be official manufacturer warranties."
+    },
+    {
+      "field_name": "Installation",
+      "original_value": "Unspecified whether etching, asset tagging, or both are required",
+      "new_value": "Both etching and asset tagging are required for each device",
+      "source_file": "Addendum 1 RFP JA-207652 Student and Staff Computing Devices.pdf",
+      "source_page": 3,
+      "reason": "Clarifies that both etching and asset tagging are mandatory requirements for each device."
+    }
+  ],
+  "validation": {
+    "passed": 20,
+    "failed": 0,
+    "not_found": 7
+  }
+}

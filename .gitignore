@@ -1,0 +1,11 @@
+data/
+.venv/
+.agents/
+ANTIGRAVITY_RFP_INTELLIGENCE_BUILD_PLAN.md
+venv/
+docs/
+*__pycache__
+.pytest_cache
+.env
+.vscode
+AGENTS.md

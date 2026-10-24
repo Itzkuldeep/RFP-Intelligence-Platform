@@ -1,0 +1,205 @@
+{
+  "bid_id": "Bid3_Test",
+  "fields": {
+    "Bid Number": {
+      "status": "value_match",
+      "generated_value": "SYN-HV-NET-2026-031",
+      "missing_terms": [],
+      "citation_file_match": true,
+      "citation_page_match": true,
+      "citation_quotes_verified": true
+    },
+    "Title": {
+      "status": "value_match",
+      "generated_value": "Office Network Switching and Wireless Refresh",
+      "missing_terms": [],
+      "citation_file_match": true,
+      "citation_page_match": true,
+      "citation_quotes_verified": true
+    },
+    "Due Date": {
+      "status": "value_match",
+      "generated_value": "October 22, 2026 at 2:00 PM Eastern Time",
+      "missing_terms": [],
+      "citation_file_match": true,
+      "citation_page_match": true,
+      "citation_quotes_verified": true
+    },
+    "Bid Submission Type": {
+      "status": "value_match",
+      "generated_value": "Electronic submission through the HVRSA eBid Portal only (https://ebid.example.org/hvrsa); email, fax, mail, courier and hand delivery are not accepted",
+      "missing_terms": [],
+      "citation_file_match": true,
+      "citation_page_match": true,
+      "citation_quotes_verified": true
+    },
+    "Term of Bid": {
+      "status": "value_match",
+      "generated_value": "Initial term of three (3) years from award with two (2) optional one-year renewals; maximum five (5) years",
+      "missing_terms": [],
+      "citation_file_match": true,
+      "citation_page_match": true,
+      "citation_quotes_verified": true
+    },
+    "Pre Bid Meeting": {
+      "status": "value_match",
+      "generated_value": "Non-mandatory pre-proposal conference on September 22, 2026 at 10:00 AM Eastern Time, Conference Room B, HVRSA Operations Center (virtual option available); attendance strongly recommended but not mandatory",
+      "missing_terms": [],
+      "citation_file_match": true,
+      "citation_page_match": true,
+      "citation_quotes_verified": true
+    },
+    "Installation": {
+      "status": "value_match",
+      "generated_value": "Required: rack/mount switches, mount access points, connect and label patch cables, apply configuration templates and acceptance-test each of 14 sites; complete within 120 calendar days after NTP; work at occupied sites only 7:00 PM-5:00 AM ET weekdays or any time on weekends",
+      "missing_terms": [],
+      "citation_file_match": true,
+      "citation_page_match": true,
+      "citation_quotes_verified": true
+    },
+    "Bid Bond Requirement": {
+      "status": "value_match",
+      "generated_value": "Not required (no bid bond or other bid security); the awarded contractor must furnish a performance bond of 100% of the installation services value within 10 business days after award",
+      "missing_terms": [],
+      "citation_file_match": true,
+      "citation_page_match": true,
+      "citation_quotes_verified": true
+    },
+    "Delivery Date": {
+      "status": "missed_value",
+      "generated_value": null,
+      "missing_terms": [
+        [
+          "60",
+          "sixty"
+        ],
+        [
+          "Notice to Proceed",
+          "NTP"
+        ]
+      ],
+      "citation_file_match": null,
+      "citation_page_match": null,
+      "citation_quotes_verified": null
+    },
+    "Payment Terms": {
+      "status": "value_match",
+      "generated_value": "Net 30 days after receipt of a correct, undisputed invoice and acceptance; separate equipment and installation invoices; 10% retainage on installation invoices released at final acceptance",
+      "missing_terms": [],
+      "citation_file_match": true,
+      "citation_page_match": true,
+      "citation_quotes_verified": true
+    },
+    "Any Additional Documentation Required": {
+      "status": "value_match",
+      "generated_value": "Mandatory: signed Proposal Form (Att. A), Price Schedule (Att. B), notarized Non-Collusion Affidavit (Att. C), Manufacturer Authorization Letter, IRS Form W-9, certificate of insurance (CGL >= $1,000,000 per occurrence), three customer references. Optional (not mandatory): sustainability/e-waste recycling plan; sample configuration files",
+      "missing_terms": [],
+      "citation_file_match": true,
+      "citation_page_match": true,
+      "citation_quotes_verified": true
+    },
+    "MFG for Registration": {
+      "status": "value_match",
+      "generated_value": "Veltrix Networks (fictional): proposer must be an authorized Veltrix reseller at Gold partner level or higher and submit a Manufacturer Authorization Letter on Veltrix letterhead dated within 90 days before the due date, referencing the RFP; distributor letters not accepted",
+      "missing_terms": [],
+      "citation_file_match": true,
+      "citation_page_match": true,
+      "citation_quotes_verified": true
+    },
+    "Contract or Cooperative to use": {
+      "status": "correct_null",
+      "generated_value": null,
+      "missing_terms": [],
+      "citation_file_match": null,
+      "citation_page_match": null,
+      "citation_quotes_verified": null
+    },
+    "Model_no": {
+      "status": "value_match",
+      "generated_value": "Veltrix VX-2400-48P, VX-2400-48T, VX-2400-24P, VX-AP650, VX-AP650-OD, VX-SFP10G-SR",
+      "missing_terms": [],
+      "citation_file_match": true,
+      "citation_page_match": true,
+      "citation_quotes_verified": true
+    },
+    "Part_no": {
+      "status": "value_match",
+      "generated_value": "VX-2400-48P-NA, VX-2400-48T-NA, VX-2400-24P-NA, VX-AP650-US, VX-AP650-OD-US, VX-SFP10G-SR",
+      "missing_terms": [],
+      "citation_file_match": true,
+      "citation_page_match": true,
+      "citation_quotes_verified": true
+    },
+    "Product": {
+      "status": "value_match",
+      "generated_value": "36 x VX-2400-48P 48-port PoE+ switches; 6 x VX-2400-48T 48-port non-PoE switches; 10 x VX-2400-24P 24-port PoE+ switches; 180 x VX-AP650 indoor Wi-Fi 6E APs; 12 x VX-AP650-OD outdoor APs; 104 x VX-SFP10G-SR transceivers",
+      "missing_terms": [],
+      "citation_file_match": true,
+      "citation_page_match": true,
+      "citation_quotes_verified": true
+    },
+    "contact_info": {
+      "status": "value_match",
+      "generated_value": "Jordan Ellery (fictional), Senior Procurement Officer, (555) 010-3141, jordan.ellery@hvrsa.example.org, 400 Larkspur Way, Suite 210, Harrowgate Valley, EX 00031",
+      "missing_terms": [],
+      "citation_file_match": true,
+      "citation_page_match": true,
+      "citation_quotes_verified": true
+    },
+    "company_name": {
+      "status": "value_match",
+      "generated_value": "Harrowgate Valley Regional Services Authority (HVRSA) (fictional)",
+      "missing_terms": [],
+      "citation_file_match": true,
+      "citation_page_match": true,
+      "citation_quotes_verified": true
+    },
+    "Bid Summary": {
+      "status": "missed_value",
+      "generated_value": null,
+      "missing_terms": [
+        [
+          "switch"
+        ],
+        [
+          "access point",
+          "wireless",
+          "Wi-Fi"
+        ]
+      ],
+      "citation_file_match": null,
+      "citation_page_match": null,
+      "citation_quotes_verified": null
+    },
+    "Product Specification": {
+      "status": "value_match",
+      "generated_value": "VX-2400-48P: 48 x 1GbE PoE+ (802.3at), 4 x 10G SFP+, 740 W PoE budget, 1U, dual PSUs; VX-2400-48T: non-PoE (0 W); VX-2400-24P: 24-port PoE+, 370 W; VX-AP650: tri-band Wi-Fi 6E (802.11ax) 2x2, 2.5GBASE-T uplink, PoE+ max 25.5 W; VX-AP650-OD: IP67, 802.3bt, max 38 W; VX-SFP10G-SR: 10GBASE-SR 850 nm",
+      "missing_terms": [],
+      "citation_file_match": true,
+      "citation_page_match": true,
+      "citation_quotes_verified": true
+    }
+  },
+  "addendum_changes": [
+    {
+      "field_name": "Due Date",
+      "matched": true,
+      "original_value_ok": true,
+      "source_file_ok": true,
+      "source_page_ok": true
+    }
+  ],
+  "spurious_addendum_changes": [],
+  "summary": {
+    "fields_total": 20,
+    "value_match": 17,
+    "correct_null": 1,
+    "value_mismatch": 0,
+    "missed_value": 2,
+    "hallucinated_value": 0,
+    "field_accuracy": 0.9,
+    "addendum_changes_matched": 1,
+    "addendum_changes_expected": 1,
+    "spurious_addendum_changes": 0
+  }
+}

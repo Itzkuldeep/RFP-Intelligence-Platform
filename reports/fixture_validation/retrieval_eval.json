@@ -1,0 +1,931 @@
+{
+  "summary": {
+    "questions": 21,
+    "mean_evidence_coverage": 0.9444,
+    "full_coverage": 16,
+    "graded": 18,
+    "questions_with_leakage": 0
+  },
+  "rows": [
+    {
+      "id": "QA-B3-01",
+      "covered": [
+        "B3-E01"
+      ],
+      "missing": [],
+      "rate": 1.0,
+      "leaked_bids": [],
+      "retrieved": [
+        [
+          "SYN-HV-NET-2026-031_RFP_Base_Solicitation.pdf",
+          1
+        ],
+        [
+          "SYN-HV-NET-2026-031_RFP_Base_Solicitation.pdf",
+          2
+        ],
+        [
+          "SYN-HV-NET-2026-031_Bid_Information.html",
+          "Office Network Switching and Wireless Refresh - Bid Information"
+        ],
+        [
+          "SYN-HV-NET-2026-031_Bid_Information.html",
+          "Basic Information"
+        ],
+        [
+          "SYN-HV-NET-2026-031_Addendum_1.pdf",
+          1
+        ],
+        [
+          "SYN-HV-NET-2026-031_RFP_Base_Solicitation.pdf",
+          6
+        ],
+        [
+          "SYN-HV-NET-2026-031_Technical_Specifications.pdf",
+          4
+        ],
+        [
+          "SYN-HV-NET-2026-031_Addendum_1.pdf",
+          2
+        ]
+      ]
+    },
+    {
+      "id": "QA-B3-02",
+      "covered": [
+        "B3-E04",
+        "B3-E07"
+      ],
+      "missing": [],
+      "rate": 1.0,
+      "leaked_bids": [],
+      "retrieved": [
+        [
+          "SYN-HV-NET-2026-031_Addendum_1.pdf",
+          1
+        ],
+        [
+          "SYN-HV-NET-2026-031_Addendum_1.pdf",
+          2
+        ],
+        [
+          "SYN-HV-NET-2026-031_RFP_Base_Solicitation.pdf",
+          2
+        ],
+        [
+          "SYN-HV-NET-2026-031_Bid_Information.html",
+          "Key Dates"
+        ],
+        [
+          "SYN-HV-NET-2026-031_RFP_Base_Solicitation.pdf",
+          1
+        ],
+        [
+          "SYN-HV-NET-2026-031_Bid_Information.html",
+          "Documents"
+        ],
+        [
+          "SYN-HV-NET-2026-031_RFP_Base_Solicitation.pdf",
+          5
+        ],
+        [
+          "SYN-HV-NET-2026-031_RFP_Base_Solicitation.pdf",
+          6
+        ]
+      ]
+    },
+    {
+      "id": "QA-B3-03",
+      "covered": [
+        "B3-E07"
+      ],
+      "missing": [],
+      "rate": 1.0,
+      "leaked_bids": [],
+      "retrieved": [
+        [
+          "SYN-HV-NET-2026-031_Addendum_1.pdf",
+          1
+        ],
+        [
+          "SYN-HV-NET-2026-031_Addendum_1.pdf",
+          2
+        ],
+        [
+          "SYN-HV-NET-2026-031_Bid_Information.html",
+          "Key Dates"
+        ],
+        [
+          "SYN-HV-NET-2026-031_RFP_Base_Solicitation.pdf",
+          2
+        ],
+        [
+          "SYN-HV-NET-2026-031_RFP_Base_Solicitation.pdf",
+          1
+        ],
+        [
+          "SYN-HV-NET-2026-031_RFP_Base_Solicitation.pdf",
+          5
+        ],
+        [
+          "SYN-HV-NET-2026-031_Bid_Information.html",
+          "Documents"
+        ],
+        [
+          "SYN-HV-NET-2026-031_Bid_Information.html",
+          "Office Network Switching and Wireless Refresh - Bid Information"
+        ]
+      ]
+    },
+    {
+      "id": "QA-B3-04",
+      "covered": [
+        "B3-E30",
+        "B3-E31"
+      ],
+      "missing": [],
+      "rate": 1.0,
+      "leaked_bids": [],
+      "retrieved": [
+        [
+          "SYN-HV-NET-2026-031_Technical_Specifications.pdf",
+          1
+        ],
+        [
+          "SYN-HV-NET-2026-031_RFP_Base_Solicitation.pdf",
+          3
+        ],
+        [
+          "SYN-HV-NET-2026-031_Addendum_1.pdf",
+          2
+        ],
+        [
+          "SYN-HV-NET-2026-031_Technical_Specifications.pdf",
+          2
+        ],
+        [
+          "SYN-HV-NET-2026-031_Technical_Specifications.pdf",
+          3
+        ],
+        [
+          "SYN-HV-NET-2026-031_Technical_Specifications.pdf",
+          4
+        ],
+        [
+          "SYN-HV-NET-2026-031_RFP_Base_Solicitation.pdf",
+          5
+        ],
+        [
+          "SYN-HV-NET-2026-031_Bid_Information.html",
+          "Office Network Switching and Wireless Refresh - Bid Information"
+        ]
+      ]
+    },
+    {
+      "id": "QA-B3-05",
+      "covered": [
+        "B3-E14"
+      ],
+      "missing": [
+        "B3-E17",
+        "B3-E12"
+      ],
+      "rate": 0.3333,
+      "leaked_bids": [],
+      "retrieved": [
+        [
+          "SYN-HV-NET-2026-031_Addendum_1.pdf",
+          2
+        ],
+        [
+          "SYN-HV-NET-2026-031_Addendum_1.pdf",
+          1
+        ],
+        [
+          "SYN-HV-NET-2026-031_RFP_Base_Solicitation.pdf",
+          2
+        ],
+        [
+          "SYN-HV-NET-2026-031_RFP_Base_Solicitation.pdf",
+          1
+        ],
+        [
+          "SYN-HV-NET-2026-031_RFP_Base_Solicitation.pdf",
+          4
+        ],
+        [
+          "SYN-HV-NET-2026-031_Bid_Information.html",
+          "Key Dates"
+        ],
+        [
+          "SYN-HV-NET-2026-031_Bid_Information.html",
+          "Documents"
+        ],
+        [
+          "SYN-HV-NET-2026-031_Technical_Specifications.pdf",
+          4
+        ]
+      ]
+    },
+    {
+      "id": "QA-B3-06",
+      "covered": [
+        "B3-E37",
+        "B3-E38",
+        "B3-E39"
+      ],
+      "missing": [],
+      "rate": 1.0,
+      "leaked_bids": [],
+      "retrieved": [
+        [
+          "SYN-HV-NET-2026-031_Technical_Specifications.pdf",
+          3
+        ],
+        [
+          "SYN-HV-NET-2026-031_RFP_Base_Solicitation.pdf",
+          4
+        ],
+        [
+          "SYN-HV-NET-2026-031_RFP_Base_Solicitation.pdf",
+          3
+        ],
+        [
+          "SYN-HV-NET-2026-031_Technical_Specifications.pdf",
+          4
+        ],
+        [
+          "SYN-HV-NET-2026-031_RFP_Base_Solicitation.pdf",
+          5
+        ],
+        [
+          "SYN-HV-NET-2026-031_Technical_Specifications.pdf",
+          1
+        ],
+        [
+          "SYN-HV-NET-2026-031_RFP_Base_Solicitation.pdf",
+          1
+        ],
+        [
+          "SYN-HV-NET-2026-031_Addendum_1.pdf",
+          2
+        ]
+      ]
+    },
+    {
+      "id": "QA-B3-07",
+      "covered": [
+        "B3-E15",
+        "B3-E16"
+      ],
+      "missing": [],
+      "rate": 1.0,
+      "leaked_bids": [],
+      "retrieved": [
+        [
+          "SYN-HV-NET-2026-031_Addendum_1.pdf",
+          2
+        ],
+        [
+          "SYN-HV-NET-2026-031_RFP_Base_Solicitation.pdf",
+          2
+        ],
+        [
+          "SYN-HV-NET-2026-031_RFP_Base_Solicitation.pdf",
+          6
+        ],
+        [
+          "SYN-HV-NET-2026-031_Technical_Specifications.pdf",
+          4
+        ],
+        [
+          "SYN-HV-NET-2026-031_RFP_Base_Solicitation.pdf",
+          4
+        ],
+        [
+          "SYN-HV-NET-2026-031_RFP_Base_Solicitation.pdf",
+          5
+        ],
+        [
+          "SYN-HV-NET-2026-031_Addendum_1.pdf",
+          1
+        ],
+        [
+          "SYN-HV-NET-2026-031_Bid_Information.html",
+          "Office Network Switching and Wireless Refresh - Bid Information"
+        ]
+      ]
+    },
+    {
+      "id": "QA-B3-08",
+      "covered": [
+        "B3-E10",
+        "B3-E11"
+      ],
+      "missing": [],
+      "rate": 1.0,
+      "leaked_bids": [],
+      "retrieved": [
+        [
+          "SYN-HV-NET-2026-031_RFP_Base_Solicitation.pdf",
+          2
+        ],
+        [
+          "SYN-HV-NET-2026-031_Addendum_1.pdf",
+          2
+        ],
+        [
+          "SYN-HV-NET-2026-031_Bid_Information.html",
+          "Key Dates"
+        ],
+        [
+          "SYN-HV-NET-2026-031_RFP_Base_Solicitation.pdf",
+          1
+        ],
+        [
+          "SYN-HV-NET-2026-031_Addendum_1.pdf",
+          1
+        ],
+        [
+          "SYN-HV-NET-2026-031_RFP_Base_Solicitation.pdf",
+          5
+        ],
+        [
+          "SYN-HV-NET-2026-031_Technical_Specifications.pdf",
+          4
+        ],
+        [
+          "SYN-HV-NET-2026-031_RFP_Base_Solicitation.pdf",
+          6
+        ]
+      ]
+    },
+    {
+      "id": "QA-B3-09",
+      "covered": [
+        "B3-E24",
+        "B3-E25"
+      ],
+      "missing": [],
+      "rate": 1.0,
+      "leaked_bids": [],
+      "retrieved": [
+        [
+          "SYN-HV-NET-2026-031_RFP_Base_Solicitation.pdf",
+          5
+        ],
+        [
+          "SYN-HV-NET-2026-031_Addendum_1.pdf",
+          2
+        ],
+        [
+          "SYN-HV-NET-2026-031_RFP_Base_Solicitation.pdf",
+          2
+        ],
+        [
+          "SYN-HV-NET-2026-031_Addendum_1.pdf",
+          1
+        ],
+        [
+          "SYN-HV-NET-2026-031_Technical_Specifications.pdf",
+          3
+        ],
+        [
+          "SYN-HV-NET-2026-031_RFP_Base_Solicitation.pdf",
+          4
+        ],
+        [
+          "SYN-HV-NET-2026-031_RFP_Base_Solicitation.pdf",
+          6
+        ],
+        [
+          "SYN-HV-NET-2026-031_Technical_Specifications.pdf",
+          4
+        ]
+      ]
+    },
+    {
+      "id": "QA-B3-10",
+      "covered": [],
+      "missing": [],
+      "rate": 1.0,
+      "leaked_bids": [],
+      "retrieved": [
+        [
+          "SYN-HV-NET-2026-031_RFP_Base_Solicitation.pdf",
+          5
+        ],
+        [
+          "SYN-HV-NET-2026-031_RFP_Base_Solicitation.pdf",
+          4
+        ],
+        [
+          "SYN-HV-NET-2026-031_Technical_Specifications.pdf",
+          3
+        ],
+        [
+          "SYN-HV-NET-2026-031_Technical_Specifications.pdf",
+          1
+        ],
+        [
+          "SYN-HV-NET-2026-031_Addendum_1.pdf",
+          2
+        ],
+        [
+          "SYN-HV-NET-2026-031_Bid_Information.html",
+          "Documents"
+        ],
+        [
+          "SYN-HV-NET-2026-031_Bid_Information.html",
+          "Office Network Switching and Wireless Refresh - Bid Information"
+        ],
+        [
+          "SYN-HV-NET-2026-031_RFP_Base_Solicitation.pdf",
+          1
+        ]
+      ]
+    },
+    {
+      "id": "QA-B3-11",
+      "covered": [],
+      "missing": [],
+      "rate": 1.0,
+      "leaked_bids": [],
+      "retrieved": [
+        [
+          "SYN-HV-NET-2026-031_Addendum_1.pdf",
+          2
+        ],
+        [
+          "SYN-HV-NET-2026-031_RFP_Base_Solicitation.pdf",
+          6
+        ],
+        [
+          "SYN-HV-NET-2026-031_RFP_Base_Solicitation.pdf",
+          1
+        ],
+        [
+          "SYN-HV-NET-2026-031_Bid_Information.html",
+          "Office Network Switching and Wireless Refresh - Bid Information"
+        ],
+        [
+          "SYN-HV-NET-2026-031_RFP_Base_Solicitation.pdf",
+          2
+        ],
+        [
+          "SYN-HV-NET-2026-031_Addendum_1.pdf",
+          1
+        ],
+        [
+          "SYN-HV-NET-2026-031_RFP_Base_Solicitation.pdf",
+          5
+        ],
+        [
+          "SYN-HV-NET-2026-031_Bid_Information.html",
+          "Documents"
+        ]
+      ]
+    },
+    {
+      "id": "QA-B4-01",
+      "covered": [
+        "B4-E03",
+        "B4-E06"
+      ],
+      "missing": [
+        "B4-E01"
+      ],
+      "rate": 0.6667,
+      "leaked_bids": [],
+      "retrieved": [
+        [
+          "SYN-MLPHL-26-0088_Addendum_No_1.pdf",
+          1
+        ],
+        [
+          "SYN-MLPHL-26-0088_Request_for_Quotation.pdf",
+          2
+        ],
+        [
+          "SYN-MLPHL-26-0088_Attachment_3_Vendor_Affidavits.pdf",
+          2
+        ],
+        [
+          "SYN-MLPHL-26-0088_Procurement_Notice.html",
+          "Notice History"
+        ],
+        [
+          "SYN-MLPHL-26-0088_Attachment_3_Vendor_Affidavits.pdf",
+          1
+        ],
+        [
+          "SYN-MLPHL-26-0088_Addendum_No_2.pdf",
+          2
+        ],
+        [
+          "SYN-MLPHL-26-0088_Attachment_2_Pricing_Schedule.pdf",
+          2
+        ],
+        [
+          "SYN-MLPHL-26-0088_Addendum_No_2.pdf",
+          1
+        ]
+      ]
+    },
+    {
+      "id": "QA-B4-02",
+      "covered": [
+        "B4-E25",
+        "B4-E29",
+        "B4-E32",
+        "B4-E34"
+      ],
+      "missing": [],
+      "rate": 1.0,
+      "leaked_bids": [],
+      "retrieved": [
+        [
+          "SYN-MLPHL-26-0088_Addendum_No_2.pdf",
+          1
+        ],
+        [
+          "SYN-MLPHL-26-0088_Addendum_No_2.pdf",
+          2
+        ],
+        [
+          "SYN-MLPHL-26-0088_Addendum_No_1.pdf",
+          1
+        ],
+        [
+          "SYN-MLPHL-26-0088_Procurement_Notice.html",
+          "Notice History"
+        ],
+        [
+          "SYN-MLPHL-26-0088_Attachment_2_Pricing_Schedule.pdf",
+          1
+        ],
+        [
+          "SYN-MLPHL-26-0088_Attachment_1_Workstation_Spec_Sheet.pdf",
+          1
+        ],
+        [
+          "SYN-MLPHL-26-0088_Request_for_Quotation.pdf",
+          3
+        ],
+        [
+          "SYN-MLPHL-26-0088_Attachment_1_Workstation_Spec_Sheet.pdf",
+          2
+        ]
+      ]
+    },
+    {
+      "id": "QA-B4-03",
+      "covered": [
+        "B4-E16",
+        "B4-E17",
+        "B4-E18",
+        "B4-E19"
+      ],
+      "missing": [],
+      "rate": 1.0,
+      "leaked_bids": [],
+      "retrieved": [
+        [
+          "SYN-MLPHL-26-0088_Attachment_3_Vendor_Affidavits.pdf",
+          1
+        ],
+        [
+          "SYN-MLPHL-26-0088_Addendum_No_1.pdf",
+          1
+        ],
+        [
+          "SYN-MLPHL-26-0088_Attachment_3_Vendor_Affidavits.pdf",
+          2
+        ],
+        [
+          "SYN-MLPHL-26-0088_Request_for_Quotation.pdf",
+          5
+        ],
+        [
+          "SYN-MLPHL-26-0088_Request_for_Quotation.pdf",
+          3
+        ],
+        [
+          "SYN-MLPHL-26-0088_Attachment_2_Pricing_Schedule.pdf",
+          2
+        ],
+        [
+          "SYN-MLPHL-26-0088_Request_for_Quotation.pdf",
+          4
+        ],
+        [
+          "SYN-MLPHL-26-0088_Attachment_2_Pricing_Schedule.pdf",
+          1
+        ]
+      ]
+    },
+    {
+      "id": "QA-B4-04",
+      "covered": [
+        "B4-E27"
+      ],
+      "missing": [],
+      "rate": 1.0,
+      "leaked_bids": [],
+      "retrieved": [
+        [
+          "SYN-MLPHL-26-0088_Request_for_Quotation.pdf",
+          3
+        ],
+        [
+          "SYN-MLPHL-26-0088_Addendum_No_1.pdf",
+          1
+        ],
+        [
+          "SYN-MLPHL-26-0088_Addendum_No_2.pdf",
+          2
+        ],
+        [
+          "SYN-MLPHL-26-0088_Request_for_Quotation.pdf",
+          2
+        ],
+        [
+          "SYN-MLPHL-26-0088_Attachment_2_Pricing_Schedule.pdf",
+          1
+        ],
+        [
+          "SYN-MLPHL-26-0088_Attachment_1_Workstation_Spec_Sheet.pdf",
+          3
+        ],
+        [
+          "SYN-MLPHL-26-0088_Request_for_Quotation.pdf",
+          5
+        ],
+        [
+          "SYN-MLPHL-26-0088_Attachment_3_Vendor_Affidavits.pdf",
+          1
+        ]
+      ]
+    },
+    {
+      "id": "QA-B4-05",
+      "covered": [
+        "B4-E14",
+        "B4-E15"
+      ],
+      "missing": [],
+      "rate": 1.0,
+      "leaked_bids": [],
+      "retrieved": [
+        [
+          "SYN-MLPHL-26-0088_Request_for_Quotation.pdf",
+          5
+        ],
+        [
+          "SYN-MLPHL-26-0088_Request_for_Quotation.pdf",
+          2
+        ],
+        [
+          "SYN-MLPHL-26-0088_Attachment_2_Pricing_Schedule.pdf",
+          1
+        ],
+        [
+          "SYN-MLPHL-26-0088_Attachment_3_Vendor_Affidavits.pdf",
+          1
+        ],
+        [
+          "SYN-MLPHL-26-0088_Attachment_2_Pricing_Schedule.pdf",
+          2
+        ],
+        [
+          "SYN-MLPHL-26-0088_Procurement_Notice.html",
+          "Procurement Notice: SYN-MLPHL-26-0088"
+        ],
+        [
+          "SYN-MLPHL-26-0088_Attachment_3_Vendor_Affidavits.pdf",
+          2
+        ],
+        [
+          "SYN-MLPHL-26-0088_Addendum_No_1.pdf",
+          1
+        ]
+      ]
+    },
+    {
+      "id": "QA-B4-06",
+      "covered": [
+        "B4-E09"
+      ],
+      "missing": [],
+      "rate": 1.0,
+      "leaked_bids": [],
+      "retrieved": [
+        [
+          "SYN-MLPHL-26-0088_Addendum_No_1.pdf",
+          1
+        ],
+        [
+          "SYN-MLPHL-26-0088_Attachment_3_Vendor_Affidavits.pdf",
+          1
+        ],
+        [
+          "SYN-MLPHL-26-0088_Request_for_Quotation.pdf",
+          2
+        ],
+        [
+          "SYN-MLPHL-26-0088_Request_for_Quotation.pdf",
+          5
+        ],
+        [
+          "SYN-MLPHL-26-0088_Attachment_2_Pricing_Schedule.pdf",
+          1
+        ],
+        [
+          "SYN-MLPHL-26-0088_Attachment_3_Vendor_Affidavits.pdf",
+          2
+        ],
+        [
+          "SYN-MLPHL-26-0088_Addendum_No_2.pdf",
+          1
+        ],
+        [
+          "SYN-MLPHL-26-0088_Procurement_Notice.html",
+          "Procurement Notice: SYN-MLPHL-26-0088"
+        ]
+      ]
+    },
+    {
+      "id": "QA-B4-07",
+      "covered": [
+        "B4-E30",
+        "B4-E40"
+      ],
+      "missing": [],
+      "rate": 1.0,
+      "leaked_bids": [],
+      "retrieved": [
+        [
+          "SYN-MLPHL-26-0088_Attachment_1_Workstation_Spec_Sheet.pdf",
+          2
+        ],
+        [
+          "SYN-MLPHL-26-0088_Addendum_No_2.pdf",
+          1
+        ],
+        [
+          "SYN-MLPHL-26-0088_Request_for_Quotation.pdf",
+          3
+        ],
+        [
+          "SYN-MLPHL-26-0088_Attachment_3_Vendor_Affidavits.pdf",
+          1
+        ],
+        [
+          "SYN-MLPHL-26-0088_Addendum_No_1.pdf",
+          1
+        ],
+        [
+          "SYN-MLPHL-26-0088_Procurement_Notice.html",
+          "Procurement Notice: SYN-MLPHL-26-0088"
+        ],
+        [
+          "SYN-MLPHL-26-0088_Request_for_Quotation.pdf",
+          1
+        ],
+        [
+          "SYN-MLPHL-26-0088_Procurement_Notice.html",
+          "Solicitation Summary"
+        ]
+      ]
+    },
+    {
+      "id": "QA-B4-08",
+      "covered": [],
+      "missing": [],
+      "rate": 1.0,
+      "leaked_bids": [],
+      "retrieved": [
+        [
+          "SYN-MLPHL-26-0088_Addendum_No_1.pdf",
+          1
+        ],
+        [
+          "SYN-MLPHL-26-0088_Procurement_Notice.html",
+          "Procurement Notice: SYN-MLPHL-26-0088"
+        ],
+        [
+          "SYN-MLPHL-26-0088_Attachment_3_Vendor_Affidavits.pdf",
+          1
+        ],
+        [
+          "SYN-MLPHL-26-0088_Request_for_Quotation.pdf",
+          2
+        ],
+        [
+          "SYN-MLPHL-26-0088_Request_for_Quotation.pdf",
+          1
+        ],
+        [
+          "SYN-MLPHL-26-0088_Attachment_3_Vendor_Affidavits.pdf",
+          2
+        ],
+        [
+          "SYN-MLPHL-26-0088_Attachment_2_Pricing_Schedule.pdf",
+          1
+        ],
+        [
+          "SYN-MLPHL-26-0088_Addendum_No_2.pdf",
+          1
+        ]
+      ]
+    },
+    {
+      "id": "QA-X-01",
+      "covered": [
+        "B3-E37",
+        "B4-E42"
+      ],
+      "missing": [],
+      "rate": 1.0,
+      "leaked_bids": [],
+      "retrieved": [
+        [
+          "SYN-HV-NET-2026-031_RFP_Base_Solicitation.pdf",
+          4
+        ],
+        [
+          "SYN-HV-NET-2026-031_Technical_Specifications.pdf",
+          3
+        ],
+        [
+          "SYN-MLPHL-26-0088_Request_for_Quotation.pdf",
+          4
+        ],
+        [
+          "SYN-MLPHL-26-0088_Attachment_2_Pricing_Schedule.pdf",
+          1
+        ],
+        [
+          "SYN-HV-NET-2026-031_Addendum_1.pdf",
+          1
+        ],
+        [
+          "SYN-MLPHL-26-0088_Request_for_Quotation.pdf",
+          2
+        ],
+        [
+          "SYN-HV-NET-2026-031_RFP_Base_Solicitation.pdf",
+          6
+        ],
+        [
+          "SYN-HV-NET-2026-031_Technical_Specifications.pdf",
+          4
+        ]
+      ]
+    },
+    {
+      "id": "QA-X-02",
+      "covered": [
+        "B3-E15",
+        "B4-E11"
+      ],
+      "missing": [],
+      "rate": 1.0,
+      "leaked_bids": [],
+      "retrieved": [
+        [
+          "SYN-MLPHL-26-0088_Request_for_Quotation.pdf",
+          2
+        ],
+        [
+          "SYN-HV-NET-2026-031_Addendum_1.pdf",
+          2
+        ],
+        [
+          "SYN-MLPHL-26-0088_Addendum_No_1.pdf",
+          1
+        ],
+        [
+          "SYN-HV-NET-2026-031_RFP_Base_Solicitation.pdf",
+          2
+        ],
+        [
+          "SYN-HV-NET-2026-031_Bid_Information.html",
+          "Office Network Switching and Wireless Refresh - Bid Information"
+        ],
+        [
+          "SYN-MLPHL-26-0088_Attachment_2_Pricing_Schedule.pdf",
+          2
+        ],
+        [
+          "SYN-HV-NET-2026-031_RFP_Base_Solicitation.pdf",
+          6
+        ],
+        [
+          "SYN-MLPHL-26-0088_Attachment_3_Vendor_Affidavits.pdf",
+          1
+        ]
+      ]
+    }
+  ]
+}

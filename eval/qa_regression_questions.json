@@ -1,0 +1,232 @@
+[
+  {
+    "test_id": 1,
+    "question": "What is the final submission deadline for Bid1 after all addendums?",
+    "target_bid": "Bid1",
+    "expected_sources": [
+      "Addendum 2 RFP JA-207652 Student and Staff Computing Devices.pdf"
+    ],
+    "expected_pages": [1],
+    "expected_facts": [
+      "July 9, 2024",
+      "2:00 PM CST",
+      "Addendum 2"
+    ],
+    "requires_addendum_reconciliation": true,
+    "is_negative_test": false
+  },
+  {
+    "test_id": 2,
+    "question": "What was Bid1's original submission deadline, what is the revised deadline, and which document changed it?",
+    "target_bid": "Bid1",
+    "expected_sources": [
+      "JA-207652 Student and Staff Computing Devices FINAL.pdf",
+      "Addendum 2 RFP JA-207652 Student and Staff Computing Devices.pdf"
+    ],
+    "expected_pages": [2, 1],
+    "expected_facts": [
+      "June 27, 2024",
+      "July 9, 2024",
+      "Addendum 2"
+    ],
+    "requires_addendum_reconciliation": true,
+    "is_negative_test": false
+  },
+  {
+    "test_id": 3,
+    "question": "What changes did Addendum 1 introduce or clarify?",
+    "target_bid": "Bid1",
+    "expected_sources": [
+      "Addendum 1 RFP JA-207652 Student and Staff Computing Devices.pdf"
+    ],
+    "expected_pages": [1, 2, 3],
+    "expected_facts": [
+      "etching on laptops",
+      "warranty expectations",
+      "hot swap"
+    ],
+    "requires_addendum_reconciliation": true,
+    "is_negative_test": false
+  },
+  {
+    "test_id": 4,
+    "question": "Are asset tagging and etching required for Bid1? Quote the evidence.",
+    "target_bid": "Bid1",
+    "expected_sources": [
+      "Addendum 1 RFP JA-207652 Student and Staff Computing Devices.pdf"
+    ],
+    "expected_pages": [1, 3],
+    "expected_facts": [
+      "Both etching and asset tagging are required"
+    ],
+    "requires_addendum_reconciliation": false,
+    "is_negative_test": false
+  },
+  {
+    "test_id": 5,
+    "question": "What is Bid1's contract term, including available renewal options?",
+    "target_bid": "Bid1",
+    "expected_sources": [
+      "JA-207652 Student and Staff Computing Devices FINAL.pdf"
+    ],
+    "expected_pages": [2],
+    "expected_facts": [
+      "three (3) years",
+      "two (2) optional one (1) year extensions"
+    ],
+    "requires_addendum_reconciliation": false,
+    "is_negative_test": false
+  },
+  {
+    "test_id": 6,
+    "question": "Does Bid1 require a bid bond? If so, what amount or percentage is required?",
+    "target_bid": "Bid1",
+    "expected_sources": [
+      "JA-207652 Student and Staff Computing Devices FINAL.pdf"
+    ],
+    "expected_pages": [9, 17],
+    "expected_facts": [
+      "Not found in the supplied bid documents",
+      "No bid bond requirement"
+    ],
+    "requires_addendum_reconciliation": false,
+    "is_negative_test": true
+  },
+  {
+    "test_id": 7,
+    "question": "How must Bid2 be submitted, and where must it be submitted?",
+    "target_bid": "Bid2",
+    "expected_sources": [
+      "PORFP_-_Dell_Laptop_Final.pdf"
+    ],
+    "expected_pages": [1],
+    "expected_facts": [
+      "eMaryland Marketplace Advantage",
+      "eMMA"
+    ],
+    "requires_addendum_reconciliation": false,
+    "is_negative_test": false
+  },
+  {
+    "test_id": 8,
+    "question": "What is Bid2's official PORFP number, and how is it different from BPM044557?",
+    "target_bid": "Bid2",
+    "expected_sources": [
+      "PORFP_-_Dell_Laptop_Final.pdf"
+    ],
+    "expected_pages": [1],
+    "expected_facts": [
+      "#E20P4600040",
+      "BPM044557"
+    ],
+    "requires_addendum_reconciliation": false,
+    "is_negative_test": false
+  },
+  {
+    "test_id": 9,
+    "question": "Which affidavits are explicitly required for Bid2? Cite the solicitation, not just the filenames of the attached affidavits.",
+    "target_bid": "Bid2",
+    "expected_sources": [
+      "PORFP_-_Dell_Laptop_Final.pdf"
+    ],
+    "expected_pages": [2],
+    "expected_facts": [
+      "Mercury Affidavit"
+    ],
+    "requires_addendum_reconciliation": false,
+    "is_negative_test": false
+  },
+  {
+    "test_id": 10,
+    "question": "What are the CPU, memory, storage, and display specifications of the requested Dell Latitude 5550?",
+    "target_bid": "Bid2",
+    "expected_sources": [
+      "Dell_Laptop_Specs.pdf"
+    ],
+    "expected_pages": [1],
+    "expected_facts": [
+      "Intel Core Ultra 5 125U",
+      "16 GB",
+      "256 GB",
+      "15.6"
+    ],
+    "requires_addendum_reconciliation": false,
+    "is_negative_test": false
+  },
+  {
+    "test_id": 11,
+    "question": "What warranty is required for Bid2, and which document establishes that requirement?",
+    "target_bid": "Bid2",
+    "expected_sources": [
+      "PORFP_-_Dell_Laptop_Final.pdf"
+    ],
+    "expected_pages": [3],
+    "expected_facts": [
+      "3 Years",
+      "Dell Limited Hardware Warranty Extended"
+    ],
+    "requires_addendum_reconciliation": false,
+    "is_negative_test": false
+  },
+  {
+    "test_id": 12,
+    "question": "When must Bid2 be delivered after the award, and are any exceptions documented?",
+    "target_bid": "Bid2",
+    "expected_sources": [
+      "PORFP_-_Dell_Laptop_Final.pdf"
+    ],
+    "expected_pages": [2],
+    "expected_facts": [
+      "45 days",
+      "Award"
+    ],
+    "requires_addendum_reconciliation": false,
+    "is_negative_test": false
+  },
+  {
+    "test_id": 13,
+    "question": "What payment terms and invoicing conditions are specified in each bid?",
+    "target_bid": null,
+    "expected_sources": [
+      "JA-207652 Student and Staff Computing Devices FINAL.pdf",
+      "PORFP_-_Dell_Laptop_Final.pdf"
+    ],
+    "expected_pages": [4, 2],
+    "expected_facts": [
+      "Net 30",
+      "10 days"
+    ],
+    "requires_addendum_reconciliation": false,
+    "is_negative_test": false
+  },
+  {
+    "test_id": 14,
+    "question": "Compare the warranty requirements for Bid1 and Bid2. Give me a side-by-side comparison with separate citations for each bid.",
+    "target_bid": null,
+    "expected_sources": [
+      "Addendum 1 RFP JA-207652 Student and Staff Computing Devices.pdf",
+      "PORFP_-_Dell_Laptop_Final.pdf"
+    ],
+    "expected_pages": [1, 3],
+    "expected_facts": [
+      "Bid1",
+      "Bid2",
+      "one year",
+      "three years"
+    ],
+    "requires_addendum_reconciliation": true,
+    "is_negative_test": false
+  },
+  {
+    "test_id": 15,
+    "question": "What discount percentage has our company negotiated with the issuing agencies?",
+    "target_bid": null,
+    "expected_sources": [],
+    "expected_pages": [],
+    "expected_facts": [
+      "Not found in the supplied bid documents"
+    ],
+    "requires_addendum_reconciliation": false,
+    "is_negative_test": true
+  }
+]

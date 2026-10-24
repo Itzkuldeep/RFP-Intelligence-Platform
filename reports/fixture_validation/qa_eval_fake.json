@@ -1,0 +1,51 @@
+{
+  "summary": {
+    "mode": "fake",
+    "evaluated": 1,
+    "passed": 0
+  },
+  "rows": [
+    {
+      "id": "QA-B4-01",
+      "passed": false,
+      "abstained": false,
+      "facts_ok": false,
+      "missing_facts": [
+        [
+          "SYN-MLPHL-26-0088"
+        ]
+      ],
+      "forbidden_hits": [],
+      "citations": [
+        {
+          "file": "SYN-MLPHL-26-0088_Request_for_Quotation.pdf",
+          "page": 2,
+          "known_file": true,
+          "in_scope": true,
+          "quote_verified": true
+        },
+        {
+          "file": "SYN-MLPHL-26-0088_Addendum_No_1.pdf",
+          "page": 1,
+          "known_file": true,
+          "in_scope": true,
+          "quote_verified": true
+        },
+        {
+          "file": "SYN-MLPHL-26-0088_Addendum_No_2.pdf",
+          "page": 1,
+          "known_file": true,
+          "in_scope": true,
+          "quote_verified": true
+        }
+      ],
+      "citations_valid": true,
+      "cross_bid_contamination": false,
+      "required_sources_cited": true,
+      "required_pages_cited": false,
+      "answer": "Quotes must be received in the District's mailbox by December 3, 2026, 11:00 AM Central Time (CT). A1. No. The quote due date of December 3, 2026, 11:00 AM Central Time (CT) remains unchanged. All other requirements, including the quote due date, remain unchanged.",
+      "provider": "fake-gold",
+      "error_category": null
+    }
+  ]
+}

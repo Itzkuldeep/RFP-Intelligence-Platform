@@ -1,2 +1,300 @@
-# RFP-Intelligence-Platform
-RFP Intelligence Platform that understands bid / Request for Proposal (RFP) documents and makes them searchable, answerable and extractable using Large Language Models.
+# RFP Intelligence Platform
+
+A reliable, evidence-grounded AI platform that reads complex government and corporate Request for Proposal (RFP) solicitations, extracts key requirements, tracks addendum updates, and answers questions with physical page numbers and verbatim citations.
+
+---
+
+## A. What This Application Does
+
+When public agencies, school districts, or corporations purchase goods and services, they publish lengthy Request for Proposal (RFP) packets. These packets often contain hundreds of pages across multiple PDF files, web pages, and late-breaking addendums (official update notices).
+
+This platform acts like a diligent procurement research analyst:
+1. **Reads All Documents**: Ingests original solicitations, technical specifications, and addendums.
+2. **Finds the Right Passages**: Uses AI search to quickly locate exact clauses, part numbers, and deadlines.
+3. **Extracts 20 Key Business Fields**: Automatically extracts essential parameters such as submission deadlines, warranty terms, bid bonds, and product specifications.
+4. **Tracks Addendum Changes**: If an addendum pushes the deadline from June 27 to July 9, the platform automatically flags and updates the date with an audit trail.
+5. **Answers Questions with Citations**: Answers plain-English questions and backs up every fact with the source filename, page number, and quote.
+
+**Real-World Example**: A sales team needs to know if Bid1 requires a bid surety bond and what the final submission deadline is. Instead of reading through a 60-page PDF and 2 addendum files, the user types *"What is the final submission deadline for Bid1 after all addendums?"* The platform answers: *"July 9, 2024 at 2:00 PM CST"*, citing `Addendum 2...pdf, Page 1` with the exact sentence from the document.
+
+---
+
+## B. What Each Part Means
+
+To make the platform easy to understand, here is an explanation of the core concepts in simple terms:
+
+- **Bid Folders (`Bid1`, `Bid2`)**: A bid folder is simply a folder on your computer or server that holds all the files for a specific project. For example, `Bid1` contains the Dallas Independent School District solicitation, its addendums, and its web bid page.
+- **Document Processing**: The computer opens PDF and HTML documents, extracts clean text, identifies headings, detects page numbers, and divides the text into manageable "chunks" (paragraphs of about 500 words).
+- **The Searchable Knowledge Base**: A local library where processed document chunks are stored. Once documents are indexed, the application can look up any topic in fractions of a second without re-reading the raw files.
+- **RAG (Retrieval-Augmented Generation)**: Instead of asking an AI model to guess from memory, RAG first retrieves the exact relevant paragraphs from your documents and hands them to the AI, saying: *"Answer the user's question using ONLY these paragraphs, and show your sources."*
+- **Hybrid Search**: A search method that combines two strategies:
+  1. *Keyword Search (BM25)*: Finds exact model numbers, acronyms, or codes (e.g. `JA-207652` or `WD22TB4`).
+  2. *Semantic Vector Search*: Finds passages based on meaning even if the wording differs (e.g., searching for *"deadline"* finds *"proposals must be received no later than"*).
+  The two result lists are merged together using Reciprocal Rank Fusion (RRF).
+- **AI Agents**: Specialized software helpers that work as a team:
+  - *Retrieval Agent*: Gathers the right document passages.
+  - *Extraction Agent*: Fills out the 20 structured fields.
+  - *Addendum Agent*: Checks if any later document modified an earlier rule.
+  - *Validator Agent*: Verifies that every extracted value is actually backed by evidence.
+  - *Q&A Agent*: Writes clear, natural-language answers citing page numbers.
+- **Google Gemini (Sole Live LLM Provider)**:
+  - *Google Gemini (`GEMINI_MODEL=gemini-3.5-flash`)*: The sole live intelligence provider that reads retrieved passages and generates cited answers and structured extractions.
+  - *Strict Non-Fallback Policy*: No Groq fallback. No automatic or silent MockLLM fallback in production. If Gemini is unavailable, the application returns a structured, diagnostic error with a correlation ID.
+- **Source Citations and Confidence**:
+  - *Citation*: The exact filename, page number, and quote supporting an answer.
+  - *Confidence Score*: A rating from 0% to 100% indicating how clearly the source text supports the answer.
+- **Extraction vs. Asking a Question**:
+  - *Extraction*: Systematically extracts all 20 required fields for a single bid into a complete structured datasheet.
+  - *Asking a Question*: A fast conversational lookup focused only on answering one specific question.
+
+---
+
+## C. Before You Start
+
+### 1. Software Required
+- **Operating System**: Windows 10/11, macOS, or Linux.
+- **Python**: Version 3.10, 3.11, or 3.12 installed on your computer.
+- **Web Browser**: Microsoft Edge, Google Chrome, Mozilla Firefox, or Safari.
+
+### 2. API Key Configuration
+An API key allows the software to consult Google Gemini:
+- **Google Gemini API Key**: Needed for live AI generation. Obtain one at [Google AI Studio](https://aistudio.google.com/). Configure it in `.env` as `GEMINI_API_KEY`.
+- **Understanding Quota Limits**: On Google's Free Tier, Gemini has a daily limit of 20 requests per day (`GenerateRequestsPerDayPerProjectPerModel-FreeTier`). When this limit is reached, Google returns `429 RESOURCE_EXHAUSTED`. The platform immediately detects this, fails fast, and protects previously saved data from being overwritten. For production or extensive testing, attach a billing account in Google AI Studio or use a paid tier key.
+
+> [!NOTE]
+> Offline unit and regression tests use an included deterministic test double (`MockLLMService`) with verified ground truth so that CI pipelines and local verification run completely without consuming API quota or requiring internet access. MockLLM is strictly restricted to injected test doubles and is never used in live production.
+
+### 3. Keeping Credentials Private
+Never commit your API keys to git or share them publicly. Your keys are stored locally in a private file named `.env`, which is automatically ignored by Git.
+
+---
+
+## D. Quick Start for Windows
+
+### Option 1: Docker (One Command)
+If you have Docker Desktop running:
+```powershell
+# 1. Ensure your .env has GEMINI_API_KEY
+Copy-Item .env.example .env
+
+# 2. Build and run containers (FastAPI on :8000, Streamlit on :8501)
+docker compose up --build -d
+
+# 3. View logs
+docker compose logs -f
+
+# 4. Open in browser: http://localhost:8501
+# 5. Stop containers when done:
+docker compose down
+```
+
+### Option 2: Native PowerShell (Without Docker)
+
+Here are the step-by-step PowerShell commands to start and use the application on Windows.
+
+### Step 1: Open the Project Directory
+Open **PowerShell** and navigate to the project directory:
+```powershell
+cd D:\RFP-Intelligence-Platform
+```
+
+### Step 2: Create and Activate the Virtual Environment
+```powershell
+python -m venv .venv
+.\.venv\Scripts\Activate.ps1
+```
+*(If PowerShell shows an execution policy warning, run `Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass` once, then activate again.)*
+
+### Step 3: Install Dependencies
+```powershell
+pip install -r requirements.txt
+```
+
+### Step 4: Configure the Environment File
+Copy `.env.example` to create your active `.env` file:
+```powershell
+Copy-Item .env.example .env
+```
+
+### Step 5: Add Your API Credentials
+Open `.env` in Notepad or your editor:
+```powershell
+notepad .env
+```
+Ensure your Gemini key is set:
+```ini
+GEMINI_API_KEY=AIzaSyYourActualKeyHere
+GEMINI_MODEL=gemini-3.5-flash
+```
+Save and close the file.
+
+### Step 6: Run Automated Tests
+Verify that all unit, regression, security, cache, and compliance tests pass:
+```powershell
+.\.venv\Scripts\pytest.exe -v
+```
+
+### Step 7: Start the Backend Server (Terminal 1)
+In your first PowerShell window, launch the FastAPI backend:
+```powershell
+.\.venv\Scripts\python.exe main.py serve
+```
+You will see:
+`[*] Starting RFP Intelligence Platform API on 0.0.0.0:8000...`
+Keep this window open.
+
+### Step 8: Start the Streamlit User Interface (Terminal 2)
+Open a **second PowerShell window**, navigate to the project folder, activate the virtual environment, and launch Streamlit:
+```powershell
+cd D:\RFP-Intelligence-Platform
+.\.venv\Scripts\Activate.ps1
+.\.venv\Scripts\streamlit.exe run streamlit_app.py
+```
+Your browser will automatically open:
+`http://localhost:8501`
+
+---
+
+## E. First Successful Test
+
+Follow this quick walkthrough to test the platform from start to finish:
+
+1. **Check Status**: Look at **Section A — System Status** at the top of the web page. You will see green indicators confirming **Backend Status: Operational** and **Primary LLM: Configured**.
+2. **Index the Sample Documents**: In **Section C — Index Documents**, click **"⚡ Run Document Indexing"**. Within 15–20 seconds, the platform indexes the documents for `Bid1` and `Bid2` into ChromaDB and BM25.
+3. **Search for a Product**: In **Section D — Search Documents**, enter:
+   `Dell Latitude 5550`
+   Select **Target Bid: Bid2** and click **"🔍 Execute Search"**. You will see ranked passages from `Dell_Laptop_Specs.pdf` showing technical specifications.
+4. **Ask a Cited Question**: In **Section E — Ask Questions**, click the suggested question button:
+   *"What is the final submission deadline for Bid1 after all addendums?"*
+   Click **"Ask"**.
+   Within 3–5 seconds, the platform responds:
+   > *"The final submission deadline for Bid1 is July 9, 2024 at 2:00 PM CST."*
+   Open the **"Supporting Document Citations"** expander to see the cited source:
+   `Addendum 2 RFP JA-207652 Student and Staff Computing Devices.pdf` • `Page 1` with the exact quote.
+5. **Extract 20 Structured Fields**: Scroll to **Section F — Extract Bid Information**, select **Bid1**, and click **"🚀 Extract Bid Fields"**. The table displays all 20 procurement fields with confidence scores and primary citations. Click **"📥 Download Bid1 Extraction JSON"** to save the verified record.
+6. **Compare Both Bids**: Scroll to **Section G — Compare Bids**. The side-by-side matrix highlights which parameters match between Bid1 and Bid2 and where specifications differ.
+7. **Assess Go / No-Go Procurement Suitability**: Scroll to **Section H — Go/No-Go Suitability Assessment**. Select **Bid1**, verify the company profile path (`config/company_profile.yaml`), and click **"⚖️ Evaluate Go / No-Go"**. The platform evaluates mandatory requirements (OEM authorization, warranty capability, delivery lead times) and displays a clear `GO`, `NO-GO`, or `REVIEW REQUIRED` determination with full audit citations.
+8. **Inspect Execution Telemetry & Semantic Cache**: Scroll to **Section I — Unified Telemetry & Cache Diagnostics**. Inspect execution latencies, token consumption, and verified Gemini costs across recent runs from the SQLite database (`data/telemetry.db`). Click **"📥 Download Telemetry CSV"** or **"🧹 Clear Semantic Cache"** as needed.
+
+---
+
+## F. How to Understand the Results
+
+- **Reading Citations**: Every citation shows `[Document Name]` and `Page X` (or `Section Name` for web pages). Expand the citation box to see the exact verbatim text that supports the answer.
+- **Handling Missing Fields**: If a document does not mention a requirement (for example, if a bid does not require a pre-bid conference), the platform marks it as `Not found in documents` with a gray badge. The system never guesses.
+- **Confidence Badges**:
+  - 🟢 **85%–100% (High)**: Explicitly stated in the text with direct wording.
+  - 🟡 **50%–84% (Moderate)**: Inferred from standard clauses or surrounding context.
+  - 🔴 **Below 50% (Low)**: Ambiguous or weak supporting text.
+- **Addendum Overrides**: Under Section F, the **"Reconciled Addendum Changes"** panel shows an audit log of any terms modified by an addendum:
+  `Due Date: Changed from 'June 27, 2024' ➡️ 'July 9, 2024 at 2:00 PM CST' via Addendum 2 p.1`
+- **Go/No-Go Statuses**:
+  - 🟢 **GO**: All verified mandatory solicitation requirements are satisfied by the configured company capabilities.
+  - 🔴 **NO-GO**: At least one verified mandatory requirement cannot be met based on explicit capabilities.
+  - 🟡 **REVIEW REQUIRED**: Missing facts or unverified capabilities require human procurement review before bidding. Missing information is never assumed to be non-compliance.
+- **Downloaded JSON**: The downloaded `.json` file contains machine-readable structured data formatted according to the standard procurement schema.
+
+---
+
+## G. Troubleshooting Guide
+
+| Problem | Cause | Solution |
+| :--- | :--- | :--- |
+| **Backend Offline banner in UI** | FastAPI backend server is not running. | Open a terminal and run `.\.venv\Scripts\python.exe main.py serve`. Check that port 8000 is open. |
+| **Q&A takes longer than 30 seconds** | Model timeout or network connectivity issue to LLM provider. | In `.env`, ensure `GEMINI_MODEL=gemini-3.5-flash` (do not use deprecated or high-latency models). Check `logs/app.log` for error details. |
+| **Gemini 429 RESOURCE_EXHAUSTED** | Google Free Tier daily request limit (20 req/day) exceeded. | Attach a billing account to your project in Google AI Studio or use a paid tier key. The platform immediately fails fast with a correlation ID and protects saved extractions from being overwritten. |
+| **API Error: Network error during Q&A: timed out** | Gemini request took longer than the timeout budget. | The platform uses bounded per-attempt timeouts (25s) with bounded retries. Check network connectivity and API key validity. |
+| **Missing or Invalid API Key** | `.env` has placeholder keys or missing values. | Open `.env` and verify your `GEMINI_API_KEY`. If no key is available, unit tests automatically use `MockLLMService`. |
+| **Upload Rejected (409 Conflict)** | The destination bid folder already contains documents. | Check the **"Allow Overwrite Existing Bid"** checkbox in Section B before clicking Upload. |
+| **Zip Slip / Path Traversal Error (400)** | Uploaded archive contains unsafe `../` relative paths. | The platform security filter blocks malicious archives to protect server storage. |
+| **Search results are empty** | Documents have not been indexed yet. | Go to Section C and click **"Run Document Indexing"**. |
+| **Scanned PDF pages require OCR** | A PDF page contains image-only scans without selectable text (e.g. Bid1 pages 55–59). | The platform detects low-text pages and logs a notice. Install Tesseract OCR if you need optical character recognition on scanned images. |
+| **Where to find detailed logs** | You want to inspect server events or agent traces. | Open `logs/app.log` for application logs, `logs/agents.jsonl` for step-by-step agent traces, and `data/telemetry.db` for execution runs. Each request includes a unique Correlation ID. |
+
+---
+
+## H. Developer Reference
+
+### Project Directory Structure
+```text
+RFP-Intelligence-Platform/
+├── Dockerfile                    # Multi-stage container build (api on :8000, ui on :8501)
+├── docker-compose.yml            # Container orchestration with health checks and volume persistence
+├── .github/workflows/ci.yml      # CI pipeline: test, eval, report generation, artifact upload
+├── config/
+│   └── company_profile.yaml      # Configurable capabilities for Go/No-Go assessment
+├── main.py                       # CLI entry point (index, extract, ask, search, serve)
+├── streamlit_app.py              # Consolidated single-page user interface
+├── src/
+│   └── rfp_intelligence/
+│       ├── config.py             # Pydantic Settings and path configuration
+│       ├── schemas.py            # Pydantic models for chunks, citations, extractions, Q&A
+│       ├── observability.py      # Rotating file logging and correlation ID tracking
+│       ├── telemetry/
+│       │   └── tracker.py        # SQLite unified execution telemetry and cost calculation
+│       ├── compliance/
+│       │   └── go_no_go.py       # Deterministic Go/No-Go suitability assessment engine
+│       ├── api/
+│       │   └── routes.py         # FastAPI endpoints (/health, /upload, /index, /search, /extract, /ask, /compliance, /telemetry)
+│       ├── ingestion/
+│       │   ├── parser.py         # PyMuPDF and BeautifulSoup parser with low-text detection
+│       │   ├── chunker.py        # Token-bounded, layout-aware document chunker
+│       │   └── pipeline.py       # Incremental indexing pipeline with SHA-256 hash manifest
+│       ├── search/
+│       │   ├── vector_store.py   # Persistent ChromaDB vector store
+│       │   ├── keyword_store.py  # BM25 tokenized keyword search
+│       │   ├── hybrid_retriever.py # Reciprocal Rank Fusion (RRF) search engine
+│       │   └── semantic_cache.py # Semantic and exact Q&A response caching
+│       ├── llm/
+│       │   ├── client.py         # Gemini-only live LLM service with fail-fast error classification
+│       │   └── mock.py           # Deterministic offline mock service for unit testing
+│       └── agents/
+│           ├── state.py          # LangGraph typed workflow state
+│           ├── graph.py          # StateGraph workflow assembly (extraction & Q&A)
+│           ├── retrieval_agent.py # Multi-group query expansion
+│           ├── extraction_agent.py# 20-field structured extraction
+│           ├── addendum_agent.py # Addendum override reconciliation
+│           ├── validator_agent.py # Citation ground truth verification
+│           └── qa_agent.py       # Cited natural-language answer synthesis
+├── tests/                        # Automated pytest unit, regression, cache, and compliance tests
+├── data/
+│   ├── raw/                      # Server-side storage for raw bid documents
+│   ├── index/                    # ChromaDB, BM25, and manifest.json storage
+│   └── telemetry.db              # SQLite execution telemetry and cost database
+├── logs/                         # Rotating server logs (app.log) and agent traces (agents.jsonl)
+├── outputs/                      # Saved extraction JSON outputs (Bid1.json, Bid2.json)
+└── reports/                      # Submission-ready reports
+    ├── sample_qa_log.md          # 20 live cited Q&As with review notes
+    ├── sample_qa_log.pdf         # Printable PDF version of sample Q&A log
+    ├── agent_trace_extraction.md # Full trace of real Bid1 extraction run
+    ├── agent_trace_extraction.json # Structured JSON of agent trace
+    ├── retrieval_evaluation.md   # Retrieval benchmark report (vector vs BM25 vs hybrid)
+    └── retrieval_evaluation.json # Machine-readable retrieval metrics
+```
+
+### API Endpoints
+
+| Method | Endpoint | Description |
+| :--- | :--- | :--- |
+| `GET` | `/health` | Returns service status, model configuration, and indexed document count. |
+| `POST` | `/upload` | Securely uploads and extracts multipart ZIP archives to `data/raw/<bid_id>`. |
+| `POST` | `/index` | Discovers and indexes PDF and HTML documents incrementally. |
+| `GET` | `/search` | Executes hybrid, vector, or keyword search with metadata filtering. |
+| `POST` | `/ask` | Answers natural language questions with page citations and cache provenance. |
+| `POST` | `/extract` | Runs the multi-agent LangGraph workflow to extract all 20 fields. |
+| `POST` | `/cache/clear` | Clears all cached Q&A responses from Chroma `rfp_qa_cache`. |
+| `GET` | `/telemetry/latest` | Retrieves recent unified execution records from `data/telemetry.db`. |
+| `GET` | `/telemetry/export` | Exports execution telemetry to downloadable CSV or JSON format. |
+| `POST` | `/compliance/go-no-go` | Evaluates procurement suitability against configured company capabilities. |
+
+### Running the Test Suite
+Run all unit, security, cache, and compliance tests:
+```powershell
+.\.venv\Scripts\pytest.exe -v
+```
+
+### Adding a New Bid
+To add a new solicitation (e.g. `Bid3`):
+1. **Via UI**: In Section B, upload `Bid3.zip`.
+2. **Via Filesystem**: Place your PDF or HTML files inside `data/raw/Bid3/`.
+3. In Section C, click **"Run Document Indexing"**. The new bid is immediately searchable and ready for extraction without any code changes.
