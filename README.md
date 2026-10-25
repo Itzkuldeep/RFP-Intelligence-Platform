@@ -310,10 +310,13 @@ flowchart TD
   - Enables an automated **feedback loop**: when the Validator Agent flags a missing citation or format discrepancy, the orchestrator triggers targeted re-retrieval and re-extraction (bounded by `max_retries=2` to prevent infinite loops).
   - Every agent step emits structured execution telemetry and correlated traces to `logs/agents.jsonl` and `data/telemetry.db`.
 
-### 5. Prompt Engineering & Guardrail Policy
-- **Grounding Mandate**: Prompts explicitly forbid speculative answering. If a parameter is not explicitly found in the retrieved evidence passages, the model is instructed to output `value: null` with `notes: "Not found in documents"`.
-- **Sole Live Provider Policy**: Google Gemini (`gemini-3.5-flash`) is the sole live LLM provider. No automatic fallback to Groq or MockLLM in production; quota errors fail fast and preserve existing data.
+### 5. Prompt Engineering, LLM Provider Strategy & Guardrails
 
+- **Grounding Mandate**: Prompts explicitly forbid speculative answering. If a parameter is not explicitly found in the retrieved evidence passages, the model is instructed to output `value: null` with `notes: "Not found in documents"`.
+- **Primary LLM Provider — Google Gemini**: Gemini (`gemini-3.5-flash`, configurable via `GEMINI_MODEL`) is the primary live LLM provider for extraction, retrieval-assisted Q&A, and answer generation.
+- **Optional Secondary Provider — Groq**: When `GROQ_API_KEY` is configured in `.env`, the system can use Groq (`qwen/qwen3.8-27b`) as a fallback during supported network or rate-limit interruptions. This provides an alternative inference path when the primary provider is temporarily unavailable.
+- **Fail-Fast & Data Integrity**: Gemini quota exhaustion (`429 RESOURCE_EXHAUSTED`) is classified explicitly. The system avoids silently replacing live inference with `MockLLMService` in production and protects previously saved extraction results from being overwritten by failed runs.
+- **Mock LLM Isolation**: `MockLLMService` is reserved for deterministic unit tests and offline regression testing. It is not used as an automatic fallback for live production requests.
 ---
 
 ## J. Retrieval Evaluation Benchmarks
