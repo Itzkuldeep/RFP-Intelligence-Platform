@@ -1540,3 +1540,33 @@
 2026-10-25 21:40:14,453 [INFO] [rfp_intelligence.search.keyword_store] [-] Loaded BM25 index with 92 documents.
 2026-10-25 21:40:14,454 [INFO] [rfp_intelligence.ingestion.pipeline] [-] Processing bid 'Bid1' in D:\RFP-Intelligence-Platform\data\raw\Bid1 (force=False)...
 2026-10-25 21:40:14,472 [INFO] [rfp_intelligence.ingestion.pipeline] [-] Bid 'Bid1' processed: 0 files processed, 4 skipped, 0 chunks generated.
+2026-10-25 16:46:19,767 [INFO] [rfp_intelligence.search.vector_store] [-] Sentence-transformers not installed; using built-in Chroma ONNX all-MiniLM-L6-v2.
+2026-10-25 16:46:20,032 [INFO] [rfp_intelligence.search.vector_store] [-] Sentence-transformers not installed; using built-in Chroma ONNX all-MiniLM-L6-v2.
+2026-10-25 16:46:20,329 [INFO] [rfp_intelligence.search.vector_store] [-] Sentence-transformers not installed; using built-in Chroma ONNX all-MiniLM-L6-v2.
+2026-10-25 16:46:20,359 [ERROR] [rfp_intelligence.search.vector_store] [-] Vector search failed: [Errno -5] No address associated with hostname in query.
+2026-10-25 16:46:20,378 [INFO] [rfp_intelligence.search.vector_store] [-] Sentence-transformers not installed; using built-in Chroma ONNX all-MiniLM-L6-v2.
+2026-10-25 16:46:20,413 [ERROR] [rfp_intelligence.search.vector_store] [-] Vector search failed: [Errno -5] No address associated with hostname in query.
+2026-10-25 16:46:20,442 [ERROR] [rfp_intelligence.search.vector_store] [-] Vector search failed: [Errno -5] No address associated with hostname in query.
+2026-10-25 16:46:20,472 [ERROR] [rfp_intelligence.search.vector_store] [-] Vector search failed: [Errno -5] No address associated with hostname in query.
+2026-10-25 16:46:20,500 [ERROR] [rfp_intelligence.search.vector_store] [-] Vector search failed: [Errno -5] No address associated with hostname in query.
+2026-10-25 16:46:20,529 [ERROR] [rfp_intelligence.search.vector_store] [-] Vector search failed: [Errno -5] No address associated with hostname in query.
+2026-10-25 16:46:20,557 [ERROR] [rfp_intelligence.search.vector_store] [-] Vector search failed: [Errno -5] No address associated with hostname in query.
+2026-10-25 16:46:20,586 [ERROR] [rfp_intelligence.search.vector_store] [-] Vector search failed: [Errno -5] No address associated with hostname in query.
+2026-10-25 16:46:20,615 [ERROR] [rfp_intelligence.search.vector_store] [-] Vector search failed: [Errno -5] No address associated with hostname in query.
+2026-10-25 16:46:20,644 [ERROR] [rfp_intelligence.search.vector_store] [-] Vector search failed: [Errno -5] No address associated with hostname in query.
+2026-10-25 16:46:20,674 [ERROR] [rfp_intelligence.search.vector_store] [-] Vector search failed: [Errno -5] No address associated with hostname in query.
+2026-10-25 16:46:20,702 [ERROR] [rfp_intelligence.search.vector_store] [-] Vector search failed: [Errno -5] No address associated with hostname in query.
+2026-10-25 16:46:20,732 [ERROR] [rfp_intelligence.search.vector_store] [-] Vector search failed: [Errno -5] No address associated with hostname in query.
+2026-10-25 16:46:20,759 [ERROR] [rfp_intelligence.search.vector_store] [-] Vector search failed: [Errno -5] No address associated with hostname in query.
+2026-10-25 16:46:20,790 [ERROR] [rfp_intelligence.search.vector_store] [-] Vector search failed: [Errno -5] No address associated with hostname in query.
+2026-10-25 16:46:20,820 [ERROR] [rfp_intelligence.search.vector_store] [-] Vector search failed: [Errno -5] No address associated with hostname in query.
+2026-10-25 16:46:20,849 [ERROR] [rfp_intelligence.search.vector_store] [-] Vector search failed: [Errno -5] No address associated with hostname in query.
+2026-10-25 16:46:20,877 [ERROR] [rfp_intelligence.search.vector_store] [-] Vector search failed: [Errno -5] No address associated with hostname in query.
+2026-10-25 16:46:20,906 [ERROR] [rfp_intelligence.search.vector_store] [-] Vector search failed: [Errno -5] No address associated with hostname in query.
+2026-10-25 16:46:20,908 [INFO] [rfp_intelligence.agents.addendum] [-] No addendum chunks found for Bid1. Skipping reconciliation.
+2026-10-25 16:46:20,917 [INFO] [rfp_intelligence.search.vector_store] [-] Sentence-transformers not installed; using built-in Chroma ONNX all-MiniLM-L6-v2.
+2026-10-25 16:46:20,920 [INFO] [rfp_intelligence.agents.retrieval] [-] Target bid resolution: requested='None', effective='None', target_bids=['Bid1', 'Bid2'], is_comparison=True
+2026-10-25 16:46:20,948 [ERROR] [rfp_intelligence.search.vector_store] [-] Vector search failed: [Errno -5] No address associated with hostname in query.
+2026-10-25 16:46:20,977 [ERROR] [rfp_intelligence.search.vector_store] [-] Vector search failed: [Errno -5] No address associated with hostname in query.
+2026-10-25 16:46:21,005 [ERROR] [rfp_intelligence.search.vector_store] [-] Vector search failed: [Errno -5] No address associated with hostname in query.
+2026-10-25 16:46:21,036 [ERROR] [rfp_intelligence.search.vector_store] [-] Vector search failed: [Errno -5] No address associated with hostname in query.
