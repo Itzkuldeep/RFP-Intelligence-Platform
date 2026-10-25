@@ -17,6 +17,10 @@ This platform acts like a diligent procurement research analyst:
 
 **Real-World Example**: A sales team needs to know if Bid1 requires a bid surety bond and what the final submission deadline is. Instead of reading through a 60-page PDF and 2 addendum files, the user types *"What is the final submission deadline for Bid1 after all addendums?"* The platform answers: *"July 9, 2024 at 2:00 PM CST"*, citing `Addendum 2...pdf, Page 1` with the exact sentence from the document.
 
+## 🎥 Demo Video
+
+[▶️ Watch the RFP Intelligence Platform Demo](Demo.mp4)
+
 ---
 
 ## B. What Each Part Means
