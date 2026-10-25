@@ -2,7 +2,7 @@
 
 > **Purpose**: Single source of truth for any AI agent or developer. Read this before exploring code. Prefer this file over rediscovering architecture from scratch.
 >
-> **Product one-liner**: Local RAG platform that ingests government/corporate RFP packets (PDF + HTML), hybrid-searches them, extracts 20 procurement fields with citations, reconciles addendum overrides, and answers questions with page-level evidence. Gemini primary LLM, Groq fallback, MockLLM for offline/tests.
+> **Product one-liner**: Local RAG platform that ingests government/corporate RFP packets (PDF + HTML), hybrid-searches them, extracts 20 procurement fields with citations, reconciles addendum overrides, and answers questions with page-level evidence. Google Gemini primary LLM (fail-fast on quota exhaustion; optional Groq failover when configured), MockLLM strictly isolated to offline test doubles.
 
 **Version**: 0.2.0 (API) / 0.1.0 (package) · **Stack**: Python 3.10–3.12, FastAPI, Streamlit, LangGraph, ChromaDB, BM25, PyMuPDF
 
@@ -24,8 +24,9 @@
               └────────── index_chunks ────┘                            │
                                                                        ▼
                                                               LLMService
-                                                         Gemini → Groq → fail
-                                                              or MockLLM
+                                                   Gemini (live) → fail-fast
+                                                   (or Groq if key configured)
+                                                   MockLLM (isolated test double)
 ```
 
 **Persistence**: Filesystem + ChromaDB + BM25 pickle + JSON manifest + SQLite Telemetry DB.
@@ -52,32 +53,55 @@
 
 ```
 RFP-Intelligence-Platform/
-├── main.py                 # CLI: index | extract | ask | search | serve | run
-├── streamlit_app.py        # ACTIVE UI (single-page). Do not assume multi-page nav.
-├── BRAIN.md                # This file
-├── README.md               # Human onboarding / ops
+├── main.py                 # CLI: index | extract | ask | search | serve | run | --bid
+├── streamlit_app.py        # ACTIVE UI (consolidated single-page).
+├── BRAIN.md                # System truth doc for agents & developers
+├── README.md               # User onboarding, ops & architecture guide
 ├── .env / .env.example     # Secrets + tunables (never commit .env)
+├── config/                 # Configuration files
+│   └── company_profile.yaml# Capability profile for Go/No-Go assessment
 ├── pyproject.toml          # Package + pytest pythonpath=["src","."]
-├── requirements.txt        # Runtime deps (includes streamlit, httpx)
+├── requirements.txt        # Runtime deps (FastAPI, Streamlit, Chroma, PyYAML, PyMuPDF, etc.)
+├── scripts/                # Utility & automated deliverable scripts
+│   ├── generate_all_reports.py # Generates all 6 deliverable reports & runs evaluation
+│   └── export_reports.py   # Exports markdown reports to standalone artifacts
 ├── src/rfp_intelligence/   # Library root (import as rfp_intelligence.*)
-│   ├── config.py           # pydantic-settings; mkdir side effects on import
+│   ├── config.py           # pydantic-settings; creates standard directories on import
 │   ├── schemas.py          # REQUIRED_FIELDS (20) + all Pydantic DTOs
 │   ├── observability.py    # correlation_id ContextVar, rotating logs, ExecutionTracer
-│   ├── api/routes.py       # FastAPI app + all HTTP endpoints
-│   ├── ingestion/          # parser → chunker → pipeline
-│   ├── search/             # vector_store, keyword_store, hybrid_retriever
-│   ├── llm/                # client (live) + mock (tests/offline)
-│   └── agents/             # LangGraph state, graph, 5 agents
+│   ├── api/routes.py       # FastAPI app + all HTTP endpoints (/health, /bids, /upload, etc.)
+│   ├── ingestion/          # parser, chunker, pipeline, bid_registry
+│   │   ├── parser.py       # PyMuPDF/BeautifulSoup parser + low-text & OCR detection
+│   │   ├── chunker.py      # Page-bounded, ~600-token layout-aware chunker
+│   │   ├── pipeline.py     # SHA-256 manifest incremental ingestion pipeline
+│   │   └── bid_registry.py # Authoritative bid lifecycle discovery & status tracking
+│   ├── search/             # vector_store, keyword_store, hybrid_retriever, semantic_cache
+│   │   ├── vector_store.py # ChromaDB cosine embeddings + LRU query cache
+│   │   ├── keyword_store.py# BM25Okapi exact part/ID search + pickle cache
+│   │   ├── hybrid_retriever.py # Reciprocal Rank Fusion (RRF k=60) search engine
+│   │   └── semantic_cache.py # Exact (NFKD) & semantic (cosine >= 0.88) QA cache
+│   ├── llm/                # client (Gemini live + optional Groq) + mock (isolated tests)
+│   │   ├── client.py       # Gemini primary with fail-fast 429 & optional Groq failover
+│   │   └── mock.py         # Deterministic offline mock service for test doubles
+│   ├── agents/             # LangGraph state, graph, 5 specialized agents
+│   ├── compliance/         # Procurement suitability assessment engine
+│   │   └── go_no_go.py     # Deterministic Go/No-Go evaluation against company profile
+│   └── telemetry/          # Unified SQLite telemetry and official cost calculation
+│       └── tracker.py      # Thread-safe SQLite execution logger (data/telemetry.db)
 ├── ui/                     # Streamlit helpers
 │   ├── api_client.py       # httpx client + per-op timeouts + correlation headers
 │   ├── components.py       # citations expander, confidence badges
-│   └── pages/              # MOSTLY LEGACY — not wired by streamlit_app.py
-├── tests/                  # pytest suite (security, search, agents, UI helpers)
-├── eval/                   # Offline retrieval eval vs golden_questions.json
-├── data/                   # gitignored runtime data (raw + index)
-├── outputs/                # Cached Bid1.json / Bid2.json
-├── logs/                   # Runtime logs
-└── reports/                # Eval / sample Q&A artifacts
+│   └── pages/              # MOSTLY LEGACY — not wired by active streamlit_app.py
+├── tests/                  # Automated pytest suite (unit, security, search, agents, UI)
+├── eval/                   # Evaluation harnesses and regression benchmarks
+│   ├── evaluate.py         # 16-pair passage retrieval evaluation
+│   ├── evaluate_qa_regression.py # 14-question multi-doc agent retrieval benchmark
+│   ├── golden_questions.json # PRD 16 gold question-passage pairs
+│   └── qa_regression_questions.json # Multi-document regression test queries
+├── data/                   # gitignored runtime data (raw, index, telemetry.db)
+├── outputs/                # Structured extraction outputs (Bid1.json, Bid2.json)
+├── logs/                   # Runtime logs (app.log, agents.jsonl)
+└── reports/                # Production deliverable reports (MD, PDF, JSON traces)
 ```
 
 ### Entry points
@@ -107,8 +131,8 @@ RFP-Intelligence-Platform/
 | **Manifest + hash** | Incremental re-index without re-embedding unchanged PDFs. | Every index run becomes slow; force=true always needed. |
 | **Hybrid search** | Part numbers need BM25; paraphrases need vectors; RRF merges both. | SKUs miss (vector-only) or synonym misses (keyword-only). |
 | **LangGraph agents** | Separate retrieve → extract → reconcile → validate; QA is a shorter path. | Unbounded hallucination; no addendum audit trail; no validation retry. |
-| **LLM dual provider** | Gemini rate-limits / outages shouldn't kill demos. | Hard failure when Gemini is down. |
-| **MockLLM** | Deterministic CI / no-key demos with Bid1/Bid2 ground truth baked in. | Tests need live API keys; flaky CI. |
+| **LLM provider** | Grounded generation via Google Gemini; fail-fast with correlation ID on quota exhaustion; optional Groq failover if configured. | Speculative / ungrounded answers; runaway retries on quota limit. |
+| **MockLLM** | Deterministic CI / no-key demos with Bid1/Bid2 ground truth baked in; strictly isolated from live runs. | Tests need live API keys; flaky CI. |
 | **Upload security** | Untrusted ZIPs on a server path. | Zip Slip write-outside-`data/raw`; zip bombs. |
 | **Correlation + tracer** | Debug multi-agent latency across UI→API→LLM. | Can't tie Streamlit errors to `agents.jsonl` steps. |
 
@@ -525,12 +549,13 @@ docker compose down
 - **Secrets**: API keys are supplied via `.env` or environment variables; never baked into image.
 
 ### 17.3 CI Pipeline (`.github/workflows/ci.yml`)
-1. Installs Python 3.12 and dependencies.
+1. Installs Python 3.12 and dependencies (including `pyyaml`, `pytesseract`, `Pillow`, `python-multipart`).
 2. Runs unit, citation, upload security, and agent tests without external API keys (using MockLLM and deterministic fixtures).
-3. Executes retrieval evaluation against golden question fixtures (`eval/golden_questions.json`) across vector, BM25, and hybrid configurations.
-4. Generates all deliverable reports.
-5. Uploads test and evaluation reports as build artifacts.
-6. Enforces quality gate (MRR@10 and Recall thresholds).
+3. Indexes raw solicitations (`python main.py index --force`) into persistent Chroma and BM25 stores.
+4. Executes retrieval evaluation against golden question fixtures (`eval/qa_regression_questions.json`) across vector, BM25, and hybrid configurations.
+5. Generates all deliverable reports (`scripts/generate_all_reports.py`).
+6. Uploads test and evaluation reports as build artifacts.
+7. Enforces quality gate (MRR@10, Coverage >= 0.90, and Recall@5 >= 0.85 thresholds).
 
 ### 17.4 Deliverable Reports (`reports/`)
 - `reports/sample_qa_log.md` & `reports/sample_qa_log.pdf`: 20 live Gemini Q&As across 7 operational categories with physical citations, latencies, and review notes.

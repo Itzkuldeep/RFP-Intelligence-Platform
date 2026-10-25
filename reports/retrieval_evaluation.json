@@ -1,247 +1,734 @@
 {
-  "benchmark_queries": 16,
-  "configurations": {
-    "vector_only": {
+  "evaluation_timestamp": "2026-10-25T17:07:39.926636+00:00",
+  "elapsed_seconds": 4.96,
+  "queries_count": 15,
+  "configurations_evaluated": [
+    "vector",
+    "keyword",
+    "hybrid",
+    "enhanced_hybrid"
+  ],
+  "metric_definitions": {
+    "Recall@1": "Fraction of queries where the primary expected source appears at rank 1.",
+    "Recall@3": "Fraction of queries where the primary expected source appears within top 3 ranks.",
+    "Recall@5": "Fraction of queries where the primary expected source appears within top 5 ranks.",
+    "MRR@10": "Mean Reciprocal Rank of the first relevant document among top 10 results.",
+    "All_Sources_Coverage": "Fraction of queries where EVERY required source document (multi-doc queries included) was retrieved within top 10 chunks."
+  },
+  "results": {
+    "vector": {
       "mode": "vector",
-      "total_queries": 16,
-      "recall_at_1": 0.3125,
-      "recall_at_3": 0.5,
-      "recall_at_5": 0.6875,
-      "mrr_at_10": 0.435,
-      "query_details": [
+      "queries_evaluated": 14,
+      "recall_at_1": 0.6429,
+      "recall_at_3": 0.7857,
+      "recall_at_5": 0.9286,
+      "mrr_at_10": 0.7483,
+      "all_sources_coverage_rate": 0.9286,
+      "details": [
         {
-          "id": "q01_bid1_deadline_revised",
-          "question": "What is the final revised submission due date for Bid1 after all addendums?",
-          "expected_file": "Addendum 2 RFP JA-207652 Student and Staff Computing Devices.pdf",
-          "expected_page": 1,
-          "matched_rank": 1
+          "test_id": 1,
+          "matched_rank": 1,
+          "all_expected_sources_covered": true,
+          "retrieved_files": [
+            "Addendum 2 RFP JA-207652 Student and Staff Computing Devices.pdf",
+            "Addendum 1 RFP JA-207652 Student and Staff Computing Devices.pdf",
+            "JA-207652 Student and Staff Computing Devices FINAL.pdf",
+            "JA-207652.pdf",
+            "Student and Staff Computing Devices __SOURCING #168884__ - Bid Information - {3} _ BidNet Direct.html"
+          ]
         },
         {
-          "id": "q02_bid1_original_due_date",
-          "question": "What was the original due date in the base RFP for Bid1 before any addendums?",
-          "expected_file": "JA-207652 Student and Staff Computing Devices FINAL.pdf",
-          "expected_page": 2,
-          "matched_rank": -1
+          "test_id": 2,
+          "matched_rank": 4,
+          "all_expected_sources_covered": true,
+          "retrieved_files": [
+            "Addendum 2 RFP JA-207652 Student and Staff Computing Devices.pdf",
+            "Addendum 1 RFP JA-207652 Student and Staff Computing Devices.pdf",
+            "Student and Staff Computing Devices __SOURCING #168884__ - Bid Information - {3} _ BidNet Direct.html",
+            "JA-207652 Student and Staff Computing Devices FINAL.pdf",
+            "Addendum 1 RFP JA-207652 Student and Staff Computing Devices.pdf"
+          ]
         },
         {
-          "id": "q03_bid1_contract_term",
-          "question": "What is the initial contract term and what renewal options are available for Bid1?",
-          "expected_file": "JA-207652 Student and Staff Computing Devices FINAL.pdf",
-          "expected_page": 2,
-          "matched_rank": -1
+          "test_id": 3,
+          "matched_rank": 7,
+          "all_expected_sources_covered": true,
+          "retrieved_files": [
+            "Student and Staff Computing Devices __SOURCING #168884__ - Bid Information - {3} _ BidNet Direct.html",
+            "JA-207652 Student and Staff Computing Devices FINAL.pdf",
+            "Student and Staff Computing Devices __SOURCING #168884__ - Bid Information - {3} _ BidNet Direct.html",
+            "JA-207652 Student and Staff Computing Devices FINAL.pdf",
+            "JA-207652 Student and Staff Computing Devices FINAL.pdf"
+          ]
         },
         {
-          "id": "q04_bid1_pre_bid_meeting",
-          "question": "When was the pre-proposal meeting scheduled for Bid1?",
-          "expected_file": "JA-207652 Student and Staff Computing Devices FINAL.pdf",
-          "expected_page": 2,
-          "matched_rank": 2
+          "test_id": 4,
+          "matched_rank": 3,
+          "all_expected_sources_covered": true,
+          "retrieved_files": [
+            "JA-207652 Student and Staff Computing Devices FINAL.pdf",
+            "JA-207652 Student and Staff Computing Devices FINAL.pdf",
+            "Addendum 1 RFP JA-207652 Student and Staff Computing Devices.pdf",
+            "JA-207652 Student and Staff Computing Devices FINAL.pdf",
+            "JA-207652 Student and Staff Computing Devices FINAL.pdf"
+          ]
         },
         {
-          "id": "q05_bid1_warranty_terms",
-          "question": "What minimum warranty terms are clarified in Addendum 1 for student Chromebooks and Windows laptops?",
-          "expected_file": "Addendum 1 RFP JA-207652 Student and Staff Computing Devices.pdf",
-          "expected_page": 1,
-          "matched_rank": -1
+          "test_id": 5,
+          "matched_rank": 1,
+          "all_expected_sources_covered": true,
+          "retrieved_files": [
+            "JA-207652 Student and Staff Computing Devices FINAL.pdf",
+            "JA-207652 Student and Staff Computing Devices FINAL.pdf",
+            "Addendum 1 RFP JA-207652 Student and Staff Computing Devices.pdf",
+            "Addendum 1 RFP JA-207652 Student and Staff Computing Devices.pdf",
+            "JA-207652 Student and Staff Computing Devices FINAL.pdf"
+          ]
         },
         {
-          "id": "q06_bid1_etching_tagging",
-          "question": "Are both etching and asset tagging required for Bid1 devices?",
-          "expected_file": "Addendum 1 RFP JA-207652 Student and Staff Computing Devices.pdf",
-          "expected_page": 3,
-          "matched_rank": -1
+          "test_id": 6,
+          "matched_rank": 1,
+          "all_expected_sources_covered": true,
+          "retrieved_files": [
+            "JA-207652 Student and Staff Computing Devices FINAL.pdf",
+            "JA-207652 Student and Staff Computing Devices FINAL.pdf",
+            "JA-207652 Student and Staff Computing Devices FINAL.pdf",
+            "JA-207652 Student and Staff Computing Devices FINAL.pdf",
+            "JA-207652 Student and Staff Computing Devices FINAL.pdf"
+          ]
         },
         {
-          "id": "q07_bid1_bidnet_closing",
-          "question": "What closing date and reference number is shown on the BidNet Direct portal for Bid1?",
-          "expected_file": "Student and Staff Computing Devices __SOURCING #168884__ - Bid Information - {3} _ BidNet Direct.html",
-          "expected_page": null,
-          "matched_rank": 1
+          "test_id": 7,
+          "matched_rank": 1,
+          "all_expected_sources_covered": true,
+          "retrieved_files": [
+            "PORFP_-_Dell_Laptop_Final.pdf",
+            "Mercury_Affidavit.pdf",
+            "PORFP_-_Dell_Laptop_Final.pdf",
+            "Dell Laptops w_Extended Warranty - Bid Information - {3} _ BidNet Direct.html",
+            "PORFP_-_Dell_Laptop_Final.pdf"
+          ]
         },
         {
-          "id": "q08_bid1_solicitation_title",
-          "question": "What is the official title and solicitation number for Bid1 on page 1 of the RFP?",
-          "expected_file": "JA-207652 Student and Staff Computing Devices FINAL.pdf",
-          "expected_page": 1,
-          "matched_rank": 5
+          "test_id": 8,
+          "matched_rank": 1,
+          "all_expected_sources_covered": true,
+          "retrieved_files": [
+            "PORFP_-_Dell_Laptop_Final.pdf",
+            "PORFP_-_Dell_Laptop_Final.pdf",
+            "PORFP_-_Dell_Laptop_Final.pdf",
+            "Dell_Laptop_Specs.pdf",
+            "Dell Laptops w_Extended Warranty - Bid Information - {3} _ BidNet Direct.html"
+          ]
         },
         {
-          "id": "q09_bid2_identifiers",
-          "question": "What is the official PORFP number and eMMA project number for Bid2?",
-          "expected_file": "PORFP_-_Dell_Laptop_Final.pdf",
-          "expected_page": 1,
-          "matched_rank": 3
+          "test_id": 9,
+          "matched_rank": 4,
+          "all_expected_sources_covered": true,
+          "retrieved_files": [
+            "Mercury_Affidavit.pdf",
+            "Contract_Affidavit.pdf",
+            "Dell Laptops w_Extended Warranty - Bid Information - {3} _ BidNet Direct.html",
+            "PORFP_-_Dell_Laptop_Final.pdf",
+            "PORFP_-_Dell_Laptop_Final.pdf"
+          ]
         },
         {
-          "id": "q10_bid2_submission_channel",
-          "question": "What is the mandatory bid submission channel for Bid2?",
-          "expected_file": "PORFP_-_Dell_Laptop_Final.pdf",
-          "expected_page": 1,
-          "matched_rank": 3
+          "test_id": 10,
+          "matched_rank": 1,
+          "all_expected_sources_covered": true,
+          "retrieved_files": [
+            "Dell_Laptop_Specs.pdf",
+            "Dell Laptops w_Extended Warranty - Bid Information - {3} _ BidNet Direct.html",
+            "Dell_Laptop_Specs.pdf",
+            "PORFP_-_Dell_Laptop_Final.pdf",
+            "Dell_Laptop_Specs.pdf"
+          ]
         },
         {
-          "id": "q11_bid2_mercury_affidavit",
-          "question": "Which specific affidavit is required on page 2 of the PORFP for Bid2?",
-          "expected_file": "PORFP_-_Dell_Laptop_Final.pdf",
-          "expected_page": 2,
-          "matched_rank": 4
+          "test_id": 11,
+          "matched_rank": 1,
+          "all_expected_sources_covered": true,
+          "retrieved_files": [
+            "PORFP_-_Dell_Laptop_Final.pdf",
+            "PORFP_-_Dell_Laptop_Final.pdf",
+            "PORFP_-_Dell_Laptop_Final.pdf",
+            "PORFP_-_Dell_Laptop_Final.pdf",
+            "Mercury_Affidavit.pdf"
+          ]
         },
         {
-          "id": "q12_bid2_delivery_timeline",
-          "question": "What is the required delivery timeframe after contract award for Bid2?",
-          "expected_file": "PORFP_-_Dell_Laptop_Final.pdf",
-          "expected_page": 2,
-          "matched_rank": 1
+          "test_id": 12,
+          "matched_rank": 1,
+          "all_expected_sources_covered": true,
+          "retrieved_files": [
+            "PORFP_-_Dell_Laptop_Final.pdf",
+            "PORFP_-_Dell_Laptop_Final.pdf",
+            "PORFP_-_Dell_Laptop_Final.pdf",
+            "Mercury_Affidavit.pdf",
+            "Contract_Affidavit.pdf"
+          ]
         },
         {
-          "id": "q13_bid2_quantities_and_docks",
-          "question": "What quantities of Dell Latitude 5550 laptops and Thunderbolt docks are requested in Bid2?",
-          "expected_file": "PORFP_-_Dell_Laptop_Final.pdf",
-          "expected_page": 3,
-          "matched_rank": 7
+          "test_id": 13,
+          "matched_rank": 1,
+          "all_expected_sources_covered": false,
+          "retrieved_files": [
+            "JA-207652 Student and Staff Computing Devices FINAL.pdf",
+            "JA-207652 Student and Staff Computing Devices FINAL.pdf",
+            "JA-207652 Student and Staff Computing Devices FINAL.pdf",
+            "JA-207652 Student and Staff Computing Devices FINAL.pdf",
+            "Addendum 1 RFP JA-207652 Student and Staff Computing Devices.pdf"
+          ]
         },
         {
-          "id": "q14_bid2_latitude_specs",
-          "question": "What processor, RAM, and SSD storage are specified for the Latitude 5550 in Bid2?",
-          "expected_file": "Dell_Laptop_Specs.pdf",
-          "expected_page": 1,
-          "matched_rank": 1
-        },
-        {
-          "id": "q15_bid2_contact_person",
-          "question": "Who is the procurement contact person listed for the State of Maryland Treasurer's Office in Bid2?",
-          "expected_file": "Dell Laptops w_Extended Warranty - Bid Information - {3} _ BidNet Direct.html",
-          "expected_page": null,
-          "matched_rank": 5
-        },
-        {
-          "id": "q16_bid2_hardware_master_contract",
-          "question": "What master contract vehicle is used for the PORFP in Bid2?",
-          "expected_file": "PORFP_-_Dell_Laptop_Final.pdf",
-          "expected_page": 1,
-          "matched_rank": 1
+          "test_id": 14,
+          "matched_rank": 2,
+          "all_expected_sources_covered": true,
+          "retrieved_files": [
+            "JA-207652 Student and Staff Computing Devices FINAL.pdf",
+            "Addendum 1 RFP JA-207652 Student and Staff Computing Devices.pdf",
+            "JA-207652 Student and Staff Computing Devices FINAL.pdf",
+            "JA-207652 Student and Staff Computing Devices FINAL.pdf",
+            "JA-207652 Student and Staff Computing Devices FINAL.pdf"
+          ]
         }
       ]
     },
-    "hybrid_rrf": {
+    "keyword": {
+      "mode": "keyword",
+      "queries_evaluated": 14,
+      "recall_at_1": 0.3571,
+      "recall_at_3": 0.8571,
+      "recall_at_5": 0.8571,
+      "mrr_at_10": 0.5952,
+      "all_sources_coverage_rate": 0.7857,
+      "details": [
+        {
+          "test_id": 1,
+          "matched_rank": -1,
+          "all_expected_sources_covered": false,
+          "retrieved_files": [
+            "Addendum 1 RFP JA-207652 Student and Staff Computing Devices.pdf",
+            "Addendum 1 RFP JA-207652 Student and Staff Computing Devices.pdf",
+            "JA-207652 Student and Staff Computing Devices FINAL.pdf",
+            "JA-207652 Student and Staff Computing Devices FINAL.pdf",
+            "Addendum 1 RFP JA-207652 Student and Staff Computing Devices.pdf"
+          ]
+        },
+        {
+          "test_id": 2,
+          "matched_rank": 3,
+          "all_expected_sources_covered": false,
+          "retrieved_files": [
+            "Addendum 1 RFP JA-207652 Student and Staff Computing Devices.pdf",
+            "Addendum 1 RFP JA-207652 Student and Staff Computing Devices.pdf",
+            "JA-207652 Student and Staff Computing Devices FINAL.pdf",
+            "JA-207652 Student and Staff Computing Devices FINAL.pdf",
+            "JA-207652 Student and Staff Computing Devices FINAL.pdf"
+          ]
+        },
+        {
+          "test_id": 3,
+          "matched_rank": 1,
+          "all_expected_sources_covered": true,
+          "retrieved_files": [
+            "Addendum 1 RFP JA-207652 Student and Staff Computing Devices.pdf",
+            "Addendum 1 RFP JA-207652 Student and Staff Computing Devices.pdf",
+            "Addendum 1 RFP JA-207652 Student and Staff Computing Devices.pdf",
+            "JA-207652 Student and Staff Computing Devices FINAL.pdf",
+            "JA-207652 Student and Staff Computing Devices FINAL.pdf"
+          ]
+        },
+        {
+          "test_id": 4,
+          "matched_rank": 2,
+          "all_expected_sources_covered": true,
+          "retrieved_files": [
+            "JA-207652 Student and Staff Computing Devices FINAL.pdf",
+            "Addendum 1 RFP JA-207652 Student and Staff Computing Devices.pdf",
+            "JA-207652 Student and Staff Computing Devices FINAL.pdf",
+            "JA-207652 Student and Staff Computing Devices FINAL.pdf",
+            "Addendum 1 RFP JA-207652 Student and Staff Computing Devices.pdf"
+          ]
+        },
+        {
+          "test_id": 5,
+          "matched_rank": 1,
+          "all_expected_sources_covered": true,
+          "retrieved_files": [
+            "JA-207652 Student and Staff Computing Devices FINAL.pdf",
+            "JA-207652 Student and Staff Computing Devices FINAL.pdf",
+            "Addendum 1 RFP JA-207652 Student and Staff Computing Devices.pdf",
+            "Addendum 1 RFP JA-207652 Student and Staff Computing Devices.pdf",
+            "Addendum 1 RFP JA-207652 Student and Staff Computing Devices.pdf"
+          ]
+        },
+        {
+          "test_id": 6,
+          "matched_rank": 3,
+          "all_expected_sources_covered": true,
+          "retrieved_files": [
+            "Addendum 1 RFP JA-207652 Student and Staff Computing Devices.pdf",
+            "Addendum 1 RFP JA-207652 Student and Staff Computing Devices.pdf",
+            "JA-207652 Student and Staff Computing Devices FINAL.pdf",
+            "JA-207652 Student and Staff Computing Devices FINAL.pdf",
+            "Addendum 1 RFP JA-207652 Student and Staff Computing Devices.pdf"
+          ]
+        },
+        {
+          "test_id": 7,
+          "matched_rank": 1,
+          "all_expected_sources_covered": true,
+          "retrieved_files": [
+            "PORFP_-_Dell_Laptop_Final.pdf",
+            "PORFP_-_Dell_Laptop_Final.pdf",
+            "Dell_Laptop_Specs.pdf",
+            "PORFP_-_Dell_Laptop_Final.pdf",
+            "Dell Laptops w_Extended Warranty - Bid Information - {3} _ BidNet Direct.html"
+          ]
+        },
+        {
+          "test_id": 8,
+          "matched_rank": 1,
+          "all_expected_sources_covered": true,
+          "retrieved_files": [
+            "PORFP_-_Dell_Laptop_Final.pdf",
+            "PORFP_-_Dell_Laptop_Final.pdf",
+            "PORFP_-_Dell_Laptop_Final.pdf",
+            "Dell_Laptop_Specs.pdf",
+            "PORFP_-_Dell_Laptop_Final.pdf"
+          ]
+        },
+        {
+          "test_id": 9,
+          "matched_rank": 6,
+          "all_expected_sources_covered": true,
+          "retrieved_files": [
+            "Mercury_Affidavit.pdf",
+            "Contract_Affidavit.pdf",
+            "Contract_Affidavit.pdf",
+            "Contract_Affidavit.pdf",
+            "Dell_Laptop_Specs.pdf"
+          ]
+        },
+        {
+          "test_id": 10,
+          "matched_rank": 2,
+          "all_expected_sources_covered": true,
+          "retrieved_files": [
+            "PORFP_-_Dell_Laptop_Final.pdf",
+            "Dell_Laptop_Specs.pdf",
+            "Dell Laptops w_Extended Warranty - Bid Information - {3} _ BidNet Direct.html",
+            "Dell_Laptop_Specs.pdf",
+            "PORFP_-_Dell_Laptop_Final.pdf"
+          ]
+        },
+        {
+          "test_id": 11,
+          "matched_rank": 1,
+          "all_expected_sources_covered": true,
+          "retrieved_files": [
+            "PORFP_-_Dell_Laptop_Final.pdf",
+            "Contract_Affidavit.pdf",
+            "Dell_Laptop_Specs.pdf",
+            "PORFP_-_Dell_Laptop_Final.pdf",
+            "Contract_Affidavit.pdf"
+          ]
+        },
+        {
+          "test_id": 12,
+          "matched_rank": 2,
+          "all_expected_sources_covered": true,
+          "retrieved_files": [
+            "Contract_Affidavit.pdf",
+            "PORFP_-_Dell_Laptop_Final.pdf",
+            "Contract_Affidavit.pdf",
+            "Dell_Laptop_Specs.pdf",
+            "Mercury_Affidavit.pdf"
+          ]
+        },
+        {
+          "test_id": 13,
+          "matched_rank": 2,
+          "all_expected_sources_covered": true,
+          "retrieved_files": [
+            "PORFP_-_Dell_Laptop_Final.pdf",
+            "JA-207652 Student and Staff Computing Devices FINAL.pdf",
+            "Addendum 1 RFP JA-207652 Student and Staff Computing Devices.pdf",
+            "JA-207652 Student and Staff Computing Devices FINAL.pdf",
+            "JA-207652 Student and Staff Computing Devices FINAL.pdf"
+          ]
+        },
+        {
+          "test_id": 14,
+          "matched_rank": 2,
+          "all_expected_sources_covered": false,
+          "retrieved_files": [
+            "JA-207652 Student and Staff Computing Devices FINAL.pdf",
+            "Addendum 1 RFP JA-207652 Student and Staff Computing Devices.pdf",
+            "JA-207652 Student and Staff Computing Devices FINAL.pdf",
+            "JA-207652 Student and Staff Computing Devices FINAL.pdf",
+            "JA-207652 Student and Staff Computing Devices FINAL.pdf"
+          ]
+        }
+      ]
+    },
+    "hybrid": {
       "mode": "hybrid",
-      "total_queries": 16,
-      "recall_at_1": 0.3125,
-      "recall_at_3": 0.5625,
-      "recall_at_5": 0.6875,
-      "mrr_at_10": 0.4904,
-      "query_details": [
+      "queries_evaluated": 14,
+      "recall_at_1": 0.6429,
+      "recall_at_3": 0.8571,
+      "recall_at_5": 0.9286,
+      "mrr_at_10": 0.7679,
+      "all_sources_coverage_rate": 1.0,
+      "details": [
         {
-          "id": "q01_bid1_deadline_revised",
-          "question": "What is the final revised submission due date for Bid1 after all addendums?",
-          "expected_file": "Addendum 2 RFP JA-207652 Student and Staff Computing Devices.pdf",
-          "expected_page": 1,
-          "matched_rank": 1
+          "test_id": 1,
+          "matched_rank": 6,
+          "all_expected_sources_covered": true,
+          "retrieved_files": [
+            "JA-207652 Student and Staff Computing Devices FINAL.pdf",
+            "Addendum 1 RFP JA-207652 Student and Staff Computing Devices.pdf",
+            "JA-207652 Student and Staff Computing Devices FINAL.pdf",
+            "JA-207652 Student and Staff Computing Devices FINAL.pdf",
+            "JA-207652 Student and Staff Computing Devices FINAL.pdf"
+          ]
         },
         {
-          "id": "q02_bid1_original_due_date",
-          "question": "What was the original due date in the base RFP for Bid1 before any addendums?",
-          "expected_file": "JA-207652 Student and Staff Computing Devices FINAL.pdf",
-          "expected_page": 2,
-          "matched_rank": 9
+          "test_id": 2,
+          "matched_rank": 2,
+          "all_expected_sources_covered": true,
+          "retrieved_files": [
+            "Addendum 1 RFP JA-207652 Student and Staff Computing Devices.pdf",
+            "JA-207652 Student and Staff Computing Devices FINAL.pdf",
+            "JA-207652 Student and Staff Computing Devices FINAL.pdf",
+            "JA-207652 Student and Staff Computing Devices FINAL.pdf",
+            "JA-207652 Student and Staff Computing Devices FINAL.pdf"
+          ]
         },
         {
-          "id": "q03_bid1_contract_term",
-          "question": "What is the initial contract term and what renewal options are available for Bid1?",
-          "expected_file": "JA-207652 Student and Staff Computing Devices FINAL.pdf",
-          "expected_page": 2,
-          "matched_rank": 3
+          "test_id": 3,
+          "matched_rank": 3,
+          "all_expected_sources_covered": true,
+          "retrieved_files": [
+            "Addendum 2 RFP JA-207652 Student and Staff Computing Devices.pdf",
+            "JA-207652 Student and Staff Computing Devices FINAL.pdf",
+            "Addendum 1 RFP JA-207652 Student and Staff Computing Devices.pdf",
+            "JA-207652 Student and Staff Computing Devices FINAL.pdf",
+            "JA-207652 Student and Staff Computing Devices FINAL.pdf"
+          ]
         },
         {
-          "id": "q04_bid1_pre_bid_meeting",
-          "question": "When was the pre-proposal meeting scheduled for Bid1?",
-          "expected_file": "JA-207652 Student and Staff Computing Devices FINAL.pdf",
-          "expected_page": 2,
-          "matched_rank": 1
+          "test_id": 4,
+          "matched_rank": 1,
+          "all_expected_sources_covered": true,
+          "retrieved_files": [
+            "Addendum 1 RFP JA-207652 Student and Staff Computing Devices.pdf",
+            "JA-207652 Student and Staff Computing Devices FINAL.pdf",
+            "Addendum 1 RFP JA-207652 Student and Staff Computing Devices.pdf",
+            "JA-207652 Student and Staff Computing Devices FINAL.pdf",
+            "Addendum 1 RFP JA-207652 Student and Staff Computing Devices.pdf"
+          ]
         },
         {
-          "id": "q05_bid1_warranty_terms",
-          "question": "What minimum warranty terms are clarified in Addendum 1 for student Chromebooks and Windows laptops?",
-          "expected_file": "Addendum 1 RFP JA-207652 Student and Staff Computing Devices.pdf",
-          "expected_page": 1,
-          "matched_rank": -1
+          "test_id": 5,
+          "matched_rank": 2,
+          "all_expected_sources_covered": true,
+          "retrieved_files": [
+            "Addendum 1 RFP JA-207652 Student and Staff Computing Devices.pdf",
+            "JA-207652 Student and Staff Computing Devices FINAL.pdf",
+            "Addendum 1 RFP JA-207652 Student and Staff Computing Devices.pdf",
+            "JA-207652 Student and Staff Computing Devices FINAL.pdf",
+            "JA-207652 Student and Staff Computing Devices FINAL.pdf"
+          ]
         },
         {
-          "id": "q06_bid1_etching_tagging",
-          "question": "Are both etching and asset tagging required for Bid1 devices?",
-          "expected_file": "Addendum 1 RFP JA-207652 Student and Staff Computing Devices.pdf",
-          "expected_page": 3,
-          "matched_rank": 7
+          "test_id": 6,
+          "matched_rank": 1,
+          "all_expected_sources_covered": true,
+          "retrieved_files": [
+            "JA-207652 Student and Staff Computing Devices FINAL.pdf",
+            "Addendum 1 RFP JA-207652 Student and Staff Computing Devices.pdf",
+            "Addendum 1 RFP JA-207652 Student and Staff Computing Devices.pdf",
+            "JA-207652 Student and Staff Computing Devices FINAL.pdf",
+            "JA-207652 Student and Staff Computing Devices FINAL.pdf"
+          ]
         },
         {
-          "id": "q07_bid1_bidnet_closing",
-          "question": "What closing date and reference number is shown on the BidNet Direct portal for Bid1?",
-          "expected_file": "Student and Staff Computing Devices __SOURCING #168884__ - Bid Information - {3} _ BidNet Direct.html",
-          "expected_page": null,
-          "matched_rank": 6
+          "test_id": 7,
+          "matched_rank": 1,
+          "all_expected_sources_covered": true,
+          "retrieved_files": [
+            "PORFP_-_Dell_Laptop_Final.pdf",
+            "PORFP_-_Dell_Laptop_Final.pdf",
+            "PORFP_-_Dell_Laptop_Final.pdf",
+            "PORFP_-_Dell_Laptop_Final.pdf",
+            "Mercury_Affidavit.pdf"
+          ]
         },
         {
-          "id": "q08_bid1_solicitation_title",
-          "question": "What is the official title and solicitation number for Bid1 on page 1 of the RFP?",
-          "expected_file": "JA-207652 Student and Staff Computing Devices FINAL.pdf",
-          "expected_page": 1,
-          "matched_rank": 4
+          "test_id": 8,
+          "matched_rank": 1,
+          "all_expected_sources_covered": true,
+          "retrieved_files": [
+            "PORFP_-_Dell_Laptop_Final.pdf",
+            "PORFP_-_Dell_Laptop_Final.pdf",
+            "PORFP_-_Dell_Laptop_Final.pdf",
+            "PORFP_-_Dell_Laptop_Final.pdf",
+            "Dell Laptops w_Extended Warranty - Bid Information - {3} _ BidNet Direct.html"
+          ]
         },
         {
-          "id": "q09_bid2_identifiers",
-          "question": "What is the official PORFP number and eMMA project number for Bid2?",
-          "expected_file": "PORFP_-_Dell_Laptop_Final.pdf",
-          "expected_page": 1,
-          "matched_rank": 2
+          "test_id": 9,
+          "matched_rank": 4,
+          "all_expected_sources_covered": true,
+          "retrieved_files": [
+            "Mercury_Affidavit.pdf",
+            "Contract_Affidavit.pdf",
+            "Contract_Affidavit.pdf",
+            "PORFP_-_Dell_Laptop_Final.pdf",
+            "Dell Laptops w_Extended Warranty - Bid Information - {3} _ BidNet Direct.html"
+          ]
         },
         {
-          "id": "q10_bid2_submission_channel",
-          "question": "What is the mandatory bid submission channel for Bid2?",
-          "expected_file": "PORFP_-_Dell_Laptop_Final.pdf",
-          "expected_page": 1,
-          "matched_rank": 2
+          "test_id": 10,
+          "matched_rank": 1,
+          "all_expected_sources_covered": true,
+          "retrieved_files": [
+            "Dell_Laptop_Specs.pdf",
+            "Dell Laptops w_Extended Warranty - Bid Information - {3} _ BidNet Direct.html",
+            "PORFP_-_Dell_Laptop_Final.pdf",
+            "Dell_Laptop_Specs.pdf",
+            "PORFP_-_Dell_Laptop_Final.pdf"
+          ]
         },
         {
-          "id": "q11_bid2_mercury_affidavit",
-          "question": "Which specific affidavit is required on page 2 of the PORFP for Bid2?",
-          "expected_file": "PORFP_-_Dell_Laptop_Final.pdf",
-          "expected_page": 2,
-          "matched_rank": 2
+          "test_id": 11,
+          "matched_rank": 1,
+          "all_expected_sources_covered": true,
+          "retrieved_files": [
+            "PORFP_-_Dell_Laptop_Final.pdf",
+            "PORFP_-_Dell_Laptop_Final.pdf",
+            "PORFP_-_Dell_Laptop_Final.pdf",
+            "PORFP_-_Dell_Laptop_Final.pdf",
+            "Dell_Laptop_Specs.pdf"
+          ]
         },
         {
-          "id": "q12_bid2_delivery_timeline",
-          "question": "What is the required delivery timeframe after contract award for Bid2?",
-          "expected_file": "PORFP_-_Dell_Laptop_Final.pdf",
-          "expected_page": 2,
-          "matched_rank": 1
+          "test_id": 12,
+          "matched_rank": 1,
+          "all_expected_sources_covered": true,
+          "retrieved_files": [
+            "PORFP_-_Dell_Laptop_Final.pdf",
+            "PORFP_-_Dell_Laptop_Final.pdf",
+            "Contract_Affidavit.pdf",
+            "PORFP_-_Dell_Laptop_Final.pdf",
+            "Mercury_Affidavit.pdf"
+          ]
         },
         {
-          "id": "q13_bid2_quantities_and_docks",
-          "question": "What quantities of Dell Latitude 5550 laptops and Thunderbolt docks are requested in Bid2?",
-          "expected_file": "PORFP_-_Dell_Laptop_Final.pdf",
-          "expected_page": 3,
-          "matched_rank": 5
+          "test_id": 13,
+          "matched_rank": 1,
+          "all_expected_sources_covered": true,
+          "retrieved_files": [
+            "JA-207652 Student and Staff Computing Devices FINAL.pdf",
+            "JA-207652 Student and Staff Computing Devices FINAL.pdf",
+            "JA-207652 Student and Staff Computing Devices FINAL.pdf",
+            "JA-207652 Student and Staff Computing Devices FINAL.pdf",
+            "Addendum 1 RFP JA-207652 Student and Staff Computing Devices.pdf"
+          ]
         },
         {
-          "id": "q14_bid2_latitude_specs",
-          "question": "What processor, RAM, and SSD storage are specified for the Latitude 5550 in Bid2?",
-          "expected_file": "Dell_Laptop_Specs.pdf",
-          "expected_page": 1,
-          "matched_rank": 1
+          "test_id": 14,
+          "matched_rank": 1,
+          "all_expected_sources_covered": true,
+          "retrieved_files": [
+            "Addendum 1 RFP JA-207652 Student and Staff Computing Devices.pdf",
+            "JA-207652 Student and Staff Computing Devices FINAL.pdf",
+            "PORFP_-_Dell_Laptop_Final.pdf",
+            "JA-207652 Student and Staff Computing Devices FINAL.pdf",
+            "JA-207652 Student and Staff Computing Devices FINAL.pdf"
+          ]
+        }
+      ]
+    },
+    "enhanced_hybrid": {
+      "mode": "enhanced_hybrid",
+      "queries_evaluated": 14,
+      "recall_at_1": 0.5714,
+      "recall_at_3": 0.9286,
+      "recall_at_5": 0.9286,
+      "mrr_at_10": 0.7262,
+      "all_sources_coverage_rate": 1.0,
+      "details": [
+        {
+          "test_id": 1,
+          "matched_rank": 1,
+          "all_expected_sources_covered": true,
+          "retrieved_files": [
+            "Addendum 2 RFP JA-207652 Student and Staff Computing Devices.pdf",
+            "JA-207652 Student and Staff Computing Devices FINAL.pdf",
+            "Addendum 1 RFP JA-207652 Student and Staff Computing Devices.pdf",
+            "JA-207652 Student and Staff Computing Devices FINAL.pdf",
+            "Addendum 1 RFP JA-207652 Student and Staff Computing Devices.pdf"
+          ]
         },
         {
-          "id": "q15_bid2_contact_person",
-          "question": "Who is the procurement contact person listed for the State of Maryland Treasurer's Office in Bid2?",
-          "expected_file": "Dell Laptops w_Extended Warranty - Bid Information - {3} _ BidNet Direct.html",
-          "expected_page": null,
-          "matched_rank": 7
+          "test_id": 2,
+          "matched_rank": 3,
+          "all_expected_sources_covered": true,
+          "retrieved_files": [
+            "Addendum 2 RFP JA-207652 Student and Staff Computing Devices.pdf",
+            "Addendum 1 RFP JA-207652 Student and Staff Computing Devices.pdf",
+            "JA-207652 Student and Staff Computing Devices FINAL.pdf",
+            "Addendum 1 RFP JA-207652 Student and Staff Computing Devices.pdf",
+            "JA-207652 Student and Staff Computing Devices FINAL.pdf"
+          ]
         },
         {
-          "id": "q16_bid2_hardware_master_contract",
-          "question": "What master contract vehicle is used for the PORFP in Bid2?",
-          "expected_file": "PORFP_-_Dell_Laptop_Final.pdf",
-          "expected_page": 1,
-          "matched_rank": 1
+          "test_id": 3,
+          "matched_rank": 2,
+          "all_expected_sources_covered": true,
+          "retrieved_files": [
+            "Addendum 2 RFP JA-207652 Student and Staff Computing Devices.pdf",
+            "Addendum 1 RFP JA-207652 Student and Staff Computing Devices.pdf",
+            "JA-207652 Student and Staff Computing Devices FINAL.pdf",
+            "JA-207652 Student and Staff Computing Devices FINAL.pdf",
+            "Addendum 1 RFP JA-207652 Student and Staff Computing Devices.pdf"
+          ]
+        },
+        {
+          "test_id": 4,
+          "matched_rank": 1,
+          "all_expected_sources_covered": true,
+          "retrieved_files": [
+            "Addendum 1 RFP JA-207652 Student and Staff Computing Devices.pdf",
+            "JA-207652 Student and Staff Computing Devices FINAL.pdf",
+            "Addendum 1 RFP JA-207652 Student and Staff Computing Devices.pdf",
+            "JA-207652 Student and Staff Computing Devices FINAL.pdf",
+            "Addendum 1 RFP JA-207652 Student and Staff Computing Devices.pdf"
+          ]
+        },
+        {
+          "test_id": 5,
+          "matched_rank": 2,
+          "all_expected_sources_covered": true,
+          "retrieved_files": [
+            "Addendum 1 RFP JA-207652 Student and Staff Computing Devices.pdf",
+            "JA-207652 Student and Staff Computing Devices FINAL.pdf",
+            "Addendum 1 RFP JA-207652 Student and Staff Computing Devices.pdf",
+            "JA-207652 Student and Staff Computing Devices FINAL.pdf",
+            "JA-207652 Student and Staff Computing Devices FINAL.pdf"
+          ]
+        },
+        {
+          "test_id": 6,
+          "matched_rank": 1,
+          "all_expected_sources_covered": true,
+          "retrieved_files": [
+            "JA-207652 Student and Staff Computing Devices FINAL.pdf",
+            "Addendum 1 RFP JA-207652 Student and Staff Computing Devices.pdf",
+            "Addendum 1 RFP JA-207652 Student and Staff Computing Devices.pdf",
+            "JA-207652 Student and Staff Computing Devices FINAL.pdf",
+            "JA-207652 Student and Staff Computing Devices FINAL.pdf"
+          ]
+        },
+        {
+          "test_id": 7,
+          "matched_rank": 1,
+          "all_expected_sources_covered": true,
+          "retrieved_files": [
+            "PORFP_-_Dell_Laptop_Final.pdf",
+            "PORFP_-_Dell_Laptop_Final.pdf",
+            "PORFP_-_Dell_Laptop_Final.pdf",
+            "PORFP_-_Dell_Laptop_Final.pdf",
+            "Mercury_Affidavit.pdf"
+          ]
+        },
+        {
+          "test_id": 8,
+          "matched_rank": 1,
+          "all_expected_sources_covered": true,
+          "retrieved_files": [
+            "PORFP_-_Dell_Laptop_Final.pdf",
+            "PORFP_-_Dell_Laptop_Final.pdf",
+            "PORFP_-_Dell_Laptop_Final.pdf",
+            "PORFP_-_Dell_Laptop_Final.pdf",
+            "Dell Laptops w_Extended Warranty - Bid Information - {3} _ BidNet Direct.html"
+          ]
+        },
+        {
+          "test_id": 9,
+          "matched_rank": 3,
+          "all_expected_sources_covered": true,
+          "retrieved_files": [
+            "Mercury_Affidavit.pdf",
+            "Contract_Affidavit.pdf",
+            "PORFP_-_Dell_Laptop_Final.pdf",
+            "Contract_Affidavit.pdf",
+            "PORFP_-_Dell_Laptop_Final.pdf"
+          ]
+        },
+        {
+          "test_id": 10,
+          "matched_rank": 1,
+          "all_expected_sources_covered": true,
+          "retrieved_files": [
+            "Dell_Laptop_Specs.pdf",
+            "PORFP_-_Dell_Laptop_Final.pdf",
+            "Dell Laptops w_Extended Warranty - Bid Information - {3} _ BidNet Direct.html",
+            "PORFP_-_Dell_Laptop_Final.pdf",
+            "PORFP_-_Dell_Laptop_Final.pdf"
+          ]
+        },
+        {
+          "test_id": 11,
+          "matched_rank": 1,
+          "all_expected_sources_covered": true,
+          "retrieved_files": [
+            "PORFP_-_Dell_Laptop_Final.pdf",
+            "PORFP_-_Dell_Laptop_Final.pdf",
+            "PORFP_-_Dell_Laptop_Final.pdf",
+            "PORFP_-_Dell_Laptop_Final.pdf",
+            "Dell_Laptop_Specs.pdf"
+          ]
+        },
+        {
+          "test_id": 12,
+          "matched_rank": 1,
+          "all_expected_sources_covered": true,
+          "retrieved_files": [
+            "PORFP_-_Dell_Laptop_Final.pdf",
+            "PORFP_-_Dell_Laptop_Final.pdf",
+            "Dell_Laptop_Specs.pdf",
+            "Mercury_Affidavit.pdf",
+            "PORFP_-_Dell_Laptop_Final.pdf"
+          ]
+        },
+        {
+          "test_id": 13,
+          "matched_rank": 6,
+          "all_expected_sources_covered": true,
+          "retrieved_files": [
+            "PORFP_-_Dell_Laptop_Final.pdf",
+            "Mercury_Affidavit.pdf",
+            "PORFP_-_Dell_Laptop_Final.pdf",
+            "PORFP_-_Dell_Laptop_Final.pdf",
+            "Dell_Laptop_Specs.pdf"
+          ]
+        },
+        {
+          "test_id": 14,
+          "matched_rank": 3,
+          "all_expected_sources_covered": true,
+          "retrieved_files": [
+            "PORFP_-_Dell_Laptop_Final.pdf",
+            "PORFP_-_Dell_Laptop_Final.pdf",
+            "Addendum 1 RFP JA-207652 Student and Staff Computing Devices.pdf",
+            "PORFP_-_Dell_Laptop_Final.pdf",
+            "Dell_Laptop_Specs.pdf"
+          ]
         }
       ]
     }

@@ -170,12 +170,17 @@ def test_bids_endpoint_and_client_consistency(api_client):
     assert "Bid2" in indexed
 
 
-def test_cross_bid_isolation_and_no_leakage():
+def test_cross_bid_isolation_and_no_leakage(tmp_path):
     """Verify selecting Bid1 strictly isolates search and Q&A evidence from other bids."""
     from rfp_intelligence.search.hybrid_retriever import HybridRetriever
+    from rfp_intelligence.search.vector_store import VectorStore
+    from rfp_intelligence.search.keyword_store import KeywordStore
     from rfp_intelligence.agents.retrieval_agent import RetrievalAgent
 
-    retriever = HybridRetriever()
+    retriever = HybridRetriever(
+        vector_store=VectorStore(persist_dir=str(tmp_path / "chroma")),
+        keyword_store=KeywordStore(persist_dir=str(tmp_path / "bm25")),
+    )
 
     # Index two distinct chunks for Bid1 and Bid3_Test
     chunk_b1 = DocumentChunk(

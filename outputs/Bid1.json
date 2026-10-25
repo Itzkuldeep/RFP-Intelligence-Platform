@@ -41,17 +41,10 @@
       "notes": ""
     },
     "contact_info": {
-      "value": "Sherri Williams at shewilli@dallasisd.org",
-      "sources": [
-        {
-          "file": "JA-207652 Student and Staff Computing Devices FINAL.pdf",
-          "page": 61,
-          "quote": "Please direct all procurement questions to Sherri Williams at shewilli@dallasisd.org.",
-          "chunk_id": null
-        }
-      ],
-      "confidence": 1.0,
-      "notes": ""
+      "value": null,
+      "sources": [],
+      "confidence": 0.0,
+      "notes": "Not found in documents"
     },
     "company_name": {
       "value": null,
@@ -84,7 +77,7 @@
         {
           "file": "Student and Staff Computing Devices __SOURCING #168884__ - Bid Information - {3} _ BidNet Direct.html",
           "page": null,
-          "quote": "Event Type Prebid Conference Attendance N/A Event date 06/10/2024 03:00 PM EDT",
+          "quote": "Prebid Conference 06/10/2024 03:00 PM EDT",
           "chunk_id": null
         }
       ],
@@ -98,17 +91,10 @@
       "notes": "Not found in documents"
     },
     "Payment Terms": {
-      "value": "All Prime vendors must pay all submitted invoices, including retainage to subcontractors, suppliers, or entities within 10 days of receiving payment from the district",
-      "sources": [
-        {
-          "file": "JA-207652 Student and Staff Computing Devices FINAL.pdf",
-          "page": 51,
-          "quote": "All Prime vendors must pay all submitted invoices, including retainage to subcontractors, suppliers, or entities within 10 days of receiving payment from the district",
-          "chunk_id": null
-        }
-      ],
-      "confidence": 0.9,
-      "notes": "Refers to subcontractor payment terms."
+      "value": null,
+      "sources": [],
+      "confidence": 0.0,
+      "notes": "Not found in documents."
     },
     "Bid Bond Requirement": {
       "value": null,
@@ -130,17 +116,23 @@
       "notes": ""
     },
     "Any Additional Documentation Required": {
-      "value": "Form 1295 - Certificate of Interested Parties should be submitted with the RFP response.",
+      "value": "Form 1295 - Certificate of Interested Parties must be submitted with the RFP response. For proposing vendors who are resellers, a copy of all factory-authorized repair and maintenance certifications must be submitted with each proposal. Supporting documentation such as details of past projects, reference letters, and/or project plans should be provided.",
       "sources": [
         {
           "file": "Addendum 1 RFP JA-207652 Student and Staff Computing Devices.pdf",
           "page": 4,
           "quote": "The Form 1295 should be submitted with the RFP response.",
           "chunk_id": null
+        },
+        {
+          "file": "JA-207652 Student and Staff Computing Devices FINAL.pdf",
+          "page": 3,
+          "quote": "For proposing vendors who are resellers, a copy of all factory-authorized repair and maintenance certifications must be submitted with each proposal. Vendors must provide demonstrated competencies and references in delivering the magnitude of devices listed on the price sheet. This supporting documentation may include details of past projects, statements in reference letters, and/or project plans.",
+          "chunk_id": null
         }
       ],
       "confidence": 1.0,
-      "notes": "Form 1295 is explicitly required to be submitted with the response attachments."
+      "notes": ""
     },
     "MFG for Registration": {
       "value": null,
@@ -154,7 +146,7 @@
         {
           "file": "JA-207652 Student and Staff Computing Devices FINAL.pdf",
           "page": 20,
-          "quote": "CENTRAL TEXAS PURCHASING ALLIANCE (CTPA) Interlocal Agreement - Cooperative Dallas ISD is a member of the Central Texas Purchasing Alliance (CTPA)...",
+          "quote": "CENTRAL TEXAS PURCHASING ALLIANCE (CTPA)\nInterlocal Agreement - Cooperative\nDallas ISD is a member of the Central Texas Purchasing Alliance (CTPA)",
           "chunk_id": null
         }
       ],
@@ -174,56 +166,56 @@
       "notes": "Not found in documents"
     },
     "Product": {
-      "value": "Student and Staff Computing Devices",
+      "value": "Student and Staff Computing Devices including Chromebook Laptops, Windows Laptops, Student Tablets, Staff Desktops, Staff Laptops, and Display Monitors",
       "sources": [
         {
           "file": "JA-207652 Student and Staff Computing Devices FINAL.pdf",
           "page": 36,
-          "quote": "Request For Proposal 168884  JA-207652 Student and Staff Computing Devices",
-          "chunk_id": null
-        }
-      ],
-      "confidence": 0.9,
-      "notes": "The solicitation covers various student and staff computing devices, Chromebooks, Windows laptops, tablets, desktops, and display monitors."
-    },
-    "Bid Summary": {
-      "value": "Request for Proposal for Student and Staff Computing Devices including various tiers of Chromebooks, Windows laptops, student tablets, staff desktops, staff laptops, and display monitors.",
-      "sources": [
-        {
-          "file": "JA-207652 Student and Staff Computing Devices FINAL.pdf",
-          "page": 36,
-          "quote": "Request For Proposal 168884  JA-207652 Student and Staff Computing Devices",
+          "quote": "2.2.1 Line 1 Tier 1 Small Student Chromebook Laptop (Touch)",
           "chunk_id": null
         },
         {
           "file": "JA-207652 Student and Staff Computing Devices FINAL.pdf",
           "page": 5,
-          "quote": "SCOPE AND SPECIFICATIONS OF THE PROPOSAL",
+          "quote": "Student Tablet Minimum Requirements ... Staff Devices Tier 1 Staff Windows Basic Desktop Minimum Requirements",
           "chunk_id": null
         }
       ],
       "confidence": 0.9,
-      "notes": ""
+      "notes": "The RFP covers multiple product lines for student and staff computing devices."
     },
-    "Product Specification": {
-      "value": "Student Tablet Minimum Requirements: Enterprise Management Ready, Processor A13, Display 10.2\" Retina, Integrated Camera 8MP Wide, Resolution 2160 x 1620 Multi-touch, Wireless 802.11AC and Bluetooth 4.2, Power Supply included, Battery Life Minimum 10 Hours, Ports 1 headphone or other personal audio connection, Storage 64 GB, iOS 17, Warranty 1-year minimum. Tier 1 Staff Windows Basic Desktop Minimum Requirements: Enterprise Management Ready with Autopilot Enrollment, Processor Intel i5 Processor 14th Gen or equivalent, Display Minimum 23.8\" diagonal screen Touch Screen, Memory Minimum 16GB RAM, Wireless 802.11AX WiFi-6E and Bluetooth 5.1, Ports Minimum 3 USB 3.0; 2 USB-C; 1 HDMI; 1 headphone/microphone combo, Storage 512 GB NVMe SSD, Windows 11 Pro, Warranty 3-year minimum. (Additional specs detailed for other tiers in document).",
+    "Bid Summary": {
+      "value": "Request for Proposal for Student and Staff Computing Devices for Dallas ISD, establishing specifications and line details for student Chromebooks, Windows laptops, tablets, staff desktops, laptops, and display monitors.",
       "sources": [
         {
           "file": "JA-207652 Student and Staff Computing Devices FINAL.pdf",
-          "page": 5,
-          "quote": "Student Tablet Minimum Requirements \u2022 Enterprise Management Ready \u2022 Processor A13 \u2022 Display: 10.2\" Retina...",
+          "page": 36,
+          "quote": "Request For Proposal 168884 JA-207652 Student and Staff Computing Devices Dallas ISD rev 2.0",
           "chunk_id": null
         }
       ],
       "confidence": 0.95,
-      "notes": "Extracted comprehensive specifications for devices from scope and specifications section."
+      "notes": ""
+    },
+    "Product Specification": {
+      "value": "Student Tablet: Enterprise Management Ready, Processor A13, Display: 10.2\" Retina, Integrated Camera: 8MP Wide camera, Screen Resolutions 2160 x 1620 Multi-touch, Wireless: 802.11AC and Bluetooth 4.2, Power Supply included, Battery Life: Minimum 10 Hours, Ports: 1 headphone or other personal audio connection, Storage: 64 GB, iOS 17, Warranty: 1-year minimum. Tier 1 Staff Windows Basic Desktop: Enterprise Management Ready with Autopilot Enrollment, Processor: Intel i5 Processor, 14th Gen or equivalent, Display: Minimum 23.8\" diagonal screen Touch Screen, Memory: Minimum 16GB RAM, Wireless: 802.11AX WiFi-6E and Bluetooth 5.1, Ports: Minimum 3 USB 3.0; 2 USB-C1 HDMI; 1 headphone/microphone combo, Storage: 512 GB NVMe SSD, Windows 11 Pro, Warranty: 3-year minimum.",
+      "sources": [
+        {
+          "file": "JA-207652 Student and Staff Computing Devices FINAL.pdf",
+          "page": 5,
+          "quote": "Student Tablet Minimum Requirements\n\u2022 Enterprise Management Ready\n\u2022 Processor A13\n\u2022 Display: 10.2\" Retina\n...\nTier 1 Staff Windows Basic Desktop Minimum Requirements\n\u2022 Enterprise Management Ready with Autopilot Enrollment\n\u2022 Processor: Intel i5 Processor, 14th Gen or equivalent",
+          "chunk_id": null
+        }
+      ],
+      "confidence": 0.95,
+      "notes": "Specifications span multiple pages for various device tiers."
     }
   },
   "addendum_changes": [],
   "validation": {
     "passed": 20,
     "failed": 0,
-    "not_found": 7
+    "not_found": 9
   },
   "cached": false
 }
