@@ -19,6 +19,12 @@ This platform acts like a diligent procurement research analyst:
 
 ---
 
+## 🎥 Demo Video
+
+[▶️ Watch the RFP Intelligence Platform Demo](Demo.mp4)
+
+---
+
 ## B. What Each Part Means
 
 To make the platform easy to understand, here is an explanation of the core concepts in simple terms:
