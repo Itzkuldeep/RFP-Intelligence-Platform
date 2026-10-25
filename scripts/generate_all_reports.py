@@ -1046,6 +1046,13 @@ def generate_retrieval_evaluation():
         questions = json.load(f)
 
     retriever = HybridRetriever()
+    if len(retriever.keyword_store.chunk_ids) == 0:
+        print("[*] Retrieval index is empty. Auto-indexing raw documents from data/raw...")
+        from rfp_intelligence.ingestion.pipeline import IngestionPipeline
+        from rfp_intelligence.config import settings
+        pipeline = IngestionPipeline()
+        pipeline.process_all_bids(settings.DATA_RAW_DIR, retriever=retriever)
+
     print("[*] Running actual retrieval evaluation across 14 regression questions (Vector vs BM25 vs Hybrid)...")
     t0 = time.time()
     results = evaluate_retrieval_modes(retriever, questions)

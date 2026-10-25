@@ -525,12 +525,13 @@ docker compose down
 - **Secrets**: API keys are supplied via `.env` or environment variables; never baked into image.
 
 ### 17.3 CI Pipeline (`.github/workflows/ci.yml`)
-1. Installs Python 3.12 and dependencies.
+1. Installs Python 3.12 and dependencies (including `pyyaml`, `pytesseract`, `Pillow`, `python-multipart`).
 2. Runs unit, citation, upload security, and agent tests without external API keys (using MockLLM and deterministic fixtures).
-3. Executes retrieval evaluation against golden question fixtures (`eval/golden_questions.json`) across vector, BM25, and hybrid configurations.
-4. Generates all deliverable reports.
-5. Uploads test and evaluation reports as build artifacts.
-6. Enforces quality gate (MRR@10 and Recall thresholds).
+3. Indexes raw solicitations (`python main.py index --force`) into persistent Chroma and BM25 stores.
+4. Executes retrieval evaluation against golden question fixtures (`eval/qa_regression_questions.json`) across vector, BM25, and hybrid configurations.
+5. Generates all deliverable reports (`scripts/generate_all_reports.py`).
+6. Uploads test and evaluation reports as build artifacts.
+7. Enforces quality gate (MRR@10, Coverage >= 0.90, and Recall@5 >= 0.85 thresholds).
 
 ### 17.4 Deliverable Reports (`reports/`)
 - `reports/sample_qa_log.md` & `reports/sample_qa_log.pdf`: 20 live Gemini Q&As across 7 operational categories with physical citations, latencies, and review notes.
