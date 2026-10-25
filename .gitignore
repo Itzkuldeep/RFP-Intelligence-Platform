@@ -51,3 +51,4 @@ reports/retrieval_benchmark*
 reports/qa_regression_report.json
 reports/fixture_validation/
 AGENTS.md
+.qpanda/

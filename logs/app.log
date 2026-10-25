@@ -1086,3 +1086,457 @@
 2026-10-25 16:25:27,537 [INFO] [rfp_intelligence.api] [77b5d902-dfbb-4086-942b-d92402fe8e52] Completed GET /bids status=200 in 4.0ms
 2026-10-25 16:25:27,771 [INFO] [rfp_intelligence.api] [feb17462-aa31-4996-9706-c4043492d634] Started GET /telemetry/latest
 2026-10-25 16:25:27,773 [INFO] [rfp_intelligence.api] [feb17462-aa31-4996-9706-c4043492d634] Completed GET /telemetry/latest status=200 in 2.0ms
+2026-10-25 21:19:48,526 [INFO] [rfp_intelligence.search.vector_store] [-] Sentence-transformers not installed; using built-in Chroma ONNX all-MiniLM-L6-v2.
+2026-10-25 21:19:48,554 [INFO] [rfp_intelligence.search.keyword_store] [-] Loaded BM25 index with 92 documents.
+2026-10-25 21:19:50,997 [INFO] [rfp_intelligence.llm.client] [-] Initialized Gemini client (model=gemini-flash-lite-latest, per-attempt timeout=25s)
+2026-10-25 21:19:51,250 [INFO] [rfp_intelligence.llm.client] [-] Initialized Groq fallback client (model=qwen/qwen3.8-27b, timeout=25s)
+2026-10-25 21:20:10,256 [INFO] [rfp_intelligence.search.vector_store] [-] Sentence-transformers not installed; using built-in Chroma ONNX all-MiniLM-L6-v2.
+2026-10-25 21:20:10,263 [INFO] [rfp_intelligence.search.keyword_store] [-] Loaded BM25 index with 92 documents.
+2026-10-25 21:20:11,933 [INFO] [rfp_intelligence.llm.client] [-] Initialized Gemini client (model=gemini-flash-lite-latest, per-attempt timeout=25s)
+2026-10-25 21:20:12,161 [INFO] [rfp_intelligence.llm.client] [-] Initialized Groq fallback client (model=qwen/qwen3.8-27b, timeout=25s)
+2026-10-25 21:21:36,660 [INFO] [rfp_intelligence.api] [55906499-dfbb-460e-abbd-99800e4570b4] Started GET /health
+2026-10-25 21:21:36,663 [INFO] [rfp_intelligence.api] [55906499-dfbb-460e-abbd-99800e4570b4] Completed GET /health status=200 in 2.54ms
+2026-10-25 21:21:36,868 [INFO] [rfp_intelligence.api] [a1d170c7-8900-4978-bdc3-d5e812ea2075] Started GET /bids
+2026-10-25 21:21:36,876 [INFO] [rfp_intelligence.api] [a1d170c7-8900-4978-bdc3-d5e812ea2075] Completed GET /bids status=200 in 7.06ms
+2026-10-25 21:21:37,136 [INFO] [rfp_intelligence.api] [d4804a7b-4786-43fe-9412-7390f29ff14d] Started GET /bids
+2026-10-25 21:21:37,140 [INFO] [rfp_intelligence.api] [d4804a7b-4786-43fe-9412-7390f29ff14d] Completed GET /bids status=200 in 3.93ms
+2026-10-25 21:21:37,362 [INFO] [rfp_intelligence.api] [817c25b8-fdae-49a3-ad9e-71ae5385e04e] Started GET /bids
+2026-10-25 21:21:37,368 [INFO] [rfp_intelligence.api] [817c25b8-fdae-49a3-ad9e-71ae5385e04e] Completed GET /bids status=200 in 6.51ms
+2026-10-25 21:21:37,674 [INFO] [rfp_intelligence.api] [7c3e92b0-83d6-456e-85c3-966e60c6f6a6] Started GET /bids
+2026-10-25 21:21:37,683 [INFO] [rfp_intelligence.api] [7c3e92b0-83d6-456e-85c3-966e60c6f6a6] Completed GET /bids status=200 in 8.9ms
+2026-10-25 21:21:39,050 [INFO] [rfp_intelligence.api] [d6e6a2ab-52d5-4fdd-8706-e0d0c18b851a] Started GET /telemetry/latest
+2026-10-25 21:21:39,128 [INFO] [rfp_intelligence.api] [d6e6a2ab-52d5-4fdd-8706-e0d0c18b851a] Completed GET /telemetry/latest status=200 in 78.57ms
+2026-10-25 21:21:48,060 [INFO] [rfp_intelligence.api] [e642ba06-405a-40b1-b32e-ceb8e0295060] Started GET /health
+2026-10-25 21:21:48,062 [INFO] [rfp_intelligence.api] [e642ba06-405a-40b1-b32e-ceb8e0295060] Completed GET /health status=200 in 1.51ms
+2026-10-25 21:21:48,244 [INFO] [rfp_intelligence.api] [bbeb2210-7609-4617-ae56-1e7fea592595] Started GET /bids
+2026-10-25 21:21:48,248 [INFO] [rfp_intelligence.api] [bbeb2210-7609-4617-ae56-1e7fea592595] Completed GET /bids status=200 in 4.02ms
+2026-10-25 21:21:48,448 [INFO] [rfp_intelligence.api] [b6cb59d6-62a8-4701-a87f-e5cf37c96d15] Started GET /bids
+2026-10-25 21:21:48,452 [INFO] [rfp_intelligence.api] [b6cb59d6-62a8-4701-a87f-e5cf37c96d15] Completed GET /bids status=200 in 4.02ms
+2026-10-25 21:21:48,630 [INFO] [rfp_intelligence.api] [eb0cd539-3601-4102-a5cb-f9bdf608a0c5] Started GET /bids
+2026-10-25 21:21:48,634 [INFO] [rfp_intelligence.api] [eb0cd539-3601-4102-a5cb-f9bdf608a0c5] Completed GET /bids status=200 in 3.81ms
+2026-10-25 21:21:48,880 [INFO] [rfp_intelligence.api] [b7035923-0128-49f6-9d29-eb68db00ac24] Started GET /bids
+2026-10-25 21:21:48,885 [INFO] [rfp_intelligence.api] [b7035923-0128-49f6-9d29-eb68db00ac24] Completed GET /bids status=200 in 4.0ms
+2026-10-25 21:21:54,056 [INFO] [rfp_intelligence.api] [e054e4d3-c5f3-4d86-95e8-2ca305913758] Started GET /health
+2026-10-25 21:21:54,058 [INFO] [rfp_intelligence.api] [e054e4d3-c5f3-4d86-95e8-2ca305913758] Completed GET /health status=200 in 1.99ms
+2026-10-25 21:21:54,229 [INFO] [rfp_intelligence.api] [c5a794b6-9bf7-4451-9d3f-addadafb8ace] Started GET /bids
+2026-10-25 21:21:54,232 [INFO] [rfp_intelligence.api] [c5a794b6-9bf7-4451-9d3f-addadafb8ace] Completed GET /bids status=200 in 3.0ms
+2026-10-25 21:21:54,415 [INFO] [rfp_intelligence.api] [ba87439e-e2e8-4e04-9bc7-a248d4cc4c36] Started GET /bids
+2026-10-25 21:21:54,419 [INFO] [rfp_intelligence.api] [ba87439e-e2e8-4e04-9bc7-a248d4cc4c36] Completed GET /bids status=200 in 3.53ms
+2026-10-25 21:21:54,585 [INFO] [rfp_intelligence.api] [e1b81124-97e3-45a8-9611-b065d7a51626] Started GET /bids
+2026-10-25 21:21:54,588 [INFO] [rfp_intelligence.api] [e1b81124-97e3-45a8-9611-b065d7a51626] Completed GET /bids status=200 in 3.74ms
+2026-10-25 21:21:54,818 [INFO] [rfp_intelligence.api] [986e9b8b-17ee-4087-95bf-6be85fe4e903] Started GET /bids
+2026-10-25 21:21:54,822 [INFO] [rfp_intelligence.api] [986e9b8b-17ee-4087-95bf-6be85fe4e903] Completed GET /bids status=200 in 3.54ms
+2026-10-25 21:21:55,080 [INFO] [rfp_intelligence.api] [17e420e2-f097-4a7c-8231-0b030123eca1] Started GET /telemetry/latest
+2026-10-25 21:21:55,082 [INFO] [rfp_intelligence.api] [17e420e2-f097-4a7c-8231-0b030123eca1] Completed GET /telemetry/latest status=200 in 2.02ms
+2026-10-25 21:22:06,024 [INFO] [rfp_intelligence.api] [b3e87f37-f720-412c-b487-aec44b7b5e6b] Started GET /health
+2026-10-25 21:22:06,026 [INFO] [rfp_intelligence.api] [b3e87f37-f720-412c-b487-aec44b7b5e6b] Completed GET /health status=200 in 2.0ms
+2026-10-25 21:22:06,335 [INFO] [rfp_intelligence.api] [d6242c4e-c808-444b-8950-bafba5f643e3] Started GET /bids
+2026-10-25 21:22:06,351 [INFO] [rfp_intelligence.api] [d6242c4e-c808-444b-8950-bafba5f643e3] Completed GET /bids status=200 in 16.43ms
+2026-10-25 21:22:06,707 [INFO] [rfp_intelligence.api] [cd184dd8-f025-458c-9566-63826beb130c] Started GET /bids
+2026-10-25 21:22:06,717 [INFO] [rfp_intelligence.api] [cd184dd8-f025-458c-9566-63826beb130c] Completed GET /bids status=200 in 10.45ms
+2026-10-25 21:22:07,050 [INFO] [rfp_intelligence.api] [b256226a-8a19-4123-9b3c-73961b68a535] Started GET /bids
+2026-10-25 21:22:07,056 [INFO] [rfp_intelligence.api] [b256226a-8a19-4123-9b3c-73961b68a535] Completed GET /bids status=200 in 6.01ms
+2026-10-25 21:23:14,515 [INFO] [rfp_intelligence.api] [41c1cac8-bf07-45ee-b0f6-bd4508aa1aa0] Started GET /health
+2026-10-25 21:23:14,519 [INFO] [rfp_intelligence.api] [41c1cac8-bf07-45ee-b0f6-bd4508aa1aa0] Completed GET /health status=200 in 3.56ms
+2026-10-25 21:23:14,776 [INFO] [rfp_intelligence.api] [69932201-f5c1-43bd-902c-bfe6e4c77ca3] Started GET /bids
+2026-10-25 21:23:14,780 [INFO] [rfp_intelligence.api] [69932201-f5c1-43bd-902c-bfe6e4c77ca3] Completed GET /bids status=200 in 4.04ms
+2026-10-25 21:23:15,108 [INFO] [rfp_intelligence.api] [a30a633e-fb8a-497a-bc3e-f953d0fc0e7b] Started GET /bids
+2026-10-25 21:23:15,112 [INFO] [rfp_intelligence.api] [a30a633e-fb8a-497a-bc3e-f953d0fc0e7b] Completed GET /bids status=200 in 3.57ms
+2026-10-25 21:23:15,437 [INFO] [rfp_intelligence.api] [0c785b5a-845b-4b42-9979-000a409744d7] Started GET /bids
+2026-10-25 21:23:15,445 [INFO] [rfp_intelligence.api] [0c785b5a-845b-4b42-9979-000a409744d7] Completed GET /bids status=200 in 6.56ms
+2026-10-25 21:23:15,845 [INFO] [rfp_intelligence.api] [1b6089c1-27fe-405e-8be8-23d968854821] Started GET /bids
+2026-10-25 21:23:15,855 [INFO] [rfp_intelligence.api] [1b6089c1-27fe-405e-8be8-23d968854821] Completed GET /bids status=200 in 10.09ms
+2026-10-25 21:23:17,459 [INFO] [rfp_intelligence.api] [f5069808-e0fc-42b4-b447-30cf4da37e53] Started GET /telemetry/latest
+2026-10-25 21:23:17,462 [INFO] [rfp_intelligence.api] [f5069808-e0fc-42b4-b447-30cf4da37e53] Completed GET /telemetry/latest status=200 in 3.53ms
+2026-10-25 21:23:47,899 [INFO] [rfp_intelligence.api] [6c813b8c-eca9-402f-9fb5-1a9b6676cba2] Started GET /health
+2026-10-25 21:23:47,902 [INFO] [rfp_intelligence.api] [6c813b8c-eca9-402f-9fb5-1a9b6676cba2] Completed GET /health status=200 in 2.71ms
+2026-10-25 21:23:48,190 [INFO] [rfp_intelligence.api] [67683b00-baa2-4692-864e-1ea52515821a] Started GET /bids
+2026-10-25 21:23:48,201 [INFO] [rfp_intelligence.api] [67683b00-baa2-4692-864e-1ea52515821a] Completed GET /bids status=200 in 10.75ms
+2026-10-25 21:23:48,550 [INFO] [rfp_intelligence.api] [f6f3a8fb-6a10-4540-a78e-ea29458a46de] Started GET /bids
+2026-10-25 21:23:48,556 [INFO] [rfp_intelligence.api] [f6f3a8fb-6a10-4540-a78e-ea29458a46de] Completed GET /bids status=200 in 6.58ms
+2026-10-25 21:23:48,900 [INFO] [rfp_intelligence.api] [91a4d3ee-1f56-4886-9c97-949fd490cc50] Started GET /bids
+2026-10-25 21:23:48,905 [INFO] [rfp_intelligence.api] [91a4d3ee-1f56-4886-9c97-949fd490cc50] Completed GET /bids status=200 in 6.66ms
+2026-10-25 21:23:49,283 [INFO] [rfp_intelligence.api] [f9baa4ee-168b-4e08-8760-70ff12148bb5] Started GET /bids
+2026-10-25 21:23:49,289 [INFO] [rfp_intelligence.api] [f9baa4ee-168b-4e08-8760-70ff12148bb5] Completed GET /bids status=200 in 5.56ms
+2026-10-25 21:23:49,711 [INFO] [rfp_intelligence.api] [7c169d4e-3c70-4a39-aed5-ce1e00d1cbc2] Started GET /telemetry/latest
+2026-10-25 21:23:49,713 [INFO] [rfp_intelligence.api] [7c169d4e-3c70-4a39-aed5-ce1e00d1cbc2] Completed GET /telemetry/latest status=200 in 2.1ms
+2026-10-25 21:23:51,515 [INFO] [rfp_intelligence.api] [bd6c3680-e57c-470e-943b-48fbd428d06f] Started GET /health
+2026-10-25 21:23:51,517 [INFO] [rfp_intelligence.api] [bd6c3680-e57c-470e-943b-48fbd428d06f] Completed GET /health status=200 in 2.02ms
+2026-10-25 21:23:51,839 [INFO] [rfp_intelligence.api] [8940df03-9a4d-4d4b-9938-5aacda3d2f1e] Started GET /bids
+2026-10-25 21:23:51,848 [INFO] [rfp_intelligence.api] [8940df03-9a4d-4d4b-9938-5aacda3d2f1e] Completed GET /bids status=200 in 9.34ms
+2026-10-25 21:23:52,211 [INFO] [rfp_intelligence.api] [7f4b5a81-9938-4134-810e-43e63e40c3ef] Started GET /bids
+2026-10-25 21:23:52,219 [INFO] [rfp_intelligence.api] [7f4b5a81-9938-4134-810e-43e63e40c3ef] Completed GET /bids status=200 in 8.15ms
+2026-10-25 21:23:52,584 [INFO] [rfp_intelligence.api] [bb481810-29a7-490e-b39d-23692cccabc9] Started GET /bids
+2026-10-25 21:23:52,594 [INFO] [rfp_intelligence.api] [bb481810-29a7-490e-b39d-23692cccabc9] Completed GET /bids status=200 in 9.7ms
+2026-10-25 21:23:52,959 [INFO] [rfp_intelligence.api] [d87a1de2-3ab1-4ad5-8892-249f07df3550] Started GET /bids
+2026-10-25 21:23:52,967 [INFO] [rfp_intelligence.api] [d87a1de2-3ab1-4ad5-8892-249f07df3550] Completed GET /bids status=200 in 7.05ms
+2026-10-25 21:23:53,321 [INFO] [rfp_intelligence.api] [d9ee3752-da59-48c6-b715-1e8631bda248] Started GET /telemetry/latest
+2026-10-25 21:23:53,322 [INFO] [rfp_intelligence.api] [d9ee3752-da59-48c6-b715-1e8631bda248] Completed GET /telemetry/latest status=200 in 0.93ms
+2026-10-25 21:23:53,709 [INFO] [rfp_intelligence.api] [0ee204ee-c3c4-41b6-abde-0289264b2b9f] Started GET /health
+2026-10-25 21:23:53,712 [INFO] [rfp_intelligence.api] [0ee204ee-c3c4-41b6-abde-0289264b2b9f] Completed GET /health status=200 in 2.2ms
+2026-10-25 21:23:54,051 [INFO] [rfp_intelligence.api] [d8ef21a1-4742-49f4-bed6-f5da14cf7c77] Started GET /bids
+2026-10-25 21:23:54,063 [INFO] [rfp_intelligence.api] [d8ef21a1-4742-49f4-bed6-f5da14cf7c77] Completed GET /bids status=200 in 11.93ms
+2026-10-25 21:23:54,440 [INFO] [rfp_intelligence.api] [7ae9eaf2-5d1a-4c59-aa15-8c3ecbf9d1ae] Started GET /bids
+2026-10-25 21:23:54,451 [INFO] [rfp_intelligence.api] [7ae9eaf2-5d1a-4c59-aa15-8c3ecbf9d1ae] Completed GET /bids status=200 in 12.07ms
+2026-10-25 21:23:54,794 [INFO] [rfp_intelligence.api] [4dbc2397-8a0d-429c-bab5-b35cea6c96b6] Started GET /bids
+2026-10-25 21:23:54,804 [INFO] [rfp_intelligence.api] [4dbc2397-8a0d-429c-bab5-b35cea6c96b6] Completed GET /bids status=200 in 9.55ms
+2026-10-25 21:23:55,127 [INFO] [rfp_intelligence.api] [16a133af-f4c0-49fd-a948-3fa877fe4722] Started POST /upload
+2026-10-25 21:23:55,195 [INFO] [rfp_intelligence.api] [16a133af-f4c0-49fd-a948-3fa877fe4722] Processing upload for file='Bid1.zip', bid_id='None', overwrite=True
+2026-10-25 21:23:55,303 [INFO] [rfp_intelligence.api] [16a133af-f4c0-49fd-a948-3fa877fe4722] Successfully extracted 4 files into D:\RFP-Intelligence-Platform\data\raw\Bid1
+2026-10-25 21:23:55,304 [INFO] [rfp_intelligence.api] [16a133af-f4c0-49fd-a948-3fa877fe4722] Completed POST /upload status=200 in 176.9ms
+2026-10-25 21:23:55,652 [INFO] [rfp_intelligence.api] [179dd288-2097-45d4-a36d-425dcc2bd1f1] Started POST /upload
+2026-10-25 21:23:55,656 [INFO] [rfp_intelligence.api] [179dd288-2097-45d4-a36d-425dcc2bd1f1] Processing upload for file='Bid2.zip', bid_id='None', overwrite=True
+2026-10-25 21:23:55,674 [INFO] [rfp_intelligence.api] [179dd288-2097-45d4-a36d-425dcc2bd1f1] Successfully extracted 5 files into D:\RFP-Intelligence-Platform\data\raw\Bid2
+2026-10-25 21:23:55,674 [INFO] [rfp_intelligence.api] [179dd288-2097-45d4-a36d-425dcc2bd1f1] Completed POST /upload status=200 in 22.32ms
+2026-10-25 21:23:56,056 [INFO] [rfp_intelligence.api] [46c431ec-da20-4dda-be0d-53cdf9f3cf37] Started GET /health
+2026-10-25 21:23:56,057 [INFO] [rfp_intelligence.api] [46c431ec-da20-4dda-be0d-53cdf9f3cf37] Completed GET /health status=200 in 1.01ms
+2026-10-25 21:23:56,400 [INFO] [rfp_intelligence.api] [d1ece6af-1ef4-4625-9cc1-f11e40ee09e9] Started GET /bids
+2026-10-25 21:23:56,413 [INFO] [rfp_intelligence.api] [d1ece6af-1ef4-4625-9cc1-f11e40ee09e9] Completed GET /bids status=200 in 12.9ms
+2026-10-25 21:23:56,800 [INFO] [rfp_intelligence.api] [2c47e9f1-4ca0-4316-afe0-57611aaeadf2] Started GET /bids
+2026-10-25 21:23:56,811 [INFO] [rfp_intelligence.api] [2c47e9f1-4ca0-4316-afe0-57611aaeadf2] Completed GET /bids status=200 in 10.62ms
+2026-10-25 21:23:57,209 [INFO] [rfp_intelligence.api] [3aabec29-e1b5-4e11-8167-9a1439702763] Started GET /bids
+2026-10-25 21:23:57,215 [INFO] [rfp_intelligence.api] [3aabec29-e1b5-4e11-8167-9a1439702763] Completed GET /bids status=200 in 6.62ms
+2026-10-25 21:23:57,631 [INFO] [rfp_intelligence.api] [4a992e92-58ed-4153-be87-f5daa0e83a58] Started GET /bids
+2026-10-25 21:23:57,644 [INFO] [rfp_intelligence.api] [4a992e92-58ed-4153-be87-f5daa0e83a58] Completed GET /bids status=200 in 13.57ms
+2026-10-25 21:23:58,066 [INFO] [rfp_intelligence.api] [878a4b00-99de-4c7f-be5c-a896823c2f12] Started GET /telemetry/latest
+2026-10-25 21:23:58,069 [INFO] [rfp_intelligence.api] [878a4b00-99de-4c7f-be5c-a896823c2f12] Completed GET /telemetry/latest status=200 in 3.03ms
+2026-10-25 21:24:16,725 [INFO] [rfp_intelligence.api] [d60cda33-1fc1-411b-825b-76a33ba1f400] Started GET /health
+2026-10-25 21:24:16,727 [INFO] [rfp_intelligence.api] [d60cda33-1fc1-411b-825b-76a33ba1f400] Completed GET /health status=200 in 2.04ms
+2026-10-25 21:24:17,109 [INFO] [rfp_intelligence.api] [43de0600-140a-430c-b4ed-4d0a0299f550] Started GET /bids
+2026-10-25 21:24:17,121 [INFO] [rfp_intelligence.api] [43de0600-140a-430c-b4ed-4d0a0299f550] Completed GET /bids status=200 in 11.57ms
+2026-10-25 21:24:17,330 [INFO] [rfp_intelligence.api] [4014f318-2442-4b7a-a358-1ab75751fdfe] Started GET /health
+2026-10-25 21:24:17,332 [INFO] [rfp_intelligence.api] [4014f318-2442-4b7a-a358-1ab75751fdfe] Completed GET /health status=200 in 2.01ms
+2026-10-25 21:24:17,538 [INFO] [rfp_intelligence.api] [786bb16d-5d01-47dc-8f53-4af3375a48ca] Started GET /bids
+2026-10-25 21:24:17,546 [INFO] [rfp_intelligence.api] [786bb16d-5d01-47dc-8f53-4af3375a48ca] Completed GET /bids status=200 in 8.59ms
+2026-10-25 21:24:17,761 [INFO] [rfp_intelligence.api] [67878829-f3ac-4369-aea9-1b151b95e4de] Started GET /bids
+2026-10-25 21:24:17,772 [INFO] [rfp_intelligence.api] [67878829-f3ac-4369-aea9-1b151b95e4de] Completed GET /bids status=200 in 11.27ms
+2026-10-25 21:24:17,965 [INFO] [rfp_intelligence.api] [c635aff0-a101-4fde-9b21-238da9702a62] Started GET /bids
+2026-10-25 21:24:17,974 [INFO] [rfp_intelligence.api] [c635aff0-a101-4fde-9b21-238da9702a62] Completed GET /bids status=200 in 9.18ms
+2026-10-25 21:24:18,153 [INFO] [rfp_intelligence.api] [abd4a47f-7671-46bb-80de-938386a6f205] Started GET /bids
+2026-10-25 21:24:18,161 [INFO] [rfp_intelligence.api] [abd4a47f-7671-46bb-80de-938386a6f205] Completed GET /bids status=200 in 7.88ms
+2026-10-25 21:24:18,433 [INFO] [rfp_intelligence.api] [33a497f9-36a3-40fe-9da1-116454e418a9] Started GET /bids
+2026-10-25 21:24:18,445 [INFO] [rfp_intelligence.api] [33a497f9-36a3-40fe-9da1-116454e418a9] Completed GET /bids status=200 in 12.43ms
+2026-10-25 21:24:18,807 [INFO] [rfp_intelligence.api] [813fba86-3a28-4e64-8ca6-23f55101b24a] Started POST /index
+2026-10-25 21:24:18,808 [INFO] [rfp_intelligence.api] [813fba86-3a28-4e64-8ca6-23f55101b24a] Starting document indexing for path='data/raw' (force=True)
+2026-10-25 21:24:18,810 [INFO] [rfp_intelligence.ingestion.pipeline] [813fba86-3a28-4e64-8ca6-23f55101b24a] Processing bid 'Bid1' in data\raw\Bid1 (force=True)...
+2026-10-25 21:24:19,089 [INFO] [rfp_intelligence.search.vector_store] [813fba86-3a28-4e64-8ca6-23f55101b24a] Deleted old chunks for file Addendum 1 RFP JA-207652 Student and Staff Computing Devices.pdf (bid=Bid1) from ChromaDB.
+2026-10-25 21:24:19,116 [INFO] [rfp_intelligence.search.keyword_store] [813fba86-3a28-4e64-8ca6-23f55101b24a] Deleted 5 BM25 chunks for Addendum 1 RFP JA-207652 Student and Staff Computing Devices.pdf (bid=Bid1).
+2026-10-25 21:24:19,116 [INFO] [rfp_intelligence.ingestion.pipeline] [813fba86-3a28-4e64-8ca6-23f55101b24a] Parsing & chunking Addendum 1 RFP JA-207652 Student and Staff Computing Devices.pdf...
+2026-10-25 21:24:19,276 [INFO] [rfp_intelligence.search.vector_store] [813fba86-3a28-4e64-8ca6-23f55101b24a] Deleted old chunks for file Addendum 2 RFP JA-207652 Student and Staff Computing Devices.pdf (bid=Bid1) from ChromaDB.
+2026-10-25 21:24:19,301 [INFO] [rfp_intelligence.search.keyword_store] [813fba86-3a28-4e64-8ca6-23f55101b24a] Deleted 1 BM25 chunks for Addendum 2 RFP JA-207652 Student and Staff Computing Devices.pdf (bid=Bid1).
+2026-10-25 21:24:19,302 [INFO] [rfp_intelligence.ingestion.pipeline] [813fba86-3a28-4e64-8ca6-23f55101b24a] Parsing & chunking Addendum 2 RFP JA-207652 Student and Staff Computing Devices.pdf...
+2026-10-25 21:24:19,488 [INFO] [rfp_intelligence.search.vector_store] [813fba86-3a28-4e64-8ca6-23f55101b24a] Deleted old chunks for file JA-207652 Student and Staff Computing Devices FINAL.pdf (bid=Bid1) from ChromaDB.
+2026-10-25 21:24:19,494 [INFO] [rfp_intelligence.search.keyword_store] [813fba86-3a28-4e64-8ca6-23f55101b24a] Deleted 62 BM25 chunks for JA-207652 Student and Staff Computing Devices FINAL.pdf (bid=Bid1).
+2026-10-25 21:24:19,494 [INFO] [rfp_intelligence.ingestion.pipeline] [813fba86-3a28-4e64-8ca6-23f55101b24a] Parsing & chunking JA-207652 Student and Staff Computing Devices FINAL.pdf...
+2026-10-25 21:24:21,866 [WARNING] [rfp_intelligence.ingestion.parser] [813fba86-3a28-4e64-8ca6-23f55101b24a] JA-207652 Student and Staff Computing Devices FINAL.pdf physical p.54: Low text detected (4 chars, 0 images, 262 vector drawings). Attempting OCR fallback...
+2026-10-25 21:24:24,352 [INFO] [rfp_intelligence.ingestion.parser] [813fba86-3a28-4e64-8ca6-23f55101b24a] JA-207652 Student and Staff Computing Devices FINAL.pdf physical p.54: OCR recovered 5552 characters.
+2026-10-25 21:24:27,004 [WARNING] [rfp_intelligence.ingestion.parser] [813fba86-3a28-4e64-8ca6-23f55101b24a] JA-207652 Student and Staff Computing Devices FINAL.pdf physical p.55: Low text detected (0 chars, 0 images, 199 vector drawings). Attempting OCR fallback...
+2026-10-25 21:24:30,176 [INFO] [rfp_intelligence.ingestion.parser] [813fba86-3a28-4e64-8ca6-23f55101b24a] JA-207652 Student and Staff Computing Devices FINAL.pdf physical p.55: OCR recovered 8144 characters.
+2026-10-25 21:24:32,212 [WARNING] [rfp_intelligence.ingestion.parser] [813fba86-3a28-4e64-8ca6-23f55101b24a] JA-207652 Student and Staff Computing Devices FINAL.pdf physical p.56: Low text detected (0 chars, 0 images, 185 vector drawings). Attempting OCR fallback...
+2026-10-25 21:24:34,612 [INFO] [rfp_intelligence.ingestion.parser] [813fba86-3a28-4e64-8ca6-23f55101b24a] JA-207652 Student and Staff Computing Devices FINAL.pdf physical p.56: OCR recovered 6113 characters.
+2026-10-25 21:24:36,460 [WARNING] [rfp_intelligence.ingestion.parser] [813fba86-3a28-4e64-8ca6-23f55101b24a] JA-207652 Student and Staff Computing Devices FINAL.pdf physical p.57: Low text detected (0 chars, 0 images, 198 vector drawings). Attempting OCR fallback...
+2026-10-25 21:24:39,019 [INFO] [rfp_intelligence.ingestion.parser] [813fba86-3a28-4e64-8ca6-23f55101b24a] JA-207652 Student and Staff Computing Devices FINAL.pdf physical p.57: OCR recovered 6770 characters.
+2026-10-25 21:24:40,178 [WARNING] [rfp_intelligence.ingestion.parser] [813fba86-3a28-4e64-8ca6-23f55101b24a] JA-207652 Student and Staff Computing Devices FINAL.pdf physical p.58: Low text detected (0 chars, 0 images, 216 vector drawings). Attempting OCR fallback...
+2026-10-25 21:24:42,374 [INFO] [rfp_intelligence.ingestion.parser] [813fba86-3a28-4e64-8ca6-23f55101b24a] JA-207652 Student and Staff Computing Devices FINAL.pdf physical p.58: OCR recovered 6134 characters.
+2026-10-25 21:24:42,782 [WARNING] [rfp_intelligence.ingestion.parser] [813fba86-3a28-4e64-8ca6-23f55101b24a] JA-207652 Student and Staff Computing Devices FINAL.pdf physical p.59: Low text detected (0 chars, 0 images, 51 vector drawings). Attempting OCR fallback...
+2026-10-25 21:24:43,670 [INFO] [rfp_intelligence.ingestion.parser] [813fba86-3a28-4e64-8ca6-23f55101b24a] JA-207652 Student and Staff Computing Devices FINAL.pdf physical p.59: OCR recovered 2317 characters.
+2026-10-25 21:24:44,676 [INFO] [rfp_intelligence.search.vector_store] [813fba86-3a28-4e64-8ca6-23f55101b24a] Deleted old chunks for file Student and Staff Computing Devices __SOURCING #168884__ - Bid Information - {3} _ BidNet Direct.html (bid=Bid1) from ChromaDB.
+2026-10-25 21:24:44,679 [INFO] [rfp_intelligence.search.keyword_store] [813fba86-3a28-4e64-8ca6-23f55101b24a] Deleted 6 BM25 chunks for Student and Staff Computing Devices __SOURCING #168884__ - Bid Information - {3} _ BidNet Direct.html (bid=Bid1).
+2026-10-25 21:24:44,680 [INFO] [rfp_intelligence.ingestion.pipeline] [813fba86-3a28-4e64-8ca6-23f55101b24a] Parsing & chunking Student and Staff Computing Devices __SOURCING #168884__ - Bid Information - {3} _ BidNet Direct.html...
+2026-10-25 21:24:44,711 [INFO] [rfp_intelligence.ingestion.pipeline] [813fba86-3a28-4e64-8ca6-23f55101b24a] Bid 'Bid1' processed: 4 files processed, 0 skipped, 74 chunks generated.
+2026-10-25 21:24:44,711 [INFO] [rfp_intelligence.ingestion.pipeline] [813fba86-3a28-4e64-8ca6-23f55101b24a] Processing bid 'Bid2' in data\raw\Bid2 (force=True)...
+2026-10-25 21:24:44,769 [INFO] [rfp_intelligence.search.vector_store] [813fba86-3a28-4e64-8ca6-23f55101b24a] Deleted old chunks for file PORFP_-_Dell_Laptop_Final.pdf (bid=Bid2) from ChromaDB.
+2026-10-25 21:24:44,772 [INFO] [rfp_intelligence.search.keyword_store] [813fba86-3a28-4e64-8ca6-23f55101b24a] Deleted 4 BM25 chunks for PORFP_-_Dell_Laptop_Final.pdf (bid=Bid2).
+2026-10-25 21:24:44,772 [INFO] [rfp_intelligence.ingestion.pipeline] [813fba86-3a28-4e64-8ca6-23f55101b24a] Parsing & chunking PORFP_-_Dell_Laptop_Final.pdf...
+2026-10-25 21:24:44,852 [INFO] [rfp_intelligence.search.vector_store] [813fba86-3a28-4e64-8ca6-23f55101b24a] Deleted old chunks for file Dell_Laptop_Specs.pdf (bid=Bid2) from ChromaDB.
+2026-10-25 21:24:44,854 [INFO] [rfp_intelligence.search.keyword_store] [813fba86-3a28-4e64-8ca6-23f55101b24a] Deleted 3 BM25 chunks for Dell_Laptop_Specs.pdf (bid=Bid2).
+2026-10-25 21:24:44,854 [INFO] [rfp_intelligence.ingestion.pipeline] [813fba86-3a28-4e64-8ca6-23f55101b24a] Parsing & chunking Dell_Laptop_Specs.pdf...
+2026-10-25 21:24:44,916 [INFO] [rfp_intelligence.search.vector_store] [813fba86-3a28-4e64-8ca6-23f55101b24a] Deleted old chunks for file Contract_Affidavit.pdf (bid=Bid2) from ChromaDB.
+2026-10-25 21:24:44,918 [INFO] [rfp_intelligence.search.keyword_store] [813fba86-3a28-4e64-8ca6-23f55101b24a] Deleted 3 BM25 chunks for Contract_Affidavit.pdf (bid=Bid2).
+2026-10-25 21:24:44,918 [INFO] [rfp_intelligence.ingestion.pipeline] [813fba86-3a28-4e64-8ca6-23f55101b24a] Parsing & chunking Contract_Affidavit.pdf...
+2026-10-25 21:24:45,970 [INFO] [rfp_intelligence.search.vector_store] [813fba86-3a28-4e64-8ca6-23f55101b24a] Deleted old chunks for file Dell Laptops w_Extended Warranty - Bid Information - {3} _ BidNet Direct.html (bid=Bid2) from ChromaDB.
+2026-10-25 21:24:45,971 [INFO] [rfp_intelligence.search.keyword_store] [813fba86-3a28-4e64-8ca6-23f55101b24a] Deleted 5 BM25 chunks for Dell Laptops w_Extended Warranty - Bid Information - {3} _ BidNet Direct.html (bid=Bid2).
+2026-10-25 21:24:45,971 [INFO] [rfp_intelligence.ingestion.pipeline] [813fba86-3a28-4e64-8ca6-23f55101b24a] Parsing & chunking Dell Laptops w_Extended Warranty - Bid Information - {3} _ BidNet Direct.html...
+2026-10-25 21:24:46,107 [INFO] [rfp_intelligence.search.vector_store] [813fba86-3a28-4e64-8ca6-23f55101b24a] Deleted old chunks for file Mercury_Affidavit.pdf (bid=Bid2) from ChromaDB.
+2026-10-25 21:24:46,107 [INFO] [rfp_intelligence.search.keyword_store] [813fba86-3a28-4e64-8ca6-23f55101b24a] Deleted 1 BM25 chunks for Mercury_Affidavit.pdf (bid=Bid2).
+2026-10-25 21:24:46,107 [INFO] [rfp_intelligence.ingestion.pipeline] [813fba86-3a28-4e64-8ca6-23f55101b24a] Parsing & chunking Mercury_Affidavit.pdf...
+2026-10-25 21:24:46,118 [INFO] [rfp_intelligence.ingestion.pipeline] [813fba86-3a28-4e64-8ca6-23f55101b24a] Bid 'Bid2' processed: 5 files processed, 0 skipped, 16 chunks generated.
+2026-10-25 21:24:48,691 [INFO] [rfp_intelligence.search.vector_store] [813fba86-3a28-4e64-8ca6-23f55101b24a] Upserted 74 chunks into ChromaDB.
+2026-10-25 21:24:48,713 [INFO] [rfp_intelligence.search.keyword_store] [813fba86-3a28-4e64-8ca6-23f55101b24a] BM25 index updated with 74 chunks (total: 76).
+2026-10-25 21:24:48,713 [INFO] [rfp_intelligence.search.hybrid_retriever] [813fba86-3a28-4e64-8ca6-23f55101b24a] HybridRetriever successfully indexed 74 chunks.
+2026-10-25 21:24:49,390 [INFO] [rfp_intelligence.search.vector_store] [813fba86-3a28-4e64-8ca6-23f55101b24a] Upserted 16 chunks into ChromaDB.
+2026-10-25 21:24:49,422 [INFO] [rfp_intelligence.search.keyword_store] [813fba86-3a28-4e64-8ca6-23f55101b24a] BM25 index updated with 16 chunks (total: 92).
+2026-10-25 21:24:49,422 [INFO] [rfp_intelligence.search.hybrid_retriever] [813fba86-3a28-4e64-8ca6-23f55101b24a] HybridRetriever successfully indexed 16 chunks.
+2026-10-25 21:24:49,440 [INFO] [rfp_intelligence.api] [813fba86-3a28-4e64-8ca6-23f55101b24a] Completed POST /index status=200 in 30632.9ms
+2026-10-25 21:25:55,483 [INFO] [rfp_intelligence.api] [d73e7d3c-c69d-4ee6-ab3f-10376326ed3c] Started GET /health
+2026-10-25 21:25:55,485 [INFO] [rfp_intelligence.api] [d73e7d3c-c69d-4ee6-ab3f-10376326ed3c] Completed GET /health status=200 in 1.51ms
+2026-10-25 21:25:55,668 [INFO] [rfp_intelligence.api] [9ce54c61-fcd2-4851-b1cd-134350feef72] Started GET /bids
+2026-10-25 21:25:55,671 [INFO] [rfp_intelligence.api] [9ce54c61-fcd2-4851-b1cd-134350feef72] Completed GET /bids status=200 in 3.0ms
+2026-10-25 21:25:55,971 [INFO] [rfp_intelligence.api] [765177f2-cadf-4e60-84c2-16620c073fcb] Started GET /bids
+2026-10-25 21:25:55,977 [INFO] [rfp_intelligence.api] [765177f2-cadf-4e60-84c2-16620c073fcb] Completed GET /bids status=200 in 5.59ms
+2026-10-25 21:25:56,325 [INFO] [rfp_intelligence.api] [c2055e2e-7c34-407d-b4d9-d02258b9e3e4] Started GET /bids
+2026-10-25 21:25:56,332 [INFO] [rfp_intelligence.api] [c2055e2e-7c34-407d-b4d9-d02258b9e3e4] Completed GET /bids status=200 in 5.88ms
+2026-10-25 21:25:56,716 [INFO] [rfp_intelligence.api] [903cc9c2-bd30-4016-84f9-baff0bcd096f] Started GET /bids
+2026-10-25 21:25:56,726 [INFO] [rfp_intelligence.api] [903cc9c2-bd30-4016-84f9-baff0bcd096f] Completed GET /bids status=200 in 10.53ms
+2026-10-25 21:25:57,151 [INFO] [rfp_intelligence.api] [77384e20-bed0-4265-bffe-a0bc74828412] Started GET /telemetry/latest
+2026-10-25 21:25:57,155 [INFO] [rfp_intelligence.api] [77384e20-bed0-4265-bffe-a0bc74828412] Completed GET /telemetry/latest status=200 in 4.07ms
+2026-10-25 21:26:43,520 [INFO] [rfp_intelligence.api] [bc5140a8-79e5-4a57-91ea-b14601cb4522] Started GET /health
+2026-10-25 21:26:43,521 [INFO] [rfp_intelligence.api] [bc5140a8-79e5-4a57-91ea-b14601cb4522] Completed GET /health status=200 in 1.21ms
+2026-10-25 21:26:43,870 [INFO] [rfp_intelligence.api] [35c1ad86-5c63-4cdf-b46a-86d5dd20a412] Started GET /bids
+2026-10-25 21:26:43,881 [INFO] [rfp_intelligence.api] [35c1ad86-5c63-4cdf-b46a-86d5dd20a412] Completed GET /bids status=200 in 9.84ms
+2026-10-25 21:26:44,245 [INFO] [rfp_intelligence.api] [612eea2e-a67e-4e03-bee0-94a3b230db3b] Started GET /bids
+2026-10-25 21:26:44,253 [INFO] [rfp_intelligence.api] [612eea2e-a67e-4e03-bee0-94a3b230db3b] Completed GET /bids status=200 in 8.09ms
+2026-10-25 21:26:44,628 [INFO] [rfp_intelligence.api] [b22cf31e-6fd5-428a-9c45-3fd11a7303b5] Started GET /bids
+2026-10-25 21:26:44,637 [INFO] [rfp_intelligence.api] [b22cf31e-6fd5-428a-9c45-3fd11a7303b5] Completed GET /bids status=200 in 9.11ms
+2026-10-25 21:26:45,059 [INFO] [rfp_intelligence.api] [b7b1c96d-214d-4b43-8e4b-988c275afb97] Started GET /bids
+2026-10-25 21:26:45,067 [INFO] [rfp_intelligence.api] [b7b1c96d-214d-4b43-8e4b-988c275afb97] Completed GET /bids status=200 in 8.04ms
+2026-10-25 21:26:45,221 [INFO] [rfp_intelligence.api] [c7760f63-fef7-49e4-93db-151e915caaac] Started GET /health
+2026-10-25 21:26:45,223 [INFO] [rfp_intelligence.api] [c7760f63-fef7-49e4-93db-151e915caaac] Completed GET /health status=200 in 1.51ms
+2026-10-25 21:26:45,552 [INFO] [rfp_intelligence.api] [d967678a-2789-4575-892c-515684ae5251] Started GET /bids
+2026-10-25 21:26:45,563 [INFO] [rfp_intelligence.api] [d967678a-2789-4575-892c-515684ae5251] Completed GET /bids status=200 in 10.66ms
+2026-10-25 21:26:45,941 [INFO] [rfp_intelligence.api] [0e712cc9-c749-4678-8778-f20da9af29de] Started GET /bids
+2026-10-25 21:26:45,954 [INFO] [rfp_intelligence.api] [0e712cc9-c749-4678-8778-f20da9af29de] Completed GET /bids status=200 in 13.14ms
+2026-10-25 21:26:46,311 [INFO] [rfp_intelligence.api] [dbad3566-4f49-4a2f-abee-5a0d8a358d3a] Started GET /bids
+2026-10-25 21:26:46,319 [INFO] [rfp_intelligence.api] [dbad3566-4f49-4a2f-abee-5a0d8a358d3a] Completed GET /bids status=200 in 8.68ms
+2026-10-25 21:26:46,671 [INFO] [rfp_intelligence.api] [1a9267b2-3418-4ed2-8921-227ca61c7c32] Started GET /bids
+2026-10-25 21:26:46,683 [INFO] [rfp_intelligence.api] [1a9267b2-3418-4ed2-8921-227ca61c7c32] Completed GET /bids status=200 in 12.24ms
+2026-10-25 21:26:47,063 [INFO] [rfp_intelligence.api] [dfae2595-5777-41b4-a0f3-7c306de0620a] Started GET /telemetry/latest
+2026-10-25 21:26:47,066 [INFO] [rfp_intelligence.api] [dfae2595-5777-41b4-a0f3-7c306de0620a] Completed GET /telemetry/latest status=200 in 2.69ms
+2026-10-25 21:26:48,091 [INFO] [rfp_intelligence.api] [fac1e4ba-8ca0-454d-9e4e-936f651c8131] Started GET /health
+2026-10-25 21:26:48,092 [INFO] [rfp_intelligence.api] [fac1e4ba-8ca0-454d-9e4e-936f651c8131] Completed GET /health status=200 in 1.01ms
+2026-10-25 21:26:48,386 [INFO] [rfp_intelligence.api] [2992ca15-0cda-4678-90df-0ace16f0c763] Started GET /bids
+2026-10-25 21:26:48,395 [INFO] [rfp_intelligence.api] [2992ca15-0cda-4678-90df-0ace16f0c763] Completed GET /bids status=200 in 9.32ms
+2026-10-25 21:26:48,750 [INFO] [rfp_intelligence.api] [0f724327-bb8c-4bfd-998c-aab91f706d02] Started GET /bids
+2026-10-25 21:26:48,758 [INFO] [rfp_intelligence.api] [0f724327-bb8c-4bfd-998c-aab91f706d02] Completed GET /bids status=200 in 7.88ms
+2026-10-25 21:26:49,118 [INFO] [rfp_intelligence.api] [6cdd4565-251b-408d-8c95-b489108a49af] Started GET /bids
+2026-10-25 21:26:49,128 [INFO] [rfp_intelligence.api] [6cdd4565-251b-408d-8c95-b489108a49af] Completed GET /bids status=200 in 10.05ms
+2026-10-25 21:26:49,439 [INFO] [rfp_intelligence.api] [b3a43e22-cc97-41c9-97c0-9806a39f3f2b] Started GET /bids
+2026-10-25 21:26:49,444 [INFO] [rfp_intelligence.api] [b3a43e22-cc97-41c9-97c0-9806a39f3f2b] Completed GET /bids status=200 in 5.05ms
+2026-10-25 21:26:49,769 [INFO] [rfp_intelligence.api] [71019922-4bc2-4731-83ca-63f56dc3c7e5] Started GET /search
+2026-10-25 21:26:50,120 [INFO] [rfp_intelligence.api] [71019922-4bc2-4731-83ca-63f56dc3c7e5] Completed GET /search status=200 in 352.99ms
+2026-10-25 21:26:50,532 [INFO] [rfp_intelligence.api] [51116c2a-4c4b-4c57-81f5-a688e2b20c04] Started GET /telemetry/latest
+2026-10-25 21:26:50,535 [INFO] [rfp_intelligence.api] [51116c2a-4c4b-4c57-81f5-a688e2b20c04] Completed GET /telemetry/latest status=200 in 2.55ms
+2026-10-25 21:27:21,570 [INFO] [rfp_intelligence.api] [f21a987b-b5cb-4774-81f6-35d3bd4db596] Started GET /health
+2026-10-25 21:27:21,571 [INFO] [rfp_intelligence.api] [f21a987b-b5cb-4774-81f6-35d3bd4db596] Completed GET /health status=200 in 1.98ms
+2026-10-25 21:27:21,913 [INFO] [rfp_intelligence.api] [08e3a4e0-0ebc-4eca-991a-60904ccf2860] Started GET /bids
+2026-10-25 21:27:21,927 [INFO] [rfp_intelligence.api] [08e3a4e0-0ebc-4eca-991a-60904ccf2860] Completed GET /bids status=200 in 12.79ms
+2026-10-25 21:27:22,268 [INFO] [rfp_intelligence.api] [86f1b6cc-2014-42b3-ad7c-1ab6c04b23d6] Started GET /bids
+2026-10-25 21:27:22,278 [INFO] [rfp_intelligence.api] [86f1b6cc-2014-42b3-ad7c-1ab6c04b23d6] Completed GET /bids status=200 in 10.18ms
+2026-10-25 21:27:22,647 [INFO] [rfp_intelligence.api] [3a15c78f-9c36-4d6e-9e97-f19fc926bf59] Started GET /bids
+2026-10-25 21:27:22,656 [INFO] [rfp_intelligence.api] [3a15c78f-9c36-4d6e-9e97-f19fc926bf59] Completed GET /bids status=200 in 9.04ms
+2026-10-25 21:27:23,037 [INFO] [rfp_intelligence.api] [108c0086-166d-4963-8362-8711311cfe34] Started GET /bids
+2026-10-25 21:27:23,049 [INFO] [rfp_intelligence.api] [108c0086-166d-4963-8362-8711311cfe34] Completed GET /bids status=200 in 12.15ms
+2026-10-25 21:27:23,429 [INFO] [rfp_intelligence.api] [665e9981-69f1-436f-99db-cac84491c252] Started POST /ask
+2026-10-25 21:27:23,434 [INFO] [rfp_intelligence.api] [665e9981-69f1-436f-99db-cac84491c252] Initiating Q&A for question='What is the final submission deadline for Bid1 after all addendums?' target_bid='None' (run_id=665e9981-69f1-436f-99db-cac84491c252)
+2026-10-25 21:27:23,529 [INFO] [rfp_intelligence.search.semantic_cache] [665e9981-69f1-436f-99db-cac84491c252] SemanticCache EXACT hit for query='What is the final submission deadline fo...' (bid=ALL)
+2026-10-25 21:27:23,546 [INFO] [rfp_intelligence.api] [665e9981-69f1-436f-99db-cac84491c252] Completed POST /ask status=200 in 116.92ms
+2026-10-25 21:27:23,974 [INFO] [rfp_intelligence.api] [78906b42-e284-4e3f-b0ae-5a393578a154] Started GET /telemetry/latest
+2026-10-25 21:27:23,979 [INFO] [rfp_intelligence.api] [78906b42-e284-4e3f-b0ae-5a393578a154] Completed GET /telemetry/latest status=200 in 6.58ms
+2026-10-25 21:28:37,995 [INFO] [rfp_intelligence.api] [81f6e25b-7a03-48f8-9449-64f592890b45] Started GET /health
+2026-10-25 21:28:37,997 [INFO] [rfp_intelligence.api] [81f6e25b-7a03-48f8-9449-64f592890b45] Completed GET /health status=200 in 2.08ms
+2026-10-25 21:28:38,240 [INFO] [rfp_intelligence.api] [95ff422c-b2b3-42d0-83dc-53dc0586fc96] Started GET /bids
+2026-10-25 21:28:38,244 [INFO] [rfp_intelligence.api] [95ff422c-b2b3-42d0-83dc-53dc0586fc96] Completed GET /bids status=200 in 5.07ms
+2026-10-25 21:28:38,590 [INFO] [rfp_intelligence.api] [ea25538f-32ac-40fc-b843-acdbcb195bcc] Started GET /bids
+2026-10-25 21:28:38,600 [INFO] [rfp_intelligence.api] [ea25538f-32ac-40fc-b843-acdbcb195bcc] Completed GET /bids status=200 in 10.12ms
+2026-10-25 21:28:38,875 [INFO] [rfp_intelligence.api] [9ea816f7-0cfa-4478-9c65-8eb5dc6fd884] Started GET /bids
+2026-10-25 21:28:38,878 [INFO] [rfp_intelligence.api] [9ea816f7-0cfa-4478-9c65-8eb5dc6fd884] Completed GET /bids status=200 in 3.53ms
+2026-10-25 21:28:39,215 [INFO] [rfp_intelligence.api] [411bf2f9-a1d0-438d-ae7a-157fe8166ba5] Started GET /bids
+2026-10-25 21:28:39,222 [INFO] [rfp_intelligence.api] [411bf2f9-a1d0-438d-ae7a-157fe8166ba5] Completed GET /bids status=200 in 6.91ms
+2026-10-25 21:28:39,637 [INFO] [rfp_intelligence.api] [152814e7-3427-4c6d-b08e-f96ac1d82f60] Started GET /telemetry/latest
+2026-10-25 21:28:39,640 [INFO] [rfp_intelligence.api] [152814e7-3427-4c6d-b08e-f96ac1d82f60] Completed GET /telemetry/latest status=200 in 2.52ms
+2026-10-25 21:29:17,340 [INFO] [rfp_intelligence.api] [2453345e-4804-4122-a7e3-afa70d550b93] Started GET /health
+2026-10-25 21:29:17,344 [INFO] [rfp_intelligence.api] [2453345e-4804-4122-a7e3-afa70d550b93] Completed GET /health status=200 in 3.17ms
+2026-10-25 21:29:17,675 [INFO] [rfp_intelligence.api] [e2bfc6c6-960d-4955-831b-6ff5b466fe87] Started GET /bids
+2026-10-25 21:29:17,683 [INFO] [rfp_intelligence.api] [e2bfc6c6-960d-4955-831b-6ff5b466fe87] Completed GET /bids status=200 in 9.13ms
+2026-10-25 21:29:18,011 [INFO] [rfp_intelligence.api] [f2b262a6-7664-4a7f-834f-5abffb2d08b8] Started GET /bids
+2026-10-25 21:29:18,020 [INFO] [rfp_intelligence.api] [f2b262a6-7664-4a7f-834f-5abffb2d08b8] Completed GET /bids status=200 in 8.77ms
+2026-10-25 21:29:18,365 [INFO] [rfp_intelligence.api] [795580cd-cfe2-4746-bbc4-6697cc7018f4] Started GET /bids
+2026-10-25 21:29:18,378 [INFO] [rfp_intelligence.api] [795580cd-cfe2-4746-bbc4-6697cc7018f4] Completed GET /bids status=200 in 12.44ms
+2026-10-25 21:29:18,685 [INFO] [rfp_intelligence.api] [ac0967fe-c51b-4128-9cae-9fca2f8c6f46] Started GET /bids
+2026-10-25 21:29:18,694 [INFO] [rfp_intelligence.api] [ac0967fe-c51b-4128-9cae-9fca2f8c6f46] Completed GET /bids status=200 in 8.61ms
+2026-10-25 21:29:19,030 [INFO] [rfp_intelligence.api] [5f7ed506-c58a-4e41-8aeb-5b38ca84304e] Started POST /ask
+2026-10-25 21:29:19,032 [INFO] [rfp_intelligence.api] [5f7ed506-c58a-4e41-8aeb-5b38ca84304e] Initiating Q&A for question='What is the final submission deadline for Bid1 after all addendums?' target_bid='None' (run_id=5f7ed506-c58a-4e41-8aeb-5b38ca84304e)
+2026-10-25 21:29:19,065 [INFO] [rfp_intelligence.search.semantic_cache] [5f7ed506-c58a-4e41-8aeb-5b38ca84304e] SemanticCache EXACT hit for query='What is the final submission deadline fo...' (bid=ALL)
+2026-10-25 21:29:19,080 [INFO] [rfp_intelligence.api] [5f7ed506-c58a-4e41-8aeb-5b38ca84304e] Completed POST /ask status=200 in 49.82ms
+2026-10-25 21:29:19,483 [INFO] [rfp_intelligence.api] [70445250-8806-4e0f-8f48-8fdf69b98e13] Started GET /telemetry/latest
+2026-10-25 21:29:19,487 [INFO] [rfp_intelligence.api] [70445250-8806-4e0f-8f48-8fdf69b98e13] Completed GET /telemetry/latest status=200 in 4.18ms
+2026-10-25 21:29:43,077 [INFO] [rfp_intelligence.api] [0f55f03b-765d-4726-ae5b-e14fed03c817] Started GET /health
+2026-10-25 21:29:43,078 [INFO] [rfp_intelligence.api] [0f55f03b-765d-4726-ae5b-e14fed03c817] Completed GET /health status=200 in 1.25ms
+2026-10-25 21:29:43,357 [INFO] [rfp_intelligence.api] [26c6afb3-e61d-4be7-9709-b0bfa6ebe21d] Started GET /bids
+2026-10-25 21:29:43,370 [INFO] [rfp_intelligence.api] [26c6afb3-e61d-4be7-9709-b0bfa6ebe21d] Completed GET /bids status=200 in 13.06ms
+2026-10-25 21:29:43,672 [INFO] [rfp_intelligence.api] [8820904e-9295-4724-9aaf-92babce7ed99] Started GET /bids
+2026-10-25 21:29:43,679 [INFO] [rfp_intelligence.api] [8820904e-9295-4724-9aaf-92babce7ed99] Completed GET /bids status=200 in 7.03ms
+2026-10-25 21:29:43,956 [INFO] [rfp_intelligence.api] [8419b92d-9f65-48be-b02d-a932d76d62a5] Started GET /bids
+2026-10-25 21:29:43,966 [INFO] [rfp_intelligence.api] [8419b92d-9f65-48be-b02d-a932d76d62a5] Completed GET /bids status=200 in 9.53ms
+2026-10-25 21:29:44,290 [INFO] [rfp_intelligence.api] [4318f1e7-80e9-42ec-89c8-f611114d7ec8] Started GET /bids
+2026-10-25 21:29:44,298 [INFO] [rfp_intelligence.api] [4318f1e7-80e9-42ec-89c8-f611114d7ec8] Completed GET /bids status=200 in 7.99ms
+2026-10-25 21:29:44,664 [INFO] [rfp_intelligence.api] [9e6574eb-4eef-41b4-be1a-48690f24306d] Started GET /telemetry/latest
+2026-10-25 21:29:44,666 [INFO] [rfp_intelligence.api] [9e6574eb-4eef-41b4-be1a-48690f24306d] Completed GET /telemetry/latest status=200 in 2.23ms
+2026-10-25 21:29:45,182 [INFO] [rfp_intelligence.api] [8781dac3-f05a-444d-a866-f8827113cf19] Started GET /health
+2026-10-25 21:29:45,183 [INFO] [rfp_intelligence.api] [8781dac3-f05a-444d-a866-f8827113cf19] Completed GET /health status=200 in 1.5ms
+2026-10-25 21:29:45,488 [INFO] [rfp_intelligence.api] [9c0830fb-0c5e-444e-bb94-aeb587e870bd] Started GET /bids
+2026-10-25 21:29:45,495 [INFO] [rfp_intelligence.api] [9c0830fb-0c5e-444e-bb94-aeb587e870bd] Completed GET /bids status=200 in 6.7ms
+2026-10-25 21:29:45,798 [INFO] [rfp_intelligence.api] [d4121152-0b87-4cf3-9143-9da562a0c523] Started GET /bids
+2026-10-25 21:29:45,810 [INFO] [rfp_intelligence.api] [d4121152-0b87-4cf3-9143-9da562a0c523] Completed GET /bids status=200 in 13.1ms
+2026-10-25 21:29:46,078 [INFO] [rfp_intelligence.api] [4317609e-c1ba-42a7-94f8-1991b447a4c2] Started GET /bids
+2026-10-25 21:29:46,086 [INFO] [rfp_intelligence.api] [4317609e-c1ba-42a7-94f8-1991b447a4c2] Completed GET /bids status=200 in 7.93ms
+2026-10-25 21:29:46,405 [INFO] [rfp_intelligence.api] [05f4c6d9-6666-41a7-b212-c9f9e3918b0a] Started GET /bids
+2026-10-25 21:29:46,412 [INFO] [rfp_intelligence.api] [05f4c6d9-6666-41a7-b212-c9f9e3918b0a] Completed GET /bids status=200 in 7.0ms
+2026-10-25 21:29:46,707 [INFO] [rfp_intelligence.api] [19a91922-6097-4fa9-a2e7-1754fe69c4ff] Started POST /ask
+2026-10-25 21:29:46,708 [INFO] [rfp_intelligence.api] [19a91922-6097-4fa9-a2e7-1754fe69c4ff] Initiating Q&A for question='What is the final submission deadline for Bid1 after all addendums?' target_bid='Bid1' (run_id=19a91922-6097-4fa9-a2e7-1754fe69c4ff)
+2026-10-25 21:29:47,060 [INFO] [rfp_intelligence.agents.retrieval] [19a91922-6097-4fa9-a2e7-1754fe69c4ff] Target bid resolution: requested='Bid1', effective='Bid1', target_bids=['Bid1'], is_comparison=False
+2026-10-25 21:29:48,231 [INFO] [rfp_intelligence.llm.client] [19a91922-6097-4fa9-a2e7-1754fe69c4ff] Calling Gemini (gemini-flash-lite-latest), attempt 1/2...
+2026-10-25 21:29:48,248 [INFO] [google_genai.models] [19a91922-6097-4fa9-a2e7-1754fe69c4ff] AFC is enabled with max remote calls: 10.
+2026-10-25 21:29:50,124 [INFO] [httpx] [19a91922-6097-4fa9-a2e7-1754fe69c4ff] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-lite-latest:generateContent "HTTP/1.1 200 OK"
+2026-10-25 21:29:50,140 [INFO] [rfp_intelligence.llm.client] [19a91922-6097-4fa9-a2e7-1754fe69c4ff] Gemini call succeeded (1909.09ms, model=gemini-flash-lite-latest)
+2026-10-25 21:29:50,444 [INFO] [rfp_intelligence.search.semantic_cache] [19a91922-6097-4fa9-a2e7-1754fe69c4ff] Cached Q&A response for query='What is the final submission deadline fo...' (bid=Bid1)
+2026-10-25 21:29:50,457 [INFO] [rfp_intelligence.api] [19a91922-6097-4fa9-a2e7-1754fe69c4ff] Completed POST /ask status=200 in 3750.02ms
+2026-10-25 21:29:50,821 [INFO] [rfp_intelligence.api] [20661d39-7c50-4bb7-aa87-52b9df73620c] Started GET /telemetry/latest
+2026-10-25 21:29:50,824 [INFO] [rfp_intelligence.api] [20661d39-7c50-4bb7-aa87-52b9df73620c] Completed GET /telemetry/latest status=200 in 3.01ms
+2026-10-25 21:29:53,939 [INFO] [rfp_intelligence.api] [041f8f6d-23e0-4212-8904-b8e7054897cb] Started GET /health
+2026-10-25 21:29:53,940 [INFO] [rfp_intelligence.api] [041f8f6d-23e0-4212-8904-b8e7054897cb] Completed GET /health status=200 in 1.0ms
+2026-10-25 21:29:54,289 [INFO] [rfp_intelligence.api] [d2a087ea-6c94-44c5-8451-4e80af15ed8b] Started GET /bids
+2026-10-25 21:29:54,297 [INFO] [rfp_intelligence.api] [d2a087ea-6c94-44c5-8451-4e80af15ed8b] Completed GET /bids status=200 in 8.5ms
+2026-10-25 21:29:54,556 [INFO] [rfp_intelligence.api] [53cb5f8b-0598-449b-b14a-c71255884523] Started GET /bids
+2026-10-25 21:29:54,561 [INFO] [rfp_intelligence.api] [53cb5f8b-0598-449b-b14a-c71255884523] Completed GET /bids status=200 in 5.01ms
+2026-10-25 21:29:54,871 [INFO] [rfp_intelligence.api] [a7b194d6-6e99-42ab-bd44-32b26152d9b0] Started GET /bids
+2026-10-25 21:29:54,880 [INFO] [rfp_intelligence.api] [a7b194d6-6e99-42ab-bd44-32b26152d9b0] Completed GET /bids status=200 in 9.06ms
+2026-10-25 21:29:55,179 [INFO] [rfp_intelligence.api] [1b492aa8-217e-459b-bd49-36d9c85d9c8d] Started GET /bids
+2026-10-25 21:29:55,187 [INFO] [rfp_intelligence.api] [1b492aa8-217e-459b-bd49-36d9c85d9c8d] Completed GET /bids status=200 in 7.51ms
+2026-10-25 21:29:55,524 [INFO] [rfp_intelligence.api] [f618a22b-065d-4825-b808-80c2d7fb64c7] Started GET /health
+2026-10-25 21:29:55,525 [INFO] [rfp_intelligence.api] [f618a22b-065d-4825-b808-80c2d7fb64c7] Completed GET /health status=200 in 1.33ms
+2026-10-25 21:29:55,803 [INFO] [rfp_intelligence.api] [5a03074a-5ca4-4eac-bf2f-6c631f8af674] Started GET /bids
+2026-10-25 21:29:55,808 [INFO] [rfp_intelligence.api] [5a03074a-5ca4-4eac-bf2f-6c631f8af674] Completed GET /bids status=200 in 4.53ms
+2026-10-25 21:29:56,147 [INFO] [rfp_intelligence.api] [5024d47f-78e4-49a7-ba0d-5eaf39f71ac6] Started GET /bids
+2026-10-25 21:29:56,151 [INFO] [rfp_intelligence.api] [5024d47f-78e4-49a7-ba0d-5eaf39f71ac6] Completed GET /bids status=200 in 4.02ms
+2026-10-25 21:29:56,486 [INFO] [rfp_intelligence.api] [9d869cc3-c039-4560-b39a-b3601eda86d8] Started GET /bids
+2026-10-25 21:29:56,491 [INFO] [rfp_intelligence.api] [9d869cc3-c039-4560-b39a-b3601eda86d8] Completed GET /bids status=200 in 5.1ms
+2026-10-25 21:29:56,781 [INFO] [rfp_intelligence.api] [81e73897-028e-4e21-85f6-a179a306e1bb] Started GET /bids
+2026-10-25 21:29:56,786 [INFO] [rfp_intelligence.api] [81e73897-028e-4e21-85f6-a179a306e1bb] Completed GET /bids status=200 in 5.28ms
+2026-10-25 21:29:57,158 [INFO] [rfp_intelligence.api] [b7e3d58c-2e66-47b0-ab63-24d63b5bcc41] Started GET /telemetry/latest
+2026-10-25 21:29:57,161 [INFO] [rfp_intelligence.api] [b7e3d58c-2e66-47b0-ab63-24d63b5bcc41] Completed GET /telemetry/latest status=200 in 2.37ms
+2026-10-25 21:30:16,704 [INFO] [rfp_intelligence.api] [4cadd474-0056-4e4a-80c2-0dec4857d9ea] Started GET /health
+2026-10-25 21:30:16,707 [INFO] [rfp_intelligence.api] [4cadd474-0056-4e4a-80c2-0dec4857d9ea] Completed GET /health status=200 in 4.01ms
+2026-10-25 21:30:17,038 [INFO] [rfp_intelligence.api] [229db56f-93e8-42ff-ad63-f1d9b118e29c] Started GET /bids
+2026-10-25 21:30:17,049 [INFO] [rfp_intelligence.api] [229db56f-93e8-42ff-ad63-f1d9b118e29c] Completed GET /bids status=200 in 11.77ms
+2026-10-25 21:30:17,428 [INFO] [rfp_intelligence.api] [d1d90267-26a8-484f-a3cc-7e302f8b7346] Started GET /bids
+2026-10-25 21:30:17,436 [INFO] [rfp_intelligence.api] [d1d90267-26a8-484f-a3cc-7e302f8b7346] Completed GET /bids status=200 in 7.93ms
+2026-10-25 21:30:17,801 [INFO] [rfp_intelligence.api] [7193f4bc-e675-46c3-a98e-a347a6ef0edb] Started GET /bids
+2026-10-25 21:30:17,817 [INFO] [rfp_intelligence.api] [7193f4bc-e675-46c3-a98e-a347a6ef0edb] Completed GET /bids status=200 in 15.6ms
+2026-10-25 21:30:18,162 [INFO] [rfp_intelligence.api] [75f5e677-bccd-4b88-8f2c-fb3f7cd49143] Started GET /bids
+2026-10-25 21:30:18,171 [INFO] [rfp_intelligence.api] [75f5e677-bccd-4b88-8f2c-fb3f7cd49143] Completed GET /bids status=200 in 9.37ms
+2026-10-25 21:30:18,552 [INFO] [rfp_intelligence.api] [d25e0a7f-7707-428e-ab14-5cf82d86f3fc] Started GET /telemetry/latest
+2026-10-25 21:30:18,554 [INFO] [rfp_intelligence.api] [d25e0a7f-7707-428e-ab14-5cf82d86f3fc] Completed GET /telemetry/latest status=200 in 2.09ms
+2026-10-25 21:30:44,415 [INFO] [rfp_intelligence.api] [8a495e9d-38eb-46c4-bb57-cfd9754c1f49] Started GET /health
+2026-10-25 21:30:44,417 [INFO] [rfp_intelligence.api] [8a495e9d-38eb-46c4-bb57-cfd9754c1f49] Completed GET /health status=200 in 1.9ms
+2026-10-25 21:30:44,668 [INFO] [rfp_intelligence.api] [8e92cc84-8105-4df8-adc8-e0b37b02e072] Started GET /bids
+2026-10-25 21:30:44,681 [INFO] [rfp_intelligence.api] [8e92cc84-8105-4df8-adc8-e0b37b02e072] Completed GET /bids status=200 in 12.09ms
+2026-10-25 21:30:45,040 [INFO] [rfp_intelligence.api] [0aa52c46-1d04-4199-82a6-7bee6bd17c6a] Started GET /bids
+2026-10-25 21:30:45,051 [INFO] [rfp_intelligence.api] [0aa52c46-1d04-4199-82a6-7bee6bd17c6a] Completed GET /bids status=200 in 11.04ms
+2026-10-25 21:30:45,413 [INFO] [rfp_intelligence.api] [b365fa05-1a9b-4db3-b2d4-31eaf9bacb2f] Started GET /bids
+2026-10-25 21:30:45,423 [INFO] [rfp_intelligence.api] [b365fa05-1a9b-4db3-b2d4-31eaf9bacb2f] Completed GET /bids status=200 in 10.29ms
+2026-10-25 21:30:45,803 [INFO] [rfp_intelligence.api] [c58af5f9-4257-4b12-82f8-e50353eb52f4] Started GET /bids
+2026-10-25 21:30:45,812 [INFO] [rfp_intelligence.api] [c58af5f9-4257-4b12-82f8-e50353eb52f4] Completed GET /bids status=200 in 10.33ms
+2026-10-25 21:30:46,109 [INFO] [rfp_intelligence.api] [ada98779-91ab-4697-92b1-5ee2b424e60e] Started POST /ask
+2026-10-25 21:30:46,110 [INFO] [rfp_intelligence.api] [ada98779-91ab-4697-92b1-5ee2b424e60e] Initiating Q&A for question='What is the final submission deadline for Bid1 after all addendums?' target_bid='None' (run_id=ada98779-91ab-4697-92b1-5ee2b424e60e)
+2026-10-25 21:30:46,148 [INFO] [rfp_intelligence.search.semantic_cache] [ada98779-91ab-4697-92b1-5ee2b424e60e] SemanticCache EXACT hit for query='What is the final submission deadline fo...' (bid=ALL)
+2026-10-25 21:30:46,165 [INFO] [rfp_intelligence.api] [ada98779-91ab-4697-92b1-5ee2b424e60e] Completed POST /ask status=200 in 55.41ms
+2026-10-25 21:30:46,529 [INFO] [rfp_intelligence.api] [f95ba133-075e-45c5-a0b5-87fd9d58d461] Started GET /telemetry/latest
+2026-10-25 21:30:46,532 [INFO] [rfp_intelligence.api] [f95ba133-075e-45c5-a0b5-87fd9d58d461] Completed GET /telemetry/latest status=200 in 2.55ms
+2026-10-25 21:31:22,813 [INFO] [rfp_intelligence.api] [df29a3e6-b00e-4d9a-8ad3-fc1d89c94deb] Started GET /health
+2026-10-25 21:31:22,815 [INFO] [rfp_intelligence.api] [df29a3e6-b00e-4d9a-8ad3-fc1d89c94deb] Completed GET /health status=200 in 2.02ms
+2026-10-25 21:31:23,185 [INFO] [rfp_intelligence.api] [bdee9abf-8096-4b4a-94f8-94647a5088ce] Started GET /bids
+2026-10-25 21:31:23,194 [INFO] [rfp_intelligence.api] [bdee9abf-8096-4b4a-94f8-94647a5088ce] Completed GET /bids status=200 in 9.09ms
+2026-10-25 21:31:23,576 [INFO] [rfp_intelligence.api] [8dc75f54-8fcb-4356-870f-5ad20cefebc5] Started GET /bids
+2026-10-25 21:31:23,589 [INFO] [rfp_intelligence.api] [8dc75f54-8fcb-4356-870f-5ad20cefebc5] Completed GET /bids status=200 in 12.18ms
+2026-10-25 21:31:23,951 [INFO] [rfp_intelligence.api] [72d08821-8471-43b0-811e-213c6c893bea] Started GET /bids
+2026-10-25 21:31:23,963 [INFO] [rfp_intelligence.api] [72d08821-8471-43b0-811e-213c6c893bea] Completed GET /bids status=200 in 11.37ms
+2026-10-25 21:31:24,325 [INFO] [rfp_intelligence.api] [39a1173f-5c77-4af2-87e8-a09b4c293073] Started GET /bids
+2026-10-25 21:31:24,332 [INFO] [rfp_intelligence.api] [39a1173f-5c77-4af2-87e8-a09b4c293073] Completed GET /bids status=200 in 6.6ms
+2026-10-25 21:31:24,701 [INFO] [rfp_intelligence.api] [09a132f9-eca8-47a7-b7c3-d6de40e737af] Started POST /ask
+2026-10-25 21:31:24,702 [INFO] [rfp_intelligence.api] [09a132f9-eca8-47a7-b7c3-d6de40e737af] Initiating Q&A for question='Is a bid bond required, and if so how  much?' target_bid='None' (run_id=09a132f9-eca8-47a7-b7c3-d6de40e737af)
+2026-10-25 21:31:25,057 [INFO] [rfp_intelligence.agents.retrieval] [09a132f9-eca8-47a7-b7c3-d6de40e737af] Target bid resolution: requested='', effective='None', target_bids=[None], is_comparison=False
+2026-10-25 21:31:25,409 [INFO] [rfp_intelligence.llm.client] [09a132f9-eca8-47a7-b7c3-d6de40e737af] Calling Gemini (gemini-flash-lite-latest), attempt 1/2...
+2026-10-25 21:31:25,409 [INFO] [google_genai.models] [09a132f9-eca8-47a7-b7c3-d6de40e737af] AFC is enabled with max remote calls: 10.
+2026-10-25 21:31:27,113 [INFO] [httpx] [09a132f9-eca8-47a7-b7c3-d6de40e737af] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-lite-latest:generateContent "HTTP/1.1 200 OK"
+2026-10-25 21:31:27,115 [INFO] [rfp_intelligence.llm.client] [09a132f9-eca8-47a7-b7c3-d6de40e737af] Gemini call succeeded (1706.73ms, model=gemini-flash-lite-latest)
+2026-10-25 21:31:27,138 [INFO] [rfp_intelligence.api] [09a132f9-eca8-47a7-b7c3-d6de40e737af] Completed POST /ask status=200 in 2437.53ms
+2026-10-25 21:31:27,519 [INFO] [rfp_intelligence.api] [9ce31970-eccc-47ad-a8e1-c91a5c44090e] Started GET /telemetry/latest
+2026-10-25 21:31:27,521 [INFO] [rfp_intelligence.api] [9ce31970-eccc-47ad-a8e1-c91a5c44090e] Completed GET /telemetry/latest status=200 in 2.56ms
+2026-10-25 21:32:46,252 [INFO] [rfp_intelligence.api] [af39c210-caad-422c-9d2b-0088d40e5ee7] Started GET /health
+2026-10-25 21:32:46,254 [INFO] [rfp_intelligence.api] [af39c210-caad-422c-9d2b-0088d40e5ee7] Completed GET /health status=200 in 1.99ms
+2026-10-25 21:32:46,500 [INFO] [rfp_intelligence.api] [ae79619a-2513-4898-9633-47477283a5e4] Started GET /bids
+2026-10-25 21:32:46,504 [INFO] [rfp_intelligence.api] [ae79619a-2513-4898-9633-47477283a5e4] Completed GET /bids status=200 in 3.99ms
+2026-10-25 21:32:46,848 [INFO] [rfp_intelligence.api] [36aef9b4-a8b7-48a7-9942-05dc0b0418b2] Started GET /bids
+2026-10-25 21:32:46,855 [INFO] [rfp_intelligence.api] [36aef9b4-a8b7-48a7-9942-05dc0b0418b2] Completed GET /bids status=200 in 6.58ms
+2026-10-25 21:32:47,229 [INFO] [rfp_intelligence.api] [e287b154-0d4a-40a5-ac4e-3129fe63f6e9] Started GET /bids
+2026-10-25 21:32:47,236 [INFO] [rfp_intelligence.api] [e287b154-0d4a-40a5-ac4e-3129fe63f6e9] Completed GET /bids status=200 in 6.54ms
+2026-10-25 21:32:47,621 [INFO] [rfp_intelligence.api] [5d91fb9c-0fb8-4acd-8b26-c0912d5fe70f] Started GET /bids
+2026-10-25 21:32:47,633 [INFO] [rfp_intelligence.api] [5d91fb9c-0fb8-4acd-8b26-c0912d5fe70f] Completed GET /bids status=200 in 13.32ms
+2026-10-25 21:32:48,010 [INFO] [rfp_intelligence.api] [a34b2cb2-06fd-4d0f-ab71-190aee307131] Started POST /compliance/go-no-go
+2026-10-25 21:32:48,035 [INFO] [rfp_intelligence.api] [a34b2cb2-06fd-4d0f-ab71-190aee307131] Completed POST /compliance/go-no-go status=200 in 24.07ms
+2026-10-25 21:32:48,389 [INFO] [rfp_intelligence.api] [98e57cc5-f752-46e0-bd5f-37f051fafd11] Started GET /telemetry/latest
+2026-10-25 21:32:48,391 [INFO] [rfp_intelligence.api] [98e57cc5-f752-46e0-bd5f-37f051fafd11] Completed GET /telemetry/latest status=200 in 2.01ms
+2026-10-25 21:35:52,477 [INFO] [rfp_intelligence.search.vector_store] [-] Sentence-transformers not installed; using built-in Chroma ONNX all-MiniLM-L6-v2.
+2026-10-25 21:35:52,505 [INFO] [rfp_intelligence.search.keyword_store] [-] Loaded BM25 index with 92 documents.
+2026-10-25 21:35:52,506 [INFO] [rfp_intelligence.ingestion.pipeline] [-] Processing bid 'Bid1' in D:\RFP-Intelligence-Platform\data\raw\Bid1 (force=False)...
+2026-10-25 21:35:52,523 [INFO] [rfp_intelligence.ingestion.pipeline] [-] Bid 'Bid1' processed: 0 files processed, 4 skipped, 0 chunks generated.
+2026-10-25 21:38:50,616 [INFO] [rfp_intelligence.search.vector_store] [-] Sentence-transformers not installed; using built-in Chroma ONNX all-MiniLM-L6-v2.
+2026-10-25 21:38:50,624 [INFO] [rfp_intelligence.search.keyword_store] [-] Loaded BM25 index with 92 documents.
+2026-10-25 21:38:50,624 [INFO] [rfp_intelligence.ingestion.pipeline] [-] Processing bid 'Bid1' in D:\RFP-Intelligence-Platform\data\raw\Bid1 (force=True)...
+2026-10-25 21:38:50,745 [INFO] [rfp_intelligence.search.vector_store] [-] Deleted old chunks for file Addendum 1 RFP JA-207652 Student and Staff Computing Devices.pdf (bid=Bid1) from ChromaDB.
+2026-10-25 21:38:50,763 [INFO] [rfp_intelligence.search.keyword_store] [-] Deleted 5 BM25 chunks for Addendum 1 RFP JA-207652 Student and Staff Computing Devices.pdf (bid=Bid1).
+2026-10-25 21:38:50,764 [INFO] [rfp_intelligence.ingestion.pipeline] [-] Parsing & chunking Addendum 1 RFP JA-207652 Student and Staff Computing Devices.pdf...
+2026-10-25 21:38:50,843 [INFO] [rfp_intelligence.search.vector_store] [-] Deleted old chunks for file Addendum 2 RFP JA-207652 Student and Staff Computing Devices.pdf (bid=Bid1) from ChromaDB.
+2026-10-25 21:38:50,865 [INFO] [rfp_intelligence.search.keyword_store] [-] Deleted 1 BM25 chunks for Addendum 2 RFP JA-207652 Student and Staff Computing Devices.pdf (bid=Bid1).
+2026-10-25 21:38:50,865 [INFO] [rfp_intelligence.ingestion.pipeline] [-] Parsing & chunking Addendum 2 RFP JA-207652 Student and Staff Computing Devices.pdf...
+2026-10-25 21:38:50,967 [INFO] [rfp_intelligence.search.vector_store] [-] Deleted old chunks for file JA-207652 Student and Staff Computing Devices FINAL.pdf (bid=Bid1) from ChromaDB.
+2026-10-25 21:38:50,970 [INFO] [rfp_intelligence.search.keyword_store] [-] Deleted 62 BM25 chunks for JA-207652 Student and Staff Computing Devices FINAL.pdf (bid=Bid1).
+2026-10-25 21:38:50,970 [INFO] [rfp_intelligence.ingestion.pipeline] [-] Parsing & chunking JA-207652 Student and Staff Computing Devices FINAL.pdf...
+2026-10-25 21:38:52,253 [WARNING] [rfp_intelligence.ingestion.parser] [-] JA-207652 Student and Staff Computing Devices FINAL.pdf physical p.54: Low text detected (4 chars, 0 images, 262 vector drawings). Attempting OCR fallback...
+2026-10-25 21:38:54,224 [INFO] [rfp_intelligence.ingestion.parser] [-] JA-207652 Student and Staff Computing Devices FINAL.pdf physical p.54: OCR recovered 5552 characters.
+2026-10-25 21:38:55,697 [WARNING] [rfp_intelligence.ingestion.parser] [-] JA-207652 Student and Staff Computing Devices FINAL.pdf physical p.55: Low text detected (0 chars, 0 images, 199 vector drawings). Attempting OCR fallback...
+2026-10-25 21:38:58,595 [INFO] [rfp_intelligence.ingestion.parser] [-] JA-207652 Student and Staff Computing Devices FINAL.pdf physical p.55: OCR recovered 8144 characters.
+2026-10-25 21:38:59,651 [WARNING] [rfp_intelligence.ingestion.parser] [-] JA-207652 Student and Staff Computing Devices FINAL.pdf physical p.56: Low text detected (0 chars, 0 images, 185 vector drawings). Attempting OCR fallback...
+2026-10-25 21:39:01,803 [INFO] [rfp_intelligence.ingestion.parser] [-] JA-207652 Student and Staff Computing Devices FINAL.pdf physical p.56: OCR recovered 6113 characters.
+2026-10-25 21:39:03,190 [WARNING] [rfp_intelligence.ingestion.parser] [-] JA-207652 Student and Staff Computing Devices FINAL.pdf physical p.57: Low text detected (0 chars, 0 images, 198 vector drawings). Attempting OCR fallback...
+2026-10-25 21:39:05,528 [INFO] [rfp_intelligence.ingestion.parser] [-] JA-207652 Student and Staff Computing Devices FINAL.pdf physical p.57: OCR recovered 6770 characters.
+2026-10-25 21:39:06,871 [WARNING] [rfp_intelligence.ingestion.parser] [-] JA-207652 Student and Staff Computing Devices FINAL.pdf physical p.58: Low text detected (0 chars, 0 images, 216 vector drawings). Attempting OCR fallback...
+2026-10-25 21:39:09,337 [INFO] [rfp_intelligence.ingestion.parser] [-] JA-207652 Student and Staff Computing Devices FINAL.pdf physical p.58: OCR recovered 6134 characters.
+2026-10-25 21:39:09,775 [WARNING] [rfp_intelligence.ingestion.parser] [-] JA-207652 Student and Staff Computing Devices FINAL.pdf physical p.59: Low text detected (0 chars, 0 images, 51 vector drawings). Attempting OCR fallback...
+2026-10-25 21:39:10,728 [INFO] [rfp_intelligence.ingestion.parser] [-] JA-207652 Student and Staff Computing Devices FINAL.pdf physical p.59: OCR recovered 2317 characters.
+2026-10-25 21:39:10,817 [INFO] [rfp_intelligence.search.vector_store] [-] Deleted old chunks for file Student and Staff Computing Devices __SOURCING #168884__ - Bid Information - {3} _ BidNet Direct.html (bid=Bid1) from ChromaDB.
+2026-10-25 21:39:10,821 [INFO] [rfp_intelligence.search.keyword_store] [-] Deleted 6 BM25 chunks for Student and Staff Computing Devices __SOURCING #168884__ - Bid Information - {3} _ BidNet Direct.html (bid=Bid1).
+2026-10-25 21:39:10,822 [INFO] [rfp_intelligence.ingestion.pipeline] [-] Parsing & chunking Student and Staff Computing Devices __SOURCING #168884__ - Bid Information - {3} _ BidNet Direct.html...
+2026-10-25 21:39:10,864 [INFO] [rfp_intelligence.ingestion.pipeline] [-] Bid 'Bid1' processed: 4 files processed, 0 skipped, 74 chunks generated.
+2026-10-25 21:39:13,490 [INFO] [rfp_intelligence.search.vector_store] [-] Upserted 74 chunks into ChromaDB.
+2026-10-25 21:39:13,530 [INFO] [rfp_intelligence.search.keyword_store] [-] BM25 index updated with 74 chunks (total: 92).
+2026-10-25 21:39:13,530 [INFO] [rfp_intelligence.search.hybrid_retriever] [-] HybridRetriever successfully indexed 74 chunks.
+2026-10-25 21:39:13,560 [INFO] [rfp_intelligence.search.vector_store] [-] Sentence-transformers not installed; using built-in Chroma ONNX all-MiniLM-L6-v2.
+2026-10-25 21:39:13,628 [INFO] [rfp_intelligence.search.keyword_store] [-] Loaded BM25 index with 92 documents.
+2026-10-25 21:39:14,855 [INFO] [rfp_intelligence.llm.client] [-] Initialized Gemini client (model=gemini-flash-lite-latest, per-attempt timeout=25s)
+2026-10-25 21:39:15,115 [INFO] [rfp_intelligence.llm.client] [-] Initialized Groq fallback client (model=qwen/qwen3.8-27b, timeout=25s)
+2026-10-25 21:39:18,857 [INFO] [rfp_intelligence.llm.client] [-] Calling Gemini (gemini-flash-lite-latest), attempt 1/2...
+2026-10-25 21:39:18,867 [INFO] [google_genai.models] [-] AFC is enabled with max remote calls: 10.
+2026-10-25 21:39:20,861 [INFO] [httpx] [-] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-lite-latest:generateContent "HTTP/1.1 200 OK"
+2026-10-25 21:39:20,869 [INFO] [rfp_intelligence.llm.client] [-] Gemini call succeeded (2011.05ms, model=gemini-flash-lite-latest)
+2026-10-25 21:39:20,869 [INFO] [rfp_intelligence.llm.client] [-] Calling Gemini (gemini-flash-lite-latest), attempt 1/2...
+2026-10-25 21:39:20,869 [INFO] [google_genai.models] [-] AFC is enabled with max remote calls: 10.
+2026-10-25 21:39:22,866 [INFO] [httpx] [-] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-lite-latest:generateContent "HTTP/1.1 200 OK"
+2026-10-25 21:39:22,869 [INFO] [rfp_intelligence.llm.client] [-] Gemini call succeeded (2000.4ms, model=gemini-flash-lite-latest)
+2026-10-25 21:39:22,869 [INFO] [rfp_intelligence.llm.client] [-] Calling Gemini (gemini-flash-lite-latest), attempt 1/2...
+2026-10-25 21:39:22,870 [INFO] [google_genai.models] [-] AFC is enabled with max remote calls: 10.
+2026-10-25 21:39:24,813 [INFO] [httpx] [-] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-lite-latest:generateContent "HTTP/1.1 200 OK"
+2026-10-25 21:39:24,814 [INFO] [rfp_intelligence.llm.client] [-] Gemini call succeeded (1944.82ms, model=gemini-flash-lite-latest)
+2026-10-25 21:39:24,814 [INFO] [rfp_intelligence.llm.client] [-] Calling Gemini (gemini-flash-lite-latest), attempt 1/2...
+2026-10-25 21:39:24,815 [INFO] [google_genai.models] [-] AFC is enabled with max remote calls: 10.
+2026-10-25 21:39:28,373 [INFO] [httpx] [-] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-lite-latest:generateContent "HTTP/1.1 200 OK"
+2026-10-25 21:39:28,377 [INFO] [rfp_intelligence.llm.client] [-] Gemini call succeeded (3562.15ms, model=gemini-flash-lite-latest)
+2026-10-25 21:39:28,378 [INFO] [rfp_intelligence.llm.client] [-] Calling Gemini (gemini-flash-lite-latest), attempt 1/2...
+2026-10-25 21:39:28,378 [INFO] [google_genai.models] [-] AFC is enabled with max remote calls: 10.
+2026-10-25 21:39:29,738 [INFO] [httpx] [-] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-lite-latest:generateContent "HTTP/1.1 200 OK"
+2026-10-25 21:39:29,739 [INFO] [rfp_intelligence.llm.client] [-] Gemini call succeeded (1360.69ms, model=gemini-flash-lite-latest)
+2026-10-25 21:40:14,447 [INFO] [rfp_intelligence.search.vector_store] [-] Sentence-transformers not installed; using built-in Chroma ONNX all-MiniLM-L6-v2.
+2026-10-25 21:40:14,453 [INFO] [rfp_intelligence.search.keyword_store] [-] Loaded BM25 index with 92 documents.
+2026-10-25 21:40:14,454 [INFO] [rfp_intelligence.ingestion.pipeline] [-] Processing bid 'Bid1' in D:\RFP-Intelligence-Platform\data\raw\Bid1 (force=False)...
+2026-10-25 21:40:14,472 [INFO] [rfp_intelligence.ingestion.pipeline] [-] Bid 'Bid1' processed: 0 files processed, 4 skipped, 0 chunks generated.
