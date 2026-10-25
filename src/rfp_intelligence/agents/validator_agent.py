@@ -44,9 +44,10 @@ class ValidatorAgent:
                     failed += 1
                     issues.append(f"Field '{req_field}' is null but contains fabricated sources.")
                     field_data["sources"] = []
+                else:
+                    passed += 1
                 if not notes or "not found" not in notes.lower():
                     field_data["notes"] = "Not found in documents."
-                passed += 1
                 continue
 
             # 2. Non-Null Field Grounding Validation

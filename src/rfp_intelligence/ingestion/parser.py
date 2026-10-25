@@ -27,6 +27,43 @@ class ParsedPage:
 class DocumentParser:
     """Extracts text and metadata from PDF and HTML documents."""
 
+    def __init__(self):
+        self.configure_tesseract()
+
+    @staticmethod
+    def configure_tesseract() -> bool:
+        """Auto-discover and configure Tesseract executable path if not in system PATH."""
+        try:
+            import os
+            import shutil
+            import pytesseract
+            from rfp_intelligence.config import settings
+
+            if shutil.which("tesseract"):
+                return True
+
+            candidates = [
+                getattr(settings, "TESSERACT_PATH", None),
+                os.environ.get("TESSERACT_PATH"),
+                os.environ.get("TESSERACT_CMD"),
+                str(Path(os.environ.get("LOCALAPPDATA", "")) / "Programs/Tesseract-OCR/tesseract.exe"),
+                "C:/Program Files/Tesseract-OCR/tesseract.exe",
+                "C:/Program Files (x86)/Tesseract-OCR/tesseract.exe",
+            ]
+            for c in candidates:
+                if c and Path(c).is_file():
+                    pytesseract.pytesseract.tesseract_cmd = str(c)
+                    tess_dir = str(Path(c).parent)
+                    if tess_dir not in os.environ.get("PATH", ""):
+                        os.environ["PATH"] = tess_dir + os.pathsep + os.environ.get("PATH", "")
+                    tessdata = Path(c).parent / "tessdata"
+                    if tessdata.is_dir() and "TESSDATA_PREFIX" not in os.environ:
+                        os.environ["TESSDATA_PREFIX"] = str(tessdata)
+                    return True
+        except Exception:
+            pass
+        return False
+
     def compute_file_hash(self, file_path: Path) -> str:
         h = hashlib.sha256()
         with open(file_path, "rb") as f:
@@ -87,8 +124,17 @@ class DocumentParser:
     def parse_pdf(self, file_path: Path) -> List[ParsedPage]:
         """Parse PDF page by page using PyMuPDF with low-text detection and OCR fallback."""
         file_name = file_path.name
+        if not file_path.exists() or file_path.stat().st_size == 0:
+            logger.warning(f"Skipping empty or missing PDF file: {file_name}")
+            return []
+
+        try:
+            doc = fitz.open(file_path)
+        except Exception as e:
+            logger.error(f"Failed to open PDF {file_name}: {e}. Skipping corrupt file.")
+            return []
+
         file_hash = self.compute_file_hash(file_path)
-        doc = fitz.open(file_path)
         pages: List[ParsedPage] = []
 
         # Read first page snippet to aid classification
@@ -111,6 +157,7 @@ class DocumentParser:
             if is_low_text:
                 logger.warning(f"{file_name} physical p.{phys_page}: Low text detected ({len(cleaned)} chars, {len(page.get_images())} images, {len(page.get_drawings())} vector drawings). Attempting OCR fallback...")
                 try:
+                    self.configure_tesseract()
                     import pytesseract
                     from PIL import Image
                     import io
@@ -232,11 +279,15 @@ class DocumentParser:
         return pages
 
     def parse_file(self, file_path: Path) -> List[ParsedPage]:
-        ext = file_path.suffix.lower()
-        if ext == ".pdf":
-            return self.parse_pdf(file_path)
-        elif ext in [".html", ".htm"]:
-            return self.parse_html(file_path)
-        else:
-            logger.warning(f"Unsupported file extension {ext} for {file_path}. Skipping.")
+        try:
+            ext = file_path.suffix.lower()
+            if ext == ".pdf":
+                return self.parse_pdf(file_path)
+            elif ext in [".html", ".htm"]:
+                return self.parse_html(file_path)
+            else:
+                logger.warning(f"Unsupported file extension {ext} for {file_path}. Skipping.")
+                return []
+        except Exception as e:
+            logger.error(f"Failed parsing file {file_path}: {e}")
             return []

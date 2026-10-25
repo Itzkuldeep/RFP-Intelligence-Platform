@@ -43,6 +43,15 @@ def test_reject_null_with_fabricated_citations():
             "notes": "Not found",
         }
     }
+    for f in [
+        "Bid Number", "Title", "Due Date", "Bid Submission Type", "Term of Bid", "Pre Bid Meeting",
+        "Installation", "Delivery Date", "Payment Terms", "Any Additional Documentation Required",
+        "MFG for Registration", "Contract or Cooperative to use", "Model_no", "Part_no",
+        "Product", "contact_info", "company_name", "Bid Summary", "Product Specification"
+    ]:
+        fields[f] = {"value": None, "sources": [], "confidence": 0.0, "notes": "Not found in documents."}
+
     summary, issues, retry = validator.validate_fields("Bid1", fields, [])
-    assert summary.failed > 0
+    assert summary.failed == 1
+    assert summary.passed == 19
     assert any("fabricated" in issue for issue in issues)

@@ -54,26 +54,34 @@ class GeminiError(Exception):
         }
 
 class LLMService:
-    """Manages LLM generation using Google Gemini only with strict error classification."""
+    """Manages LLM generation using Google Gemini as primary provider with Groq fallback."""
 
     def __init__(
         self,
         gemini_api_key: Optional[str] = None,
         gemini_model: Optional[str] = None,
+        groq_api_key: Optional[str] = None,
+        groq_model: Optional[str] = None,
         max_retries: Optional[int] = None,
         timeout: Optional[int] = None,
         retry_delay: Optional[float] = None,
         gemini_client: Optional[Any] = None,
+        groq_client: Optional[Any] = None,
     ):
-        self.gemini_key = gemini_api_key or settings.GEMINI_API_KEY
+        self.gemini_key = gemini_api_key if gemini_api_key is not None else settings.GEMINI_API_KEY
         self.gemini_model = gemini_model or settings.GEMINI_MODEL
+        self.groq_key = groq_api_key if groq_api_key is not None else settings.GROQ_API_KEY
+        self.groq_model = groq_model or settings.GROQ_MODEL
         self.max_retries = max_retries if max_retries is not None else settings.LLM_MAX_RETRIES
         self.timeout = timeout or settings.LLM_TIMEOUT
         self.retry_delay = retry_delay
         self.gemini_client = gemini_client
+        self.groq_client = groq_client
 
-        if self.gemini_client is None:
-            self._init_client()
+        if self.gemini_client is None and self.gemini_key:
+            self._init_gemini_client()
+        if self.groq_client is None and self.groq_key:
+            self._init_groq_client()
 
     @staticmethod
     def _is_valid_key(key: Optional[str]) -> bool:
@@ -84,7 +92,7 @@ class LLMService:
             return False
         return True
 
-    def _init_client(self):
+    def _init_gemini_client(self):
         if self._is_valid_key(self.gemini_key):
             try:
                 from google import genai
@@ -99,12 +107,24 @@ class LLMService:
                 logger.warning(f"Could not initialize Google GenAI client: {e}")
                 self.gemini_client = None
 
+    def _init_groq_client(self):
+        if self._is_valid_key(self.groq_key):
+            try:
+                from groq import Groq
+                self.groq_client = Groq(api_key=self.groq_key, timeout=float(self.timeout))
+                logger.info(f"Initialized Groq fallback client (model={self.groq_model}, timeout={self.timeout}s)")
+            except Exception as e:
+                logger.warning(f"Could not initialize Groq client: {e}")
+                self.groq_client = None
+
     def is_configured(self) -> bool:
-        return bool(self.gemini_client is not None)
+        return bool(self.gemini_client is not None or self.groq_client is not None)
 
     def classify_error(self, exc: Exception) -> GeminiError:
         """Classifies provider exceptions into distinct actionable categories."""
-        err_msg = str(exc)
+        raw_msg = str(exc)
+        # Redact any Google API key pattern from error strings to prevent secrets leakage
+        err_msg = re.sub(r"(AIza[0-9A-Za-z-_]{35}|key=[0-9A-Za-z-_]{20,})", "REDACTED_API_KEY", raw_msg)
         lower_msg = err_msg.lower()
         status_code = getattr(exc, "status_code", None) or getattr(exc, "code", None)
 
@@ -209,6 +229,50 @@ class LLMService:
             details=err_msg,
         )
 
+    def _call_groq_fallback(
+        self,
+        prompt: str,
+        system_prompt: Optional[str] = None,
+        json_mode: bool = False,
+        temperature: Optional[float] = None,
+        reason: str = "",
+    ) -> LLMResponse:
+        """Execute fast Groq fallback generation."""
+        logger.warning(f"Executing Groq fallback ({self.groq_model}) due to: {reason}")
+        groq_start = time.time()
+        messages = []
+        if system_prompt:
+            messages.append({"role": "system", "content": system_prompt})
+        user_content = prompt
+        if json_mode and "json" not in (system_prompt or "").lower() and "json" not in prompt.lower():
+            user_content = f"{prompt}\n\nPlease respond in valid JSON format."
+        messages.append({"role": "user", "content": user_content})
+
+        temp = temperature if temperature is not None else settings.TEMPERATURE
+        groq_kwargs: Dict[str, Any] = {
+            "model": self.groq_model,
+            "messages": messages,
+            "temperature": temp,
+            "max_tokens": 4096,
+        }
+        if json_mode:
+            groq_kwargs["response_format"] = {"type": "json_object"}
+
+        groq_resp = self.groq_client.chat.completions.create(**groq_kwargs)
+        groq_content = groq_resp.choices[0].message.content or ""
+        duration = round((time.time() - groq_start) * 1000, 2)
+        parsed = self.parse_json_from_text(groq_content) if json_mode else None
+        logger.info(f"Groq fallback succeeded in {duration}ms (model={self.groq_model})")
+        return LLMResponse(
+            content=groq_content,
+            provider="groq",
+            model=self.groq_model,
+            fallback_occurred=True,
+            latency_ms=duration,
+            parsed_json=parsed,
+            is_live=True,
+        )
+
     def generate(
         self,
         prompt: str,
@@ -216,14 +280,19 @@ class LLMService:
         json_mode: bool = False,
         temperature: Optional[float] = None,
     ) -> LLMResponse:
-        """Executes LLM call with Gemini only. Never falls back to Groq or MockLLM in live mode."""
+        """Executes LLM call with Gemini as primary, falling back to Groq if Gemini is unavailable or times out."""
         if not self.is_configured():
             raise LLMConfigurationError(
-                "GEMINI_API_KEY is not configured or invalid in environment. "
-                "Please configure a valid GEMINI_API_KEY in your .env file."
+                "Neither GEMINI_API_KEY nor GROQ_API_KEY is configured in environment. "
+                "Please configure a valid API key in your .env file."
             )
 
         temp = temperature if temperature is not None else settings.TEMPERATURE
+
+        # If Gemini is not configured, directly invoke Groq
+        if not self.gemini_client and self.groq_client:
+            return self._call_groq_fallback(prompt, system_prompt, json_mode, temp, reason="Gemini client unconfigured")
+
         start_time = time.time()
         overall_budget_s = float(self.timeout * (self.max_retries + 1) + 2.0)
         last_error: Optional[GeminiError] = None
@@ -272,7 +341,10 @@ class LLMService:
                     f"(retryable={classified.is_retryable}, quota_exhausted={classified.is_quota_exhausted})"
                 )
 
-                # If quota is exhausted or error is non-retryable, FAIL FAST immediately
+                # If Groq fallback is configured, immediately switch on failure without compounding timeouts
+                if self.groq_client is not None:
+                    return self._call_groq_fallback(prompt, system_prompt, json_mode, temp, reason=classified.message)
+
                 if classified.is_quota_exhausted or not classified.is_retryable:
                     logger.error(f"Failing fast on Gemini {classified.category}: {classified.message}")
                     raise classified
@@ -284,6 +356,16 @@ class LLMService:
                     time.sleep(sleep_s)
                 else:
                     break
+
+        # If Gemini exhausted all attempts or timed out, try Groq fallback before raising
+        if self.groq_client is not None:
+            return self._call_groq_fallback(
+                prompt,
+                system_prompt,
+                json_mode,
+                temp,
+                reason=last_error.message if last_error else "Gemini timeout/deadline exceeded",
+            )
 
         if last_error:
             raise last_error

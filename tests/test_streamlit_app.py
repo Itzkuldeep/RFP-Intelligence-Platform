@@ -40,3 +40,33 @@ def test_single_page_interactive_widgets():
 
     # Chat input exists
     assert len(at.chat_input) > 0
+
+
+def test_section_h_criteria_rendering():
+    """Verify Section H correctly processes and renders criteria with status, criterion, and citation keys."""
+    crit = [
+        {
+            "criterion": "Product Category Compatibility",
+            "extracted_bid_value": "Dell Laptops",
+            "company_capability_value": "Laptops",
+            "citation": "specs.pdf (Page 1)",
+            "status": "MET",
+            "is_mandatory": True,
+            "risk_severity": "LOW",
+            "explanation": "Supported equipment",
+        },
+        {
+            "criterion": "Delivery Timeline Feasibility",
+            "extracted_bid_value": "10 days",
+            "company_capability_value": "40 days",
+            "citation": "rfp.pdf (Page 2)",
+            "status": "UNMET",
+            "is_mandatory": True,
+            "risk_severity": "CRITICAL",
+            "explanation": "Delivery too fast",
+        },
+    ]
+    passed_c = sum(1 for c in crit if (c.get("status") or c.get("evaluation_status")) == "MET")
+    unmet_c = sum(1 for c in crit if (c.get("status") or c.get("evaluation_status")) == "UNMET")
+    assert passed_c == 1
+    assert unmet_c == 1

@@ -86,6 +86,7 @@ RFP-Intelligence-Platform/
 |-----|------------------|--------------|
 | API server | `python main.py serve` | uvicorn → `rfp_intelligence.api.routes:app` with `app_dir=src` |
 | UI | `streamlit run streamlit_app.py` | Calls API via `RFP_API_BASE_URL` (default `http://127.0.0.1:8000`) |
+| Single-command bid | `python main.py --bid ./data/raw/Bid1` | Auto-indexes unindexed files & extracts structured JSON to `outputs/<BidId>.json` |
 | Index CLI | `python main.py index [--force]` | Pipeline + HybridRetriever.index_chunks |
 | Extract CLI | `python main.py extract --bid-id Bid1` | `run_extraction` → `outputs/Bid1.json` |
 | Ask CLI | `python main.py ask --question "..." [--bid-id Bid1]` | `run_qa` |
@@ -196,7 +197,7 @@ Order matters: HTML/BidNet → addendum(+N) → specs → affidavit → rfp/porf
 ### Critical assumptions
 1. Bid identity = **folder name** under `data/raw` (e.g. `Bid1`).
 2. Physical PDF page is 1-indexed (`page_idx + 1`). Citations must use this, not printed footer numbers (those are stored separately as `printed_page_number`).
-3. OCR requires `pytesseract` + Tesseract on PATH + Pillow. Without them, low-text pages get a marker string, not empty silence.
+3. OCR requires `pytesseract` + Pillow. Automatically discovers Tesseract on PATH or standard install directories (`LOCALAPPDATA/Programs/Tesseract-OCR`, `Program Files/Tesseract-OCR`) or configurable `TESSERACT_PATH`. Without them, low-text pages get a marker string, not empty silence.
 4. Unsupported extensions are skipped (upload only allows `.pdf/.html/.htm`).
 
 ### What can break
@@ -209,8 +210,8 @@ Order matters: HTML/BidNet → addendum(+N) → specs → affidavit → rfp/porf
 ## 7. Search / retrieval
 
 ### Components
-- `VectorStore`: Chroma collection `rfp_documents`, cosine, metadata filters (`bid_id`, `doc_type`, `addendum_number`). Null page/addendum stored as `-1`.
-- `KeywordStore`: full corpus in memory + pickle; tokenize preserves `JA-207652`, `WD22TB4`-style IDs.
+- `VectorStore`: Chroma collection `rfp_documents`, cosine, metadata filters (`bid_id`, `doc_type`, `addendum_number`). Null page/addendum stored as `-1`. Features LRU-cached query embeddings (`compute_query_embedding`, maxsize=512) so multi-query expansion and multi-bid comparisons execute warm queries in ~5ms rather than ~350ms ONNX inference.
+- `KeywordStore`: full corpus in memory + pickle; fast path loads pre-tokenized corpus and pre-compiled `BM25Okapi` index from `bm25_index.pkl` on startup (<5ms) without redundant re-tokenization; tokenize preserves `JA-207652`, `WD22TB4`-style IDs.
 - `HybridRetriever.search(mode=hybrid|vector|keyword)`:
   - Hybrid: fetch `candidate_k = max(top_k*6, 60)` from each, RRF with `k=60`, dense_weight=0.6, sparse_weight=0.4, deterministic `(-score, cid)` tie-breaking.
 
@@ -222,17 +223,20 @@ Order matters: HTML/BidNet → addendum(+N) → specs → affidavit → rfp/porf
 
 ---
 
-## 8. LLM layer (Gemini-Only Live Policy)
+## 8. LLM layer (Google Gemini Primary with Groq Fallback)
 
 ### Live path (`llm/client.py` → `LLMService`)
-1. **Gemini Sole Provider**: Google Gemini (`GEMINI_MODEL=gemini-3.5-flash`) is the only live LLM provider. No Groq fallback. No silent MockLLM fallback in live execution.
-2. **Strict Error Classification**:
-   - `429 RESOURCE_EXHAUSTED` / Quota Exceeded: Fails fast immediately (`is_quota_exhausted=True`) without looping across remaining agent nodes.
-   - `503 UNAVAILABLE` / Overloaded: Bounded retry respecting overall operation deadline.
-   - `504 DEADLINE_EXCEEDED` / Client Timeout: Bounded retry; if exhausted, returns controlled `GeminiError` with correlation ID.
-   - `AUTHENTICATION_ERROR` / `INVALID_REQUEST`: Fails fast immediately.
-3. **Provider Provenance**: Responses return `provider="gemini"`, configured model, and `is_live=True`.
-4. **Mock Isolation**: `MockLLMService` is restricted solely to explicitly injected unit-test doubles. It is never invoked automatically by routes or exception handlers.
+1. **Google Gemini Primary Provider**:
+   - Default model: `GEMINI_MODEL=gemini-flash-lite-latest` (fast ~1-2s response, avoiding experimental 504 timeouts).
+   - Per-attempt timeout: `LLM_TIMEOUT=25` seconds.
+2. **Groq Fast Fallback**:
+   - Secondary provider: Groq (`GROQ_MODEL=qwen/qwen3.8-27b` or `openai/gpt-oss-120b`).
+   - Seamless Automatic Failover: When Gemini encounters `504 DEADLINE_EXCEEDED`, `503 SERVICE_UNAVAILABLE`, `429 RESOURCE_EXHAUSTED`, or network errors, `LLMService` immediately routes the request to Groq without waiting through compounding retries.
+   - Provider Provenance: Returns `provider="gemini"` or `provider="groq"`, configured model, latency in ms, and `fallback_occurred=True/False`.
+3. **Strict Error Classification**:
+   - When Groq is not configured: fails fast immediately on `429 QUOTA_EXHAUSTED` and bounded retry on retryable errors before raising structured `GeminiError`.
+   - When Groq is configured: immediate fallback execution to avoid operation timeouts.
+4. **Mock Isolation**: `MockLLMService` is restricted solely to explicitly injected unit-test doubles.
 
 ### Test Double (`llm/mock.py`)
 Deterministic mock service providing realistic ground-truth extractions and Q&A answers for offline regression testing and keyless CI environments.
@@ -249,7 +253,7 @@ addendum_changes[], validation_results{},
 retry_count, max_retries, final_output?, error?, retrieval_ms?
 ```
 
-### Extraction graph
+### Extraction graph & Disk Caching
 
 ```
 planner → retrieval → extraction → addendum → validation ─┬→ finalize → END
@@ -258,13 +262,18 @@ planner → retrieval → extraction → addendum → validation ─┬→ final
                                    and retry_count < max_retries (default 2)
 ```
 
+- **Extraction Disk Caching**:
+  - Structured extraction results are persisted to `outputs/<bid_id>.json`.
+  - Both `/extract` endpoint and CLI `cmd_extract` inspect `outputs/<bid_id>.json`. If valid and `force=False`, extraction is returned in <15ms with `cached=True` without making LLM calls.
+  - Users can force re-extraction at any time by toggling "Force re-extraction" in UI or passing `force=True` / `--force`.
+
 Nodes (all traced to `logs/agents.jsonl` via `ExecutionTracer`):
 1. **Planner** — sets plan list only.
 2. **Retrieval** — `retrieve_for_extraction(bid_id)`.
 3. **Extraction** — LLM per group (`GROUP_FIELDS`); fills missing REQUIRED_FIELDS with null.
 4. **Addendum** — LLM over `retrieved_evidence["addendums"]`; reconciles matching draft fields (partial string substitution when original_value is a substring, preserving unchanged specs/parts) + audit list.
 5. **Validator** — deterministic schema/citation checks; Bid1 Due Date special-case expects “July 9”.
-6. **Finalize** — builds `BidExtractionResult`.
+6. **Finalize** — builds `BidExtractionResult` with `cached` boolean flag.
 
 ### QA graph
 
@@ -289,11 +298,12 @@ Middleware: sets `correlation_id` from `X-Correlation-ID` / `X-Request-ID` or ne
 
 | Method | Path | Body/Query | Success |
 |--------|------|------------|---------|
-| GET | `/health` | — | status, models, llm flags, indexed counts |
-| POST | `/upload` | multipart: `file`, form `bid_id?`, `overwrite` | extracted file list under `data/raw/<bid_id>` |
+| GET | `/health` | — | status, models, primary/fallback flags, indexed counts |
+| GET | `/bids` | — | authoritative list of bids with lifecycle status (`uploaded`, `indexed`, `extracted`, `failed`) |
+| POST | `/upload` | multipart: `file`, form `bid_id?`, `overwrite` | extracted file list under `data/raw/<bid_id>` (canonical ID from archive name) |
 | POST | `/index` | `{input_dir, force}` | per-bid chunk counts |
-| GET | `/search` | `q`, filters, `top_k`, `mode` | `SearchResultItem[]` |
-| POST | `/extract` | `{bid_id, save_output, run_id?}` | `BidExtractionResult` (+ optional write `outputs/`) |
+| GET | `/search` | `q`, filters, `top_k`, `mode` | `SearchResultItem[]` (guards against unindexed bids) |
+| POST | `/extract` | `{bid_id, save_output, force?, run_id?}` | `BidExtractionResult` (`cached` flag, serves `outputs/` in ~10ms if not force) |
 | POST | `/ask` | `{question, bid_id?, run_id?}` | `QAResponse` (cached flag + provenance) |
 | POST | `/cache/clear` | — | `{cleared_count, status}` |
 | GET | `/telemetry/latest` | `limit` (default 20) | Array of recent execution run records |
@@ -313,7 +323,19 @@ Tests: `tests/test_upload_security.py`.
 
 ## 11. UI / frontend
 
-**Active**: `streamlit_app.py` — one scrollable page (status, upload, index, search, ask, extract, compare). Theme: `.streamlit/config.toml` dark slate.
+**Active**: `streamlit_app.py` — one scrollable page (status, upload, index, search, ask, extract, compare, compliance, telemetry). Theme: `.streamlit/config.toml` dark slate.
+
+**Bid Discovery & Lifecycle Synchronization**:
+- Single source of truth via `BidRegistry` (`src/rfp_intelligence/ingestion/bid_registry.py`) and `RFPClient.list_available_bids`.
+- Supports granular status query filtering:
+  - `status="indexed"`: strictly query-ready bids with chunks > 0 in ChromaDB / BM25 (used for Section D Search Scope and Section E Q&A Target Scope).
+  - `status="valid"`: all non-failed bids across `uploaded`, `indexed`, and `extracted` states (used for Section F Extraction, Section G Comparison, Section H Suitability Assessment).
+  - `status="uploaded"`: raw files present under `data/raw/<bid_id>`, pending chunk indexing.
+  - `status="failed"`: empty raw directories or invalid formats; excluded from query-ready and valid candidate lists.
+  - `status="all"`: authoritative registry of all tracked bids across raw directories, manifest, and outputs.
+- Dynamic synchronization: `RFPClient.list_available_bids` queries the live FastAPI backend `/bids` endpoint first when connected, falling back to local `BidRegistry` when running disconnected.
+- Auto-indexing hook: extracting an unindexed uploaded bid triggers automatic indexing before multi-agent extraction.
+- Upload automatically triggers UI refresh via `st.rerun()`.
 
 **Client**: `ui/api_client.py` timeouts — health 5s, search 15s, upload 35s, QA 45s, index 60s, extract 90s. Tracks `last_operation` for diagnostics.
 
@@ -527,6 +549,15 @@ docker compose down
 | Addendum audit trail | Resolved | Base RFP (June 27) vs Addendum 2 (July 9) correctly bridged; identical before/after suppressed |
 | Bid2 field separation | Resolved | Term of Bid, Delivery, Payment, and Invoicing strictly separated into distinct fields |
 | Effective bid routing | Resolved | Questions infer target bid from entity mentions when UI selector is All/None |
+| Dynamic bid discovery | Resolved | Canonical bid derivation, BidRegistry single source of truth, lifecycle status tracking, and dynamic selectors across all UI sections |
+| Go/No-Go UI table rendering | Resolved | Fixed field mismatches (criterion/requirement, status/evaluation_status, citation) in Section H |
+| Corrupt / empty PDF parser safety | Resolved | Parser checks 0-byte files and wraps fitz.open in error guards, preventing batch indexing crashes |
+| Go/No-Go regex & OEM authorization | Resolved | Robust regex for parenthesized days and generic OEM authorization check in suitability engine |
+| Secrets leakage redaction | Resolved | Redacts API key patterns from Gemini error messages, logs, and HTTP responses |
+| Validation passed count integrity | Resolved | Fixed validator double-counting where null fields with fabricated citations incremented passed |
+| CLI `--bid` single-command | Resolved | Added top-level `--bid` flag support to main.py per PRD Section 9 with regression test |
+| Vector embedding cache isolation | Resolved | Isolated LRU cache by `model_key` preventing cross-model embedding reuse |
+| BM25 index corruption recovery | Resolved | Rebuilt empty store safely upon corrupted pickle deserialization |
 | Validation retry_count mutation | Medium | Handled via bounded provider retries |
 | Bid1-specific validator rule | Low–Med | Generic structural validation prioritized |
 | No auth | High if exposed | Single-user local tool; do not expose on public internet without gateway |

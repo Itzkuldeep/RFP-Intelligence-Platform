@@ -16,6 +16,7 @@ from pydantic import BaseModel, Field
 
 from rfp_intelligence.agents.graph import run_extraction, run_qa
 from rfp_intelligence.config import settings
+from rfp_intelligence.ingestion.bid_registry import bid_registry, BidLifecycleStatus
 from rfp_intelligence.ingestion.pipeline import IngestionPipeline
 from rfp_intelligence.llm.client import LLMService
 from rfp_intelligence.observability import get_correlation_id, set_correlation_id
@@ -80,6 +81,7 @@ class IndexRequest(BaseModel):
 class ExtractRequest(BaseModel):
     bid_id: str = Field(..., description="ID of the bid to extract (e.g. Bid1, Bid2)")
     save_output: bool = Field(default=True, description="Save extracted JSON to outputs/<bid_id>.json")
+    force: bool = Field(default=False, description="Force re-extraction even if cached output exists")
     run_id: Optional[str] = Field(default=None, description="Optional correlation run ID")
 
 
@@ -107,15 +109,35 @@ def health_check():
         "version": "0.2.0",
         "correlation_id": cid,
         "primary_model": settings.GEMINI_MODEL,
-        "fallback_model": None,
+        "fallback_model": settings.GROQ_MODEL if llm.groq_client else None,
         "embedding_model": settings.EMBEDDING_MODEL,
         "llm_configured": provider_configured,
         "primary_active": primary_active,
-        "fallback_active": False,
+        "fallback_active": bool(llm.groq_client),
         "indexed_documents_count": total_docs,
         "indexed_chunks_count": total_chunks,
     }
 
+
+@app.get("/bids", tags=["Ingestion"])
+def list_bids():
+    """Retrieve authoritative list of all bids with lifecycle status."""
+    cid = get_correlation_id()
+    bids_list = bid_registry.list_bids()
+    indexed = [b.bid_id for b in bids_list if b.is_ready_for_query]
+    valid = [b.bid_id for b in bids_list if b.status != "failed"]
+    uploaded = [b.bid_id for b in bids_list if b.status == "uploaded"]
+    failed = [b.bid_id for b in bids_list if b.status == "failed"]
+    return {
+        "status": "success",
+        "correlation_id": cid,
+        "bids": [b.model_dump() for b in bids_list],
+        "indexed_bids": sorted(indexed),
+        "valid_bids": sorted(valid),
+        "uploaded_bids": sorted(uploaded),
+        "failed_bids": sorted(failed),
+        "all_bids": [b.bid_id for b in bids_list],
+    }
 
 
 @app.post("/upload", tags=["Ingestion"])
@@ -182,13 +204,18 @@ async def upload_bid_zip(
             detail="The uploaded ZIP archive contains no supported files.",
         )
 
-    # Infer or normalize bid_id
+    # Infer or normalize bid_id canonically
     first_parts = [Path(m.filename).parts[0] for m in valid_members if len(Path(m.filename).parts) > 1]
     common_root = None
     if first_parts and len(set(first_parts)) == 1:
         common_root = first_parts[0]
 
-    final_bid_id = bid_id.strip() if bid_id and bid_id.strip() else (common_root or Path(file.filename).stem)
+    # Explicit bid_id wins; otherwise canonical identifier comes from archive filename stem
+    if bid_id and bid_id.strip():
+        final_bid_id = bid_id.strip()
+    else:
+        final_bid_id = Path(file.filename).stem
+
     # Sanitize bid identifier
     final_bid_id = re.sub(r"[^\w\-.]", "_", final_bid_id)
 
@@ -309,6 +336,14 @@ def search_documents(
     mode: str = Query("hybrid", pattern="^(hybrid|vector|keyword)$", description="Search mode: hybrid, vector, or keyword"),
 ):
     """Search indexed bid documents with semantic, keyword, or hybrid fusion ranking."""
+    if bid_id and bid_id != "All":
+        bid_info = bid_registry.get_bid_info(bid_id)
+        if bid_info and bid_info.status == BidLifecycleStatus.UPLOADED:
+            raise HTTPException(
+                status_code=status.HTTP_400_BAD_REQUEST,
+                detail=f"Bid '{bid_id}' has been uploaded but not indexed yet. Please run indexing via /index before searching.",
+            )
+
     results = retriever.search(
         query=q,
         bid_id=bid_id,
@@ -325,7 +360,29 @@ def extract_bid(req: ExtractRequest):
     """Run the multi-agent LangGraph extraction workflow for the specified bid."""
     from rfp_intelligence.llm.client import GeminiError
     cid = req.run_id or get_correlation_id()
-    logger.info(f"Initiating extraction for bid='{req.bid_id}' (run_id={cid})")
+    logger.info(f"Initiating extraction for bid='{req.bid_id}' (run_id={cid}, force={req.force})")
+
+    # Guard: ensure bid is indexed before attempting extraction
+    bid_info = bid_registry.get_bid_info(req.bid_id)
+    if bid_info and bid_info.status == BidLifecycleStatus.UPLOADED:
+        raise HTTPException(
+            status_code=status.HTTP_400_BAD_REQUEST,
+            detail=f"Bid '{req.bid_id}' has been uploaded but not indexed yet. Please run indexing via /index before extracting.",
+        )
+
+    out_file = Path(settings.OUTPUTS_DIR) / f"{req.bid_id}.json"
+
+    # Check cached extraction output first unless force re-extraction is requested
+    if not req.force and out_file.exists():
+        try:
+            with open(out_file, "r", encoding="utf-8") as f:
+                cached_data = json.load(f)
+            if isinstance(cached_data, dict) and cached_data.get("fields"):
+                cached_data["cached"] = True
+                logger.info(f"Serving cached extraction for bid='{req.bid_id}' from {out_file}")
+                return cached_data
+        except Exception as ce:
+            logger.warning(f"Could not read cached extraction from {out_file}: {ce}")
 
     try:
         result_dict = run_extraction(
@@ -334,8 +391,8 @@ def extract_bid(req: ExtractRequest):
             llm_service=llm,
             run_id=cid,
         )
+        result_dict["cached"] = False
         if req.save_output:
-            out_file = Path(settings.OUTPUTS_DIR) / f"{req.bid_id}.json"
             out_file.parent.mkdir(parents=True, exist_ok=True)
             with open(out_file, "w", encoding="utf-8") as f:
                 json.dump(result_dict, f, indent=2)
@@ -373,6 +430,15 @@ def ask_question(req: AskRequest):
     from rfp_intelligence.llm.client import GeminiError
     cid = req.run_id or get_correlation_id()
     logger.info(f"Initiating Q&A for question='{req.question}' target_bid='{req.bid_id}' (run_id={cid})")
+
+    # Guard: ensure bid is indexed if specific bid was requested
+    if req.bid_id and req.bid_id != "All":
+        bid_info = bid_registry.get_bid_info(req.bid_id)
+        if bid_info and bid_info.status == BidLifecycleStatus.UPLOADED:
+            raise HTTPException(
+                status_code=status.HTTP_400_BAD_REQUEST,
+                detail=f"Bid '{req.bid_id}' has been uploaded but not indexed yet. Please run indexing via /index before querying.",
+            )
 
     try:
         response_dict = run_qa(

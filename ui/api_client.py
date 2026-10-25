@@ -15,7 +15,7 @@ TIMEOUT_SEARCH = 15.0
 TIMEOUT_UPLOAD = 35.0
 TIMEOUT_QA = 45.0
 TIMEOUT_INDEX = 60.0
-TIMEOUT_EXTRACT = 90.0
+TIMEOUT_EXTRACT = 180.0
 
 
 class APIError(Exception):
@@ -32,6 +32,19 @@ class APIError(Exception):
         self.status_code = status_code
         self.details = details
         self.correlation_id = correlation_id
+
+
+class _HybridBidList:
+    """Descriptor enabling list_available_bids to work dynamically on instance or statically on class."""
+    def __get__(self, instance, owner):
+        if instance is not None:
+            def _instance_bound(raw_dir: str = "data/raw", outputs_dir: str = "outputs", status: str = "indexed"):
+                return instance._list_available_bids_impl(raw_dir=raw_dir, outputs_dir=outputs_dir, status=status)
+            return _instance_bound
+        else:
+            def _class_bound(raw_dir: str = "data/raw", outputs_dir: str = "outputs", status: str = "indexed"):
+                return owner._list_available_bids_static(raw_dir=raw_dir, outputs_dir=outputs_dir, status=status)
+            return _class_bound
 
 
 class RFPClient:
@@ -306,11 +319,11 @@ class RFPClient:
             }
             raise APIError(f"Network error during Q&A: {e}", correlation_id=cid)
 
-    def extract(self, bid_id: str, save_output: bool = True) -> Dict[str, Any]:
+    def extract(self, bid_id: str, save_output: bool = True, force: bool = False, run_id: Optional[str] = None) -> Dict[str, Any]:
         """Run structured 20-field extraction workflow for a bid."""
-        cid = str(uuid.uuid4())
+        cid = run_id or str(uuid.uuid4())
         t0 = time.time()
-        payload = {"bid_id": bid_id, "save_output": save_output, "run_id": cid}
+        payload = {"bid_id": bid_id, "save_output": save_output, "force": force, "run_id": cid}
 
         try:
             with self._client(TIMEOUT_EXTRACT) as client:
@@ -326,12 +339,13 @@ class RFPClient:
                 cid = self._parse_correlation_id(res, body if isinstance(body, dict) else None)
 
                 if res.status_code == 200:
+                    is_cached = bool(isinstance(body, dict) and body.get("cached"))
                     self.last_operation = {
-                        "name": f"Extraction: {bid_id}",
+                        "name": f"Extraction: {bid_id}" + (" (Cached)" if is_cached else ""),
                         "duration_ms": duration_ms,
                         "status": "success",
                         "correlation_id": cid,
-                        "provider_used": "Gemini/Groq",
+                        "provider_used": "Cache" if is_cached else "Gemini/Groq",
                         "fallback_triggered": False,
                         "error": None,
                     }
@@ -434,21 +448,158 @@ class RFPClient:
                 return None
         return None
 
+    def get_bids(self) -> Dict[str, Any]:
+        """Fetch authoritative bid registry records from backend with local fallback."""
+        try:
+            with self._client(TIMEOUT_HEALTH) as client:
+                res = client.get("/bids")
+                if res.status_code == 200:
+                    return res.json()
+        except Exception:
+            pass
+        # Local fallback using BidRegistry
+        try:
+            from rfp_intelligence.ingestion.bid_registry import bid_registry
+            bids_list = bid_registry.list_bids()
+            indexed = [b.bid_id for b in bids_list if b.is_ready_for_query]
+            return {
+                "status": "success",
+                "bids": [b.model_dump() for b in bids_list],
+                "indexed_bids": sorted(indexed),
+                "all_bids": [b.bid_id for b in bids_list],
+            }
+        except Exception:
+            p_raw = Path(raw_dir)
+            raw_bids = (
+                [d.name for d in p_raw.iterdir() if d.is_dir() and not d.name.startswith(".")]
+                if p_raw.exists()
+                else []
+            )
+            return {
+                "status": "fallback",
+                "bids": [],
+                "indexed_bids": sorted(raw_bids),
+                "all_bids": sorted(raw_bids),
+            }
+
     @staticmethod
-    def list_available_bids(raw_dir: str = "data/raw", outputs_dir: str = "outputs") -> List[str]:
-        """Discover available bid IDs dynamically from data folders and extraction outputs."""
+    def _list_bids_from_registry(raw_dir: str, outputs_dir: str, status: str) -> List[str]:
+        try:
+            from rfp_intelligence.ingestion.bid_registry import BidRegistry
+            registry = BidRegistry(raw_dir=raw_dir, outputs_dir=outputs_dir)
+            if not registry.manifest_path.exists() or status == "all":
+                return registry.list_all_bid_ids()
+            if status == "indexed":
+                return registry.list_indexed_bid_ids()
+            elif status == "extracted":
+                return registry.list_extracted_bid_ids()
+            elif status == "valid":
+                return registry.list_valid_bid_ids()
+            elif status == "uploaded":
+                return registry.list_uploaded_bid_ids()
+            elif status == "failed":
+                return registry.list_failed_bid_ids()
+            return registry.list_all_bid_ids()
+        except Exception:
+            pass
+
+        # Direct directory discovery fallback
         bids = set()
         p_raw = Path(raw_dir)
         if p_raw.exists():
             for d in p_raw.iterdir():
                 if d.is_dir() and not d.name.startswith("."):
                     bids.add(d.name)
+        if status in ("all", "valid", "uploaded") and bids:
+            return sorted(list(bids))
         p_out = Path(outputs_dir)
         if p_out.exists():
             for f in p_out.glob("*.json"):
-                if f.stem not in ("comparison", "manifest"):
+                if f.stem not in ("comparison", "manifest", "telemetry"):
                     bids.add(f.stem)
-        return sorted(bids) if bids else ["Bid1", "Bid2"]
+        return sorted(list(bids))
+
+    def _list_available_bids_impl(
+        self,
+        raw_dir: str = "data/raw",
+        outputs_dir: str = "outputs",
+        status: str = "indexed",
+    ) -> List[str]:
+        # If custom paths are supplied (e.g. isolated unit tests), query registry directly
+        if raw_dir != "data/raw" or outputs_dir != "outputs":
+            return RFPClient._list_bids_from_registry(raw_dir, outputs_dir, status)
+
+        # Attempt to fetch authoritative state from live backend
+        try:
+            payload = self.get_bids()
+            if payload and payload.get("status") == "success":
+                bids_info = payload.get("bids", [])
+                if status == "indexed":
+                    if "indexed_bids" in payload:
+                        return payload["indexed_bids"]
+                    return sorted([b["bid_id"] for b in bids_info if b.get("is_ready_for_query")])
+                elif status == "extracted":
+                    return sorted([b["bid_id"] for b in bids_info if b.get("has_extraction")])
+                elif status == "valid":
+                    if "valid_bids" in payload:
+                        return payload["valid_bids"]
+                    return sorted([b["bid_id"] for b in bids_info if b.get("status") != "failed"])
+                elif status == "uploaded":
+                    if "uploaded_bids" in payload:
+                        return payload["uploaded_bids"]
+                    return sorted([b["bid_id"] for b in bids_info if b.get("status") == "uploaded"])
+                elif status == "failed":
+                    if "failed_bids" in payload:
+                        return payload["failed_bids"]
+                    return sorted([b["bid_id"] for b in bids_info if b.get("status") == "failed"])
+                elif status == "all":
+                    if "all_bids" in payload:
+                        return payload["all_bids"]
+                    return sorted([b["bid_id"] for b in bids_info])
+        except Exception:
+            pass
+
+        return RFPClient._list_bids_from_registry(raw_dir, outputs_dir, status)
+
+    @staticmethod
+    def _list_available_bids_static(
+        raw_dir: str = "data/raw",
+        outputs_dir: str = "outputs",
+        status: str = "indexed",
+    ) -> List[str]:
+        if raw_dir == "data/raw" and outputs_dir == "outputs":
+            try:
+                temp_client = RFPClient()
+                payload = temp_client.get_bids()
+                if payload and payload.get("status") == "success":
+                    bids_info = payload.get("bids", [])
+                    if status == "indexed":
+                        if "indexed_bids" in payload:
+                            return payload["indexed_bids"]
+                        return sorted([b["bid_id"] for b in bids_info if b.get("is_ready_for_query")])
+                    elif status == "valid":
+                        if "valid_bids" in payload:
+                            return payload["valid_bids"]
+                        return sorted([b["bid_id"] for b in bids_info if b.get("status") != "failed"])
+                    elif status == "extracted":
+                        return sorted([b["bid_id"] for b in bids_info if b.get("has_extraction")])
+                    elif status == "uploaded":
+                        if "uploaded_bids" in payload:
+                            return payload["uploaded_bids"]
+                        return sorted([b["bid_id"] for b in bids_info if b.get("status") == "uploaded"])
+                    elif status == "failed":
+                        if "failed_bids" in payload:
+                            return payload["failed_bids"]
+                        return sorted([b["bid_id"] for b in bids_info if b.get("status") == "failed"])
+                    elif status == "all":
+                        if "all_bids" in payload:
+                            return payload["all_bids"]
+                        return sorted([b["bid_id"] for b in bids_info])
+            except Exception:
+                pass
+        return RFPClient._list_bids_from_registry(raw_dir, outputs_dir, status)
+
+    list_available_bids = _HybridBidList()
 
     def get_telemetry_latest(self, limit: int = 15) -> Dict[str, Any]:
         """Fetch latest telemetry records from backend."""
@@ -484,11 +635,17 @@ class RFPClient:
         except Exception as e:
             return {"status": "error", "message": str(e)}
 
-    def evaluate_go_no_go(self, bid_id: str, profile_path: Optional[str] = None) -> Dict[str, Any]:
+    def evaluate_go_no_go(
+        self,
+        bid_id: str,
+        profile_path: Optional[str] = None,
+        company_profile_path: Optional[str] = None,
+    ) -> Dict[str, Any]:
         """Evaluate procurement suitability for a given bid."""
+        effective_profile = company_profile_path or profile_path
         try:
             with self._client(15) as client:
-                res = client.post("/compliance/go-no-go", json={"bid_id": bid_id, "profile_path": profile_path})
+                res = client.post("/compliance/go-no-go", json={"bid_id": bid_id, "profile_path": effective_profile})
                 if res.status_code == 200:
                     return res.json()
         except Exception:
@@ -498,6 +655,6 @@ class RFPClient:
         data = self.load_local_extraction(bid_id)
         if not data:
             raise APIError(f"Extraction for {bid_id} not found. Please extract first.")
-        rec = evaluate_bid_suitability(bid_data=data, profile_path=profile_path)
+        rec = evaluate_bid_suitability(bid_data=data, profile_path=effective_profile)
         return rec.model_dump()
 

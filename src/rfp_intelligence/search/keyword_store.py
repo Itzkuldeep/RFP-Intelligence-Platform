@@ -38,22 +38,39 @@ class KeywordStore:
             try:
                 with open(self.index_file, "rb") as f:
                     data = pickle.load(f)
-                    self.chunks_map = data.get("chunks_map", {})
-                    self.chunk_ids = list(self.chunks_map.keys())
-                    self.tokenized_corpus = [
-                        self.tokenize(self.chunks_map[cid].chunk_text)
-                        for cid in self.chunk_ids
-                    ]
-                    if self.tokenized_corpus:
-                        self.bm25 = BM25Okapi(self.tokenized_corpus)
+                    if isinstance(data, dict):
+                        self.chunks_map = data.get("chunks_map", {})
+                        self.chunk_ids = list(self.chunks_map.keys())
+                        # Fast path: Load pre-tokenized corpus and compiled BM25 index if serialized
+                        if "bm25" in data and "tokenized_corpus" in data and data["bm25"] is not None:
+                            self.tokenized_corpus = data["tokenized_corpus"]
+                            self.bm25 = data["bm25"]
+                        else:
+                            self.tokenized_corpus = [
+                                self.tokenize(self.chunks_map[cid].chunk_text)
+                                for cid in self.chunk_ids
+                            ]
+                            if self.tokenized_corpus:
+                                self.bm25 = BM25Okapi(self.tokenized_corpus)
+                            self._save()
+                    else:
+                        raise ValueError("Unexpected index file structure")
                 logger.info(f"Loaded BM25 index with {len(self.chunk_ids)} documents.")
             except Exception as e:
-                logger.warning(f"Failed to load BM25 index from {self.index_file}: {e}")
+                logger.warning(f"Failed to load BM25 index from {self.index_file}: {e}. Initializing clean store.")
+                self.chunks_map = {}
+                self.chunk_ids = []
+                self.tokenized_corpus = []
+                self.bm25 = None
 
     def _save(self):
         try:
             with open(self.index_file, "wb") as f:
-                pickle.dump({"chunks_map": self.chunks_map}, f)
+                pickle.dump({
+                    "chunks_map": self.chunks_map,
+                    "tokenized_corpus": self.tokenized_corpus,
+                    "bm25": self.bm25,
+                }, f)
         except Exception as e:
             logger.warning(f"Failed to save BM25 index to {self.index_file}: {e}")
 

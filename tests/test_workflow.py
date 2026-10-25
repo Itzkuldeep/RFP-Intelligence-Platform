@@ -25,3 +25,17 @@ def test_qa_workflow():
     assert res is not None
     assert "July 9" in res["answer"]
     assert len(res["sources"]) > 0
+
+def test_cli_single_bid(monkeypatch, tmp_path):
+    import main
+    monkeypatch.setattr(main, "run_extraction", lambda bid_id: {"bid_id": bid_id, "fields": {}, "validation": {"passed": 20}, "addendum_changes": []})
+
+    class DummyArgs:
+        bid = "Bid1"
+        output_dir = str(tmp_path)
+        force = False
+
+    main.cmd_single_bid(DummyArgs())
+    out_file = tmp_path / "Bid1.json"
+    assert out_file.exists()
+

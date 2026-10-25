@@ -4,13 +4,23 @@ profile_version: "1.0.0"
 
 # Product categories supported by company sourcing and logistics
 supported_product_categories:
+  - "Laptop"
   - "Laptops"
+  - "Latitude"
+  - "Notebook"
   - "Notebooks"
+  - "Chromebook"
   - "Chromebooks"
+  - "Desktop"
   - "Desktops"
+  - "Monitor"
   - "Monitors"
+  - "Dock"
+  - "Docking Station"
   - "Docking Stations"
+  - "Tablet"
   - "Student Tablets"
+  - "Computing Device"
   - "Computing Devices"
 
 # Manufacturers for which the company is officially registered and authorized
@@ -30,7 +40,7 @@ authorized_reseller_status:
 manufacturer_authorization_available: true
 
 # Delivery lead time capability (in calendar days after receipt of award/PO)
-max_delivery_days_capability: 45
+max_delivery_days_capability: 40
 
 # Warranty servicing capabilities
 warranty_support:

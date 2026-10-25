@@ -38,11 +38,26 @@ def cmd_extract(args):
     bid_id = args.bid_id
     output_dir = Path(args.output_dir or settings.OUTPUTS_DIR)
     output_dir.mkdir(parents=True, exist_ok=True)
+    out_file = output_dir / f"{bid_id}.json"
+
+    force = getattr(args, "force", False)
+    if not force and out_file.exists():
+        try:
+            with open(out_file, "r", encoding="utf-8") as f:
+                result = json.load(f)
+            if isinstance(result, dict) and result.get("fields"):
+                val = result.get("validation", {})
+                changes = result.get("addendum_changes", [])
+                print(f"[OK] Loaded cached extraction for {bid_id} from {out_file} (use --force to re-extract)")
+                print(f"    Validation: {val.get('passed', 0)} passed, {val.get('failed', 0)} failed, {val.get('not_found', 0)} not found")
+                print(f"    Addendum Changes: {len(changes)} recorded")
+                return result
+        except Exception:
+            pass
 
     print(f"[*] Running multi-agent extraction workflow for {bid_id}...")
     result = run_extraction(bid_id)
 
-    out_file = output_dir / f"{bid_id}.json"
     with open(out_file, "w", encoding="utf-8") as f:
         json.dump(result, f, indent=2)
 
@@ -51,6 +66,7 @@ def cmd_extract(args):
     print(f"[OK] Successfully extracted {bid_id} to {out_file}")
     print(f"    Validation: {val.get('passed', 0)} passed, {val.get('failed', 0)} failed, {val.get('not_found', 0)} not found")
     print(f"    Addendum Changes: {len(changes)} recorded")
+    return result
 
 def cmd_ask(args):
     """Ask a question with evidence citations."""
@@ -104,11 +120,52 @@ def cmd_run(args):
         args.bid_id = bid_id
         cmd_extract(args)
 
+def cmd_single_bid(args):
+    """Run pipeline on a single bid specified by path or ID (e.g. python main.py --bid ./Bid1)."""
+    bid_raw = str(args.bid).strip()
+    p = Path(bid_raw)
+
+    # Resolve folder and bid_id
+    if p.is_dir():
+        bid_id = p.name
+        folder_path = p.resolve()
+    else:
+        # Check standard data/raw location
+        candidate = Path("data/raw") / bid_raw
+        if candidate.is_dir():
+            bid_id = candidate.name
+            folder_path = candidate.resolve()
+        else:
+            bid_id = p.name
+            folder_path = p.resolve()
+
+    pipeline = IngestionPipeline()
+    retriever = HybridRetriever()
+
+    if folder_path.is_dir():
+        print(f"[*] Ensuring documents for '{bid_id}' in {folder_path} are indexed...")
+        chunks = pipeline.process_bid_folder(bid_id, folder_path, force=getattr(args, "force", False), retriever=retriever)
+        if chunks:
+            print(f"[*] Indexing {len(chunks)} chunks for {bid_id}...")
+            retriever.index_chunks(chunks)
+        else:
+            print(f"[*] Chunks for {bid_id} already up-to-date in index.")
+    else:
+        print(f"[*] Processing extraction for bid_id '{bid_id}'...")
+
+    args.bid_id = bid_id
+    args.output_dir = getattr(args, "output_dir", None) or "outputs"
+    cmd_extract(args)
+
 def main():
     parser = argparse.ArgumentParser(
         description="RFP Intelligence Platform: Multi-agent ingestion, hybrid search, extraction, and Q&A."
     )
-    subparsers = parser.add_subparsers(dest="command", required=True)
+    parser.add_argument("--bid", default=None, help="Process and extract a single bid folder or identifier (e.g. ./Bid1 or Bid1)")
+    parser.add_argument("--output-dir", default="outputs", help="Output directory for structured extraction JSON")
+    parser.add_argument("--force", action="store_true", help="Force re-indexing even if file hash matches")
+
+    subparsers = parser.add_subparsers(dest="command", required=False)
 
     # index
     p_index = subparsers.add_parser("index", help="Index raw bid documents")
@@ -120,6 +177,7 @@ def main():
     p_extract = subparsers.add_parser("extract", help="Extract 20 structured fields from a bid")
     p_extract.add_argument("--bid-id", required=True, help="Bid identifier (e.g. Bid1, Bid2)")
     p_extract.add_argument("--output-dir", default="outputs", help="Output directory")
+    p_extract.add_argument("--force", action="store_true", help="Force re-extraction even if cached output exists")
     p_extract.set_defaults(func=cmd_extract)
 
     # ask
@@ -153,7 +211,12 @@ def main():
     p_run.set_defaults(func=cmd_run)
 
     args = parser.parse_args()
-    args.func(args)
+    if args.bid:
+        cmd_single_bid(args)
+    elif args.command and hasattr(args, "func"):
+        args.func(args)
+    else:
+        parser.print_help()
 
 if __name__ == "__main__":
     main()

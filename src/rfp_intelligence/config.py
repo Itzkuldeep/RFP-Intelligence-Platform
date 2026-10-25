@@ -1,4 +1,5 @@
 """Configuration management for RFP Intelligence Platform."""
+from typing import Optional
 from pathlib import Path
 from pydantic_settings import BaseSettings
 from pydantic import Field
@@ -7,11 +8,13 @@ from dotenv import load_dotenv
 load_dotenv()
 
 class Settings(BaseSettings):
-    # LLM Settings (Google Gemini sole live provider)
+    # LLM Settings (Google Gemini primary, Groq fallback)
     GEMINI_API_KEY: str = Field(default="", description="Google Gemini API key")
-    GEMINI_MODEL: str = Field(default="gemini-3.5-flash", description="Gemini model identifier")
+    GEMINI_MODEL: str = Field(default="gemini-flash-lite-latest", description="Gemini model identifier")
+    GROQ_API_KEY: str = Field(default="", description="Groq API key for fast fallback")
+    GROQ_MODEL: str = Field(default="qwen/qwen3.8-27b", description="Groq model identifier")
     LLM_TIMEOUT: int = Field(default=25, description="LLM call timeout in seconds")
-    LLM_MAX_RETRIES: int = Field(default=1, description="Max retries for transient 503/504 errors before failing fast")
+    LLM_MAX_RETRIES: int = Field(default=1, description="Max retries before fallback")
     TEMPERATURE: float = Field(default=0.0, description="Sampling temperature")
 
     # Embedding & Retrieval Settings
@@ -20,6 +23,7 @@ class Settings(BaseSettings):
     BM25_PERSIST_DIR: str = Field(default="data/index/bm25", description="Path to BM25 index directory")
     CHUNK_SIZE: int = Field(default=600, description="Approximate chunk target size in tokens")
     CHUNK_OVERLAP: int = Field(default=80, description="Chunk overlap in tokens")
+    TESSERACT_PATH: Optional[str] = Field(default=None, description="Optional custom path to tesseract executable")
 
     # Storage paths
     DATA_RAW_DIR: str = Field(default="data/raw", description="Directory containing raw bid folders")

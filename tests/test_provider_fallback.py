@@ -105,7 +105,7 @@ def test_gemini_503_retry_and_success():
         mock_success,
     ]
 
-    service = LLMService(gemini_api_key="test-key", max_retries=2, retry_delay=0.01, gemini_client=mock_gemini)
+    service = LLMService(gemini_api_key="test-key", groq_api_key="", max_retries=2, retry_delay=0.01, gemini_client=mock_gemini, groq_client=None)
     resp = service.generate("Test prompt", json_mode=True)
 
     assert resp.provider == "gemini"
@@ -117,7 +117,7 @@ def test_gemini_503_exhausted_retries_raises_gemini_error_not_mock():
     mock_gemini = MagicMock()
     mock_gemini.models.generate_content.side_effect = Exception("503 UNAVAILABLE: High demand")
 
-    service = LLMService(gemini_api_key="test-key", max_retries=2, retry_delay=0.01, gemini_client=mock_gemini)
+    service = LLMService(gemini_api_key="test-key", groq_api_key="", max_retries=2, retry_delay=0.01, gemini_client=mock_gemini, groq_client=None)
 
     with pytest.raises(GeminiError) as exc_info:
         service.generate("Test prompt")
@@ -130,7 +130,7 @@ def test_gemini_504_timeout_raises_gemini_error_not_fabricated():
     mock_gemini = MagicMock()
     mock_gemini.models.generate_content.side_effect = Exception("504 DEADLINE_EXCEEDED: timed out")
 
-    service = LLMService(gemini_api_key="test-key", max_retries=1, retry_delay=0.01, gemini_client=mock_gemini)
+    service = LLMService(gemini_api_key="test-key", groq_api_key="", max_retries=1, retry_delay=0.01, gemini_client=mock_gemini, groq_client=None)
 
     with pytest.raises(GeminiError) as exc_info:
         service.generate("Test prompt")
@@ -144,7 +144,7 @@ def test_gemini_429_quota_exhausted_fails_fast_without_retries():
         "429 RESOURCE_EXHAUSTED: GenerateRequestsPerDayPerProjectPerModel-FreeTier limit: 20"
     )
 
-    service = LLMService(gemini_api_key="test-key", max_retries=3, retry_delay=0.01, gemini_client=mock_gemini)
+    service = LLMService(gemini_api_key="test-key", groq_api_key="", max_retries=3, retry_delay=0.01, gemini_client=mock_gemini, groq_client=None)
 
     with pytest.raises(GeminiError) as exc_info:
         service.generate("Test prompt")
@@ -155,11 +155,24 @@ def test_gemini_429_quota_exhausted_fails_fast_without_retries():
     assert mock_gemini.models.generate_content.call_count == 1
 
 
-def test_no_groq_fallback_exists():
-    service = LLMService(gemini_api_key="test-key")
-    # Verify no groq client or attribute is configured for fallback
-    assert not hasattr(service, "groq_client") or service.groq_client is None
-    assert not hasattr(service, "groq_model")
+def test_groq_fallback_when_gemini_fails():
+    mock_gemini = MagicMock()
+    mock_gemini.models.generate_content.side_effect = Exception("504 DEADLINE_EXCEEDED: timed out")
+    mock_groq = MagicMock()
+    mock_choice = MagicMock()
+    mock_choice.message.content = "Groq fallback answer"
+    mock_groq.chat.completions.create.return_value = MagicMock(choices=[mock_choice])
+
+    service = LLMService(
+        gemini_api_key="test-key",
+        groq_api_key="test-groq-key",
+        gemini_client=mock_gemini,
+        groq_client=mock_groq,
+    )
+    resp = service.generate("Test prompt")
+    assert resp.provider == "groq"
+    assert resp.fallback_occurred is True
+    assert "Groq fallback answer" in resp.content
 
 
 def test_mock_llm_only_when_explicitly_injected():
@@ -167,7 +180,7 @@ def test_mock_llm_only_when_explicitly_injected():
     mock_gemini = MagicMock()
     mock_gemini.models.generate_content.side_effect = Exception("500 Internal Server Error")
 
-    service = LLMService(gemini_api_key="test-key", max_retries=1, gemini_client=mock_gemini)
+    service = LLMService(gemini_api_key="test-key", groq_api_key="", max_retries=1, gemini_client=mock_gemini, groq_client=None)
     with pytest.raises(GeminiError):
         service.generate("Test prompt")
 
@@ -175,3 +188,37 @@ def test_mock_llm_only_when_explicitly_injected():
     mock_service = MockLLMService()
     resp = mock_service.generate("Question: What is the due date?")
     assert resp.provider == "mock"
+
+
+def test_api_key_redaction_in_error_classification():
+    service = LLMService(gemini_api_key="test-key")
+    fake_key = "AIzaSyD1234567890abcdefghijklmnopqrstuv"
+    exc = Exception(f"HTTP 500 error connecting to https://generativelanguage.googleapis.com?key={fake_key}")
+    classified = service.classify_error(exc)
+    assert fake_key not in classified.message
+    assert "REDACTED_API_KEY" in classified.message
+
+
+def test_extraction_disk_cache(tmp_path, monkeypatch):
+    import json
+    from rfp_intelligence.api.routes import extract_bid, ExtractRequest
+    from rfp_intelligence.config import settings
+
+    monkeypatch.setattr(settings, "OUTPUTS_DIR", str(tmp_path))
+    bid_file = tmp_path / "BidTest.json"
+    cached_payload = {
+        "bid_id": "BidTest",
+        "fields": {
+            "Due Date": {"value": "2026-11-01", "confidence": 0.95, "sources": [], "notes": ""}
+        },
+        "validation": {"passed": 1, "failed": 0, "not_found": 0},
+        "addendum_changes": [],
+    }
+    with open(bid_file, "w", encoding="utf-8") as f:
+        json.dump(cached_payload, f)
+
+    # Request without force should return cached data instantly
+    req = ExtractRequest(bid_id="BidTest", save_output=True, force=False)
+    res = extract_bid(req)
+    assert res.get("cached") is True
+    assert res["fields"]["Due Date"]["value"] == "2026-11-01"

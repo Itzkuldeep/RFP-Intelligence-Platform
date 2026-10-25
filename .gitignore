@@ -1,11 +1,53 @@
-data/
+# Python virtual environments & build artifacts
 .venv/
+venv/
+ENV/
+build/
+dist/
+*.egg-info/
+
+# Python interpreter caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Testing & coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Environment variables & secrets (preserve .env.example)
+.env
+.env.*
+!.env.example
+
+# IDE & OS-specific files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Transient runtime databases & search indices (rebuilt incrementally via python main.py index)
+data/index/
+data/telemetry.db
+data/tests/
+
+# Preserve source bid documents, assignment PRD, and sample test archives
+!data/
+!data/raw/
+!data/raw/**
+
+# Local agent scratch & temporary documents
 .agents/
 ANTIGRAVITY_RFP_INTELLIGENCE_BUILD_PLAN.md
-venv/
 docs/
-*__pycache__
-.pytest_cache
-.env
-.vscode
+
+# Reports: ignore internal demo scripts, verification reports, and audit notes (preserve core deliverables)
+reports/demo_*
+reports/*_audit*
+reports/*_verification*
+reports/retrieval_benchmark*
+reports/qa_regression_report.json
+reports/fixture_validation/
 AGENTS.md

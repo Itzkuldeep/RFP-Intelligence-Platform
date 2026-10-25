@@ -118,6 +118,7 @@ class BidExtractionResult(BaseModel):
     fields: Dict[str, FieldResult] = Field(description="Extracted 20 required fields")
     addendum_changes: List[AddendumChange] = Field(default_factory=list, description="Chronological addendum changes")
     validation: ValidationSummary = Field(default_factory=ValidationSummary, description="Validation totals")
+    cached: bool = Field(default=False, description="Whether this result was served from cache")
 
 class SearchResultItem(BaseModel):
     chunk_id: str

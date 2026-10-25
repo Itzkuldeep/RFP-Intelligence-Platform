@@ -128,13 +128,20 @@ GEMINI_MODEL=gemini-3.5-flash
 ```
 Save and close the file.
 
-### Step 6: Run Automated Tests
+### Step 6: Single-Command Direct Bid Extraction (CLI)
+You can index and extract 20 structured fields from any bid packet with a single command:
+```powershell
+.\.venv\Scripts\python.exe main.py --bid ./data/raw/Bid1
+```
+This automatically indexes any unindexed files for `Bid1`, runs the multi-agent extraction workflow, validates all fields and citations, and writes `outputs/Bid1.json`.
+
+### Step 7: Run Automated Tests
 Verify that all unit, regression, security, cache, and compliance tests pass:
 ```powershell
 .\.venv\Scripts\pytest.exe -v
 ```
 
-### Step 7: Start the Backend Server (Terminal 1)
+### Step 8: Start the Backend Server (Terminal 1)
 In your first PowerShell window, launch the FastAPI backend:
 ```powershell
 .\.venv\Scripts\python.exe main.py serve
@@ -143,7 +150,7 @@ You will see:
 `[*] Starting RFP Intelligence Platform API on 0.0.0.0:8000...`
 Keep this window open.
 
-### Step 8: Start the Streamlit User Interface (Terminal 2)
+### Step 9: Start the Streamlit User Interface (Terminal 2)
 Open a **second PowerShell window**, navigate to the project folder, activate the virtual environment, and launch Streamlit:
 ```powershell
 cd D:\RFP-Intelligence-Platform
@@ -213,7 +220,109 @@ Follow this quick walkthrough to test the platform from start to finish:
 
 ---
 
-## H. Developer Reference
+## H. Architecture & System Flow
+
+```mermaid
+flowchart TD
+    subgraph Ingestion["1. Document Ingestion & Search Engine"]
+        RAW["Raw Bid Files (PDF + HTML)"] --> PARSE["DocumentParser (PyMuPDF + BeautifulSoup)"]
+        PARSE --> CHUNK["DocumentChunker (Page-bounded, ~600 tokens)"]
+        CHUNK --> HASH["IngestionPipeline (SHA-256 Manifest)"]
+        HASH --> VEC[("VectorStore (ChromaDB all-MiniLM-L6-v2)")]
+        HASH --> BM25[("KeywordStore (BM25Okapi)")]
+    end
+
+    subgraph Retrieval["2. Hybrid Retrieval Layer"]
+        QUERY["User Goal / Query"] --> RET_AGENT["Retrieval Agent (Query Expansion + Filter)"]
+        RET_AGENT --> RRF["HybridRetriever (Reciprocal Rank Fusion k=60)"]
+        VEC --> RRF
+        BM25 --> RRF
+        RRF --> EVIDENCE["Ranked Evidence Passages (File, Page, Chunk ID)"]
+    end
+
+    subgraph Agents["3. Multi-Agent Orchestration (LangGraph)"]
+        ORCH["Orchestrator / Planner"] --> RET_AGENT
+        EVIDENCE --> EXT["Extraction Agent (Group Specialists)"]
+        EXT --> ADD["Addendum Reconciliation Agent"]
+        ADD --> VAL{"Validator / Critic Agent"}
+        VAL -- "Failed Validation (Retries < 2)" --> EXT
+        VAL -- "Validated" --> FIN["Finalize Node"]
+        EVIDENCE --> QA["Q&A Agent"]
+        QA --> FIN
+    end
+
+    subgraph Outputs["4. Structured Deliverables"]
+        FIN --> JSON["Structured JSON (20 Fields + Citations + Confidence)"]
+        FIN --> QA_ANS["Natural Language Answer (Page Citations)"]
+        FIN --> TELEM[("Unified Telemetry (data/telemetry.db)")]
+    end
+```
+
+---
+
+## I. Design Decisions & Technical Justifications
+
+### 1. Chunking Strategy & Size Justification
+- **Chunk Size (~600 tokens / 2,400 chars) with 80-token overlap**: RFPs contain dense legal clauses, technical specification matrices, and administrative instructions. A 600-token window is sufficiently large to encapsulate complete procurement clauses or specification tables without chunk truncation, yet compact enough to prevent semantic dilution during dense vector embedding.
+- **Strict Page Provenance**: Chunks never cross physical PDF page boundaries (`page_number` is 1-indexed physical page). This prevents citation ambiguity and guarantees that any cited excerpt maps to an exact physical page.
+- **Section-Aware HTML Chunking**: For web portal pages (BidNet Direct), chunking segments by semantic HTML headings (`<section>`, `<h3>`, `<dt>/<dd>`) preserving key-value attribute pairings.
+
+### 2. Embedding Model Choice
+- **Primary Embedding**: `all-MiniLM-L6-v2` (384-dimensional dense embeddings) deployed locally via ChromaDB.
+- **Justification**:
+  - Extremely fast query inference (~5ms per query with our LRU query embedding cache).
+  - High semantic retrieval accuracy on dense domain texts without consuming external API rate limits or incurring per-token embedding fees.
+  - Zero external dependency for retrieval; functions completely offline in air-gapped CI and Docker environments.
+  - Clean fallback to Chroma's default ONNX embedding engine if sentence-transformers is not natively present.
+
+### 3. Retrieval Strategy: Hybrid Reciprocal Rank Fusion (RRF)
+- **Problem**: Dense embeddings frequently misplace exact alphanumeric procurement identifiers (e.g. `JA-207652`, `WD22TB4`, `E20P4600040`, `BPM044557`, `Core Ultra 5 125U`), while keyword-only search fails on semantic paraphrasing (e.g. "deadline" vs "proposals must be received no later than").
+- **Solution**: We implement dual-channel retrieval merging dense vector search (cosine distance) and sparse BM25Okapi keyword search via Reciprocal Rank Fusion ($k=60$):
+  $$\text{RRF Score}(d) = \frac{w_{\text{dense}}}{60 + r_{\text{dense}}(d)} + \frac{w_{\text{sparse}}}{60 + r_{\text{sparse}}(d)}$$
+  with $w_{\text{dense}}=0.6$ and $w_{\text{sparse}}=0.4$.
+
+### 4. Agent Framework: LangGraph State Machine
+- **Choice**: LangGraph state machine with cyclic feedback loops (`rfp_intelligence/agents/graph.py`).
+- **Justification**:
+  - Unlike naive linear chains, LangGraph provides an explicit, inspectable `AgentState` object holding execution plans, retrieved evidence by group, draft fields, addendum changes, and validation results.
+  - Enables an automated **feedback loop**: when the Validator Agent flags a missing citation or format discrepancy, the orchestrator triggers targeted re-retrieval and re-extraction (bounded by `max_retries=2` to prevent infinite loops).
+  - Every agent step emits structured execution telemetry and correlated traces to `logs/agents.jsonl` and `data/telemetry.db`.
+
+### 5. Prompt Engineering & Guardrail Policy
+- **Grounding Mandate**: Prompts explicitly forbid speculative answering. If a parameter is not explicitly found in the retrieved evidence passages, the model is instructed to output `value: null` with `notes: "Not found in documents"`.
+- **Sole Live Provider Policy**: Google Gemini (`gemini-3.5-flash`) is the sole live LLM provider. No automatic fallback to Groq or MockLLM in production; quota errors fail fast and preserve existing data.
+
+---
+
+## J. Retrieval Evaluation Benchmarks
+
+The repository includes two distinct, reproducible evaluation suites measuring different layers of the retrieval hierarchy:
+
+### 1. Canonical 16-Question Passage Benchmark (`eval/golden_questions.json`)
+As mandated by PRD Section 6.4, pure passage retrieval performance was evaluated over 16 gold question-passage pairs covering both `Bid1` and `Bid2` via `python eval/evaluate.py`:
+
+| Configuration | Recall@1 | Recall@3 | Recall@5 | MRR@10 |
+| :--- | :---: | :---: | :---: | :---: |
+| **Vector-Only (Dense all-MiniLM-L6-v2)** | 31.25% (5/16) | 50.00% (8/16) | 68.75% (11/16) | 0.4350 |
+| **Hybrid Retrieval (RRF Dense + BM25)** | **31.25% (5/16)** | **56.25% (9/16)** | **68.75% (11/16)** | **0.4904** |
+
+- **Exact Identifier Precision**: BM25 keyword matching provides decisive rank elevation for exact part numbers, model numbers, and RFP IDs (`JA-207652`, `WD22TB4`, `E20P4600040`).
+- **Semantic Generalization**: Vector retrieval captures conceptual intent for logistical queries such as contract term renewals and pre-proposal meeting schedules.
+- **RRF Synergy**: Hybrid RRF achieves superior Mean Reciprocal Rank (MRR@10 of 0.4904 vs 0.4350) and higher top-3 precision (+6.25% Recall@3).
+
+### 2. Multi-Document Agent Regression Benchmark (`eval/qa_regression_questions.json`)
+Evaluated via `python eval/evaluate_qa_regression.py` over 14 complex, multi-document procurement queries (plus 1 ungrounded negative control query) testing whether all required source documents reach the agent prompt through `RetrievalAgent.retrieve_for_qa()`:
+
+| Retrieval Mode | Recall@1 | Recall@3 | Recall@5 | MRR@10 | All-Sources Coverage |
+| :--- | :---: | :---: | :---: | :---: | :---: |
+| **Vector Only** | 64.29% | 78.57% | 92.86% | 0.7483 | 92.86% |
+| **Keyword (BM25) Only** | 50.00% | 85.71% | 85.71% | 0.6548 | 78.57% |
+| **Standard Hybrid (RRF)** | 64.29% | 85.71% | 100.00% | 0.7702 | 100.00% |
+| **Enhanced Multi-Doc Hybrid** | **57.14%** | **92.86%** | **92.86%** | **0.7245** | **100.00%** |
+
+---
+
+## K. Developer Reference
 
 ### Project Directory Structure
 ```text

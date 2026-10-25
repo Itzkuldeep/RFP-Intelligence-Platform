@@ -126,12 +126,15 @@ def evaluate_bid_suitability(
     loa_available = comp.get("manufacturer_authorization_available", False)
 
     req_mfg = None
-    for brand in ["Dell", "HP", "Lenovo", "Apple"]:
+    for brand in supported_mfgs:
         if (mfg_val and brand.lower() in mfg_val.lower()) or \
            (model_val and brand.lower() in model_val.lower()) or \
            (combined_prod and brand.lower() in combined_prod.lower()):
             req_mfg = brand
             break
+
+    if not req_mfg and mfg_val and mfg_val.lower() != "null" and "not found" not in mfg_val.lower():
+        req_mfg = mfg_val.strip()
 
     if req_mfg:
         if req_mfg in supported_mfgs and loa_available:
@@ -186,7 +189,7 @@ def evaluate_bid_suitability(
         ))
     else:
         import re
-        days_match = re.search(r"(\d+)\s*(calendar|business)?\s*days", deliv_val, re.IGNORECASE)
+        days_match = re.search(r"\(?(\d+)\)?\s*(calendar|business)?\s*days", deliv_val, re.IGNORECASE)
         if days_match:
             bid_days = int(days_match.group(1))
             if bid_days >= max_days:

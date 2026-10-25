@@ -46,7 +46,13 @@ class RetrievalAgent:
 
     def _indexed_bid_ids(self) -> List[str]:
         chunks = getattr(getattr(self.retriever, "keyword_store", None), "chunks_map", None) or {}
-        return sorted({c.bid_id for c in chunks.values()})
+        if chunks:
+            return sorted({c.bid_id for c in chunks.values()})
+        try:
+            from rfp_intelligence.ingestion.bid_registry import bid_registry
+            return bid_registry.list_indexed_bid_ids()
+        except Exception:
+            return ["Bid1", "Bid2"]
 
     def resolve_effective_bid(self, requested_bid: Optional[str], question: str) -> Tuple[Optional[str], List[Optional[str]], bool]:
         """
@@ -56,7 +62,7 @@ class RetrievalAgent:
         q_lower = question.lower()
         known_bids = self._indexed_bid_ids()
         mentioned = [b for b in known_bids if re.search(rf"(?<!\w){re.escape(b.lower())}(?!\w)", q_lower)]
-        is_comparison = any(term in q_lower for term in ["compare", "comparison", "both bids", "each bid", "between the bids", "versus", " vs "]) or ("bid1" in q_lower and "bid2" in q_lower) or len(mentioned) > 1
+        is_comparison = any(term in q_lower for term in ["compare", "comparison", "both bids", "each bid", "between the bids", "versus", " vs "]) or len(mentioned) > 1
 
         # Explicit UI selector takes precedence unless question explicitly demands comparison
         if requested_bid and requested_bid not in ("All", "None", "") and not is_comparison:

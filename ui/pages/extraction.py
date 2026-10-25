@@ -20,7 +20,7 @@ def render_extraction(client: RFPClient):
         default_idx = 1
 
     col_select, col_source = st.columns([2, 3])
-    options = client.list_available_bids()
+    options = client.list_available_bids(status="valid") or client.list_available_bids(status="all") or ["Bid1", "Bid2"]
     chosen_idx = default_idx if default_idx < len(options) else 0
     with col_select:
         bid_id = st.selectbox("Select Target Bid", options=options, index=chosen_idx)

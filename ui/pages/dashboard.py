@@ -49,57 +49,34 @@ def render_dashboard(client: RFPClient):
     total_chunks = sum(item.get("chunk_count", 0) for item in manifest.values()) if manifest else 0
 
     st.subheader("📑 Targeted Bids Overview")
-    col_bid1, col_bid2 = st.columns(2)
+    discovered_bids = client.list_available_bids(status="valid") or client.list_available_bids(status="all") or ["Bid1", "Bid2"]
 
-    # Check for existing extraction files
-    bid1_data = client.load_local_extraction("Bid1")
-    bid2_data = client.load_local_extraction("Bid2")
+    cols = st.columns(min(len(discovered_bids), 3) if discovered_bids else 1)
+    for idx, b_id in enumerate(discovered_bids):
+        col = cols[idx % len(cols)]
+        b_data = client.load_local_extraction(b_id)
+        with col:
+            with st.container(border=True):
+                icon = "📘" if idx % 2 == 0 else "📙"
+                st.markdown(f"### {icon} {b_id}")
+                if b_data:
+                    val = b_data.get("validation", {})
+                    changes = b_data.get("addendum_changes", [])
+                    st.markdown(
+                        f"""
+                        - **Due Date:** `{b_data.get('fields', {}).get('Due Date', {}).get('value', 'N/A')}`
+                        - **Submission:** {b_data.get('fields', {}).get('Bid Submission Type', {}).get('value', 'N/A')}
+                        - **Validation:** ✅ `{val.get('passed', 0)} verified` | ⚠️ `{val.get('not_found', 0)} absent`
+                        - **Addenda Reconciled:** `{len(changes)} overriding changes`
+                        """
+                    )
+                else:
+                    st.info("Extraction not run yet. Run extraction via the Extraction page.")
 
-    with col_bid1:
-        with st.container(border=True):
-            st.markdown("### 📘 Bid1: Student & Staff Computing Devices")
-            st.caption("Dallas Independent School District • Solicitation JA-207652")
-            if bid1_data:
-                val = bid1_data.get("validation", {})
-                changes = bid1_data.get("addendum_changes", [])
-                st.markdown(
-                    f"""
-                    - **Due Date:** `{bid1_data['fields'].get('Due Date', {}).get('value', 'N/A')}`
-                    - **Submission:** {bid1_data['fields'].get('Bid Submission Type', {}).get('value', 'N/A')}
-                    - **Validation:** ✅ `{val.get('passed', 0)} verified` | ⚠️ `{val.get('not_found', 0)} absent`
-                    - **Addenda Reconciled:** `{len(changes)} overriding changes`
-                    """
-                )
-            else:
-                st.info("Extraction not run yet. Run extraction via the Extraction page.")
-
-            if st.button("Inspect Bid1 Extractions", key="btn_nav_bid1", use_container_width=True):
-                st.session_state["nav_page"] = "Extraction"
-                st.session_state["selected_bid"] = "Bid1"
-                st.rerun()
-
-    with col_bid2:
-        with st.container(border=True):
-            st.markdown("### 📙 Bid2: Dell Laptops w/ Extended Warranty")
-            st.caption("State of Maryland / DoIT • PORFP Solicitation")
-            if bid2_data:
-                val = bid2_data.get("validation", {})
-                changes = bid2_data.get("addendum_changes", [])
-                st.markdown(
-                    f"""
-                    - **Due Date:** `{bid2_data['fields'].get('Due Date', {}).get('value', 'N/A')}`
-                    - **Submission:** {bid2_data['fields'].get('Bid Submission Type', {}).get('value', 'N/A')}
-                    - **Validation:** ✅ `{val.get('passed', 0)} verified` | ⚠️ `{val.get('not_found', 0)} absent`
-                    - **Addenda Reconciled:** `{len(changes)} overriding changes`
-                    """
-                )
-            else:
-                st.info("Extraction not run yet. Run extraction via the Extraction page.")
-
-            if st.button("Inspect Bid2 Extractions", key="btn_nav_bid2", use_container_width=True):
-                st.session_state["nav_page"] = "Extraction"
-                st.session_state["selected_bid"] = "Bid2"
-                st.rerun()
+                if st.button(f"Inspect {b_id} Extractions", key=f"btn_nav_{b_id}", use_container_width=True):
+                    st.session_state["nav_page"] = "Extraction"
+                    st.session_state["selected_bid"] = b_id
+                    st.rerun()
 
     st.markdown("---")
 

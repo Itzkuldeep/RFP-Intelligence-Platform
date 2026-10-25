@@ -4,7 +4,9 @@ import os
 from pathlib import Path
 from typing import Any, Dict, List, Optional
 import streamlit as st
+# pyrefly: ignore [missing-import]
 from ui.api_client import RFPClient, APIError
+# pyrefly: ignore [missing-import]
 from ui.components import render_citations_expander, get_confidence_badge
 
 # Page Configuration
@@ -143,6 +145,15 @@ def main():
     except Exception as e:
         is_connected = False
 
+    # Dynamic Bid Discovery (Single source of truth)
+    all_bids = client.list_available_bids(status="all")
+    indexed_bids = client.list_available_bids(status="indexed")
+    valid_bids = client.list_available_bids(status="valid")
+    # Query-ready bids: strictly indexed bids ready for retrieval/search/Q&A
+    query_bids = indexed_bids if indexed_bids else ["Bid1", "Bid2"]
+    # Candidate bids for extraction, comparison, and assessment: all valid non-failed bids
+    selectable_bids = valid_bids if valid_bids else (all_bids if all_bids else query_bids)
+
     # Sidebar: Platform Information & Quick Summary
     with st.sidebar:
         st.markdown("### 📑 RFP Intelligence Platform\n*Single-Page Procurement Suite*")
@@ -258,7 +269,8 @@ def main():
                                     bid_id=target_id,
                                     overwrite=allow_overwrite,
                                 )
-                                st.success(f"✅ Successfully extracted `{zf.name}` into `{res.get('destination')}`!")
+                                st.success(f"✅ Successfully uploaded and extracted `{zf.name}` into `{res.get('destination')}`!")
+                                st.info(f"📁 Registered bid: `{res.get('bid_id')}`. **Status: Uploaded (Pending Indexing)**. Please proceed to **Section C (Index Documents)** below to index this bid for Search and Q&A.")
                                 with st.expander(f"Extracted files in {res.get('bid_id')} ({res.get('total_files')} files)", expanded=False):
                                     for f in res.get("files_extracted", []):
                                         st.write(f"📄 {f}")
@@ -271,6 +283,7 @@ def main():
                                 st.session_state.last_diagnostics = client.last_operation
                             except Exception as e:
                                 st.error(f"❌ Unexpected upload error: {e}")
+                    st.rerun()
 
     st.markdown("---")
 
@@ -301,11 +314,33 @@ def main():
                         if res.get("per_bid_indexed"):
                             st.json(res["per_bid_indexed"])
                         st.session_state.last_diagnostics = client.last_operation
+                        st.rerun()
                     except APIError as e:
                         st.error(f"❌ Indexing Error: {e.message}")
                         st.session_state.last_diagnostics = client.last_operation
                     except Exception as e:
                         st.error(f"❌ Indexing Failed: {e}")
+
+        # Authoritative Bids Lifecycle Status Overview
+        try:
+            bids_payload = client.get_bids()
+            reg_bids = bids_payload.get("bids", [])
+            if reg_bids:
+                with st.expander(f"📋 Registered Bids & Ingestion Lifecycle ({len(reg_bids)} tracked bids)", expanded=True):
+                    reg_rows = []
+                    for b in reg_bids:
+                        st_val = b.get("status", "uploaded")
+                        badge = "🟢 Extracted" if st_val == "extracted" else ("🟡 Indexed" if st_val == "indexed" else ("⚪ Uploaded (Not Indexed)" if st_val == "uploaded" else "🔴 Failed"))
+                        reg_rows.append({
+                            "Bid Identifier": b.get("bid_id"),
+                            "Lifecycle Status": badge,
+                            "Tracked Files": b.get("document_count", 0),
+                            "Indexed Chunks": b.get("chunk_count", 0),
+                            "Ready for Search & Q&A": "✅ Yes" if b.get("is_ready_for_query") else "❌ No (Requires Indexing)",
+                        })
+                    st.dataframe(reg_rows, use_container_width=True, hide_index=True)
+        except Exception:
+            pass
 
         # Manifest display
         manifest = client.load_manifest()
@@ -335,7 +370,7 @@ def main():
 
         sc1, sc2, sc3, sc4 = st.columns(4)
         with sc1:
-            s_bid = st.selectbox("Target Bid", options=["All", "Bid1", "Bid2"], key="search_bid_scope")
+            s_bid = st.selectbox("Target Bid", options=["All"] + query_bids, key="search_bid_scope")
         with sc2:
             s_doctype = st.selectbox("Document Type", options=["All", "rfp", "addendum", "specs", "bid_page", "affidavit"], key="search_doc_type")
         with sc3:
@@ -388,7 +423,7 @@ def main():
     with st.container(border=True):
         qa_c1, qa_c2 = st.columns([3, 1])
         with qa_c1:
-            qa_bid = st.selectbox("Target Bid Scope", options=["All", "Bid1", "Bid2"], key="qa_bid_target")
+            qa_bid = st.selectbox("Target Bid Scope", options=["All"] + query_bids, key="qa_bid_target")
         with qa_c2:
             st.write("")
             st.write("")
@@ -485,7 +520,8 @@ def main():
     with st.container(border=True):
         ext_col1, ext_col2 = st.columns([3, 1])
         with ext_col1:
-            extract_bid_id = st.selectbox("Select Target Bid for Extraction", options=["Bid1", "Bid2"], key="ext_bid_sel")
+            extract_bid_id = st.selectbox("Select Target Bid for Extraction", options=selectable_bids, key="ext_bid_sel")
+            force_extract = st.checkbox("Force re-extraction (bypasses saved cache)", value=False, help="Unchecked: Loads saved extraction from disk in ~5ms. Checked: Re-runs multi-agent extraction with LLM.")
         with ext_col2:
             st.write("")
             st.write("")
@@ -497,13 +533,25 @@ def main():
         if run_extract_btn:
             if not is_connected:
                 st.error("Cannot extract: Backend is offline.")
+            elif not extract_bid_id:
+                st.warning("Please select a target bid.")
             else:
-                with st.spinner(f"Running multi-agent extraction for {extract_bid_id}..."):
+                if extract_bid_id not in indexed_bids:
+                    with st.spinner(f"Indexing newly uploaded bid '{extract_bid_id}' before extraction..."):
+                        try:
+                            client.index(input_dir=f"data/raw/{extract_bid_id}", force=False)
+                        except Exception:
+                            pass
+                spinner_msg = f"Re-extracting fields for {extract_bid_id}..." if force_extract else f"Loading/extracting fields for {extract_bid_id}..."
+                with st.spinner(spinner_msg):
                     try:
-                        ext_res = client.extract(bid_id=extract_bid_id, save_output=True)
+                        ext_res = client.extract(bid_id=extract_bid_id, save_output=True, force=force_extract)
                         st.session_state.extraction_results[extract_bid_id] = ext_res
                         existing_data = ext_res
-                        st.success(f"✅ Successfully extracted all 20 fields for {extract_bid_id}!")
+                        if ext_res.get("cached"):
+                            st.success(f"⚡ Loaded saved extraction for {extract_bid_id} from disk (0 LLM calls, <10ms)!")
+                        else:
+                            st.success(f"✅ Successfully extracted all 20 fields for {extract_bid_id}!")
                         st.session_state.last_diagnostics = client.last_operation
                     except APIError as e:
                         st.error(f"Extraction Error: {e.message}")
@@ -561,24 +609,34 @@ def main():
     # =========================================================================
     st.markdown("<div id='section-g-compare-bids'></div>", unsafe_allow_html=True)
     st.subheader("Section G — Compare Bids")
-    st.caption("Deterministic comparison matrix between Bid1 and Bid2 using actual verified extraction records.")
+    st.caption("Deterministic comparison matrix across bids using actual verified extraction records.")
 
     with st.container(border=True):
-        bid1_comp = st.session_state.extraction_results.get("Bid1") or client.load_local_extraction("Bid1")
-        bid2_comp = st.session_state.extraction_results.get("Bid2") or client.load_local_extraction("Bid2")
+        comp_c1, comp_c2 = st.columns(2)
+        with comp_c1:
+            idx1 = 0 if len(selectable_bids) > 0 else 0
+            comp_bid1 = st.selectbox("First Bid to Compare", options=selectable_bids, index=idx1, key="comp_bid1_sel")
+        with comp_c2:
+            idx2 = 1 if len(selectable_bids) > 1 else (0 if len(selectable_bids) > 0 else 0)
+            comp_bid2 = st.selectbox("Second Bid to Compare", options=selectable_bids, index=idx2, key="comp_bid2_sel")
+
+        bid1_comp = st.session_state.extraction_results.get(comp_bid1) or client.load_local_extraction(comp_bid1)
+        bid2_comp = st.session_state.extraction_results.get(comp_bid2) or client.load_local_extraction(comp_bid2)
 
         if not bid1_comp or not bid2_comp:
-            st.warning("Both Bid1 and Bid2 must be extracted to display the side-by-side comparison.")
-            if st.button("Run Extractions for Bid1 and Bid2", key="btn_run_both_extractions"):
+            needed = []
+            if not bid1_comp:
+                needed.append(comp_bid1)
+            if not bid2_comp and comp_bid2 != comp_bid1:
+                needed.append(comp_bid2)
+            st.warning(f"Both '{comp_bid1}' and '{comp_bid2}' must be extracted to display the side-by-side comparison. Missing: {', '.join(needed)}")
+            if st.button(f"Run Extractions for {', '.join(needed)}", key="btn_run_comp_extractions"):
                 if is_connected:
-                    with st.spinner("Extracting both bids..."):
+                    with st.spinner(f"Extracting {', '.join(needed)}..."):
                         try:
-                            if not bid1_comp:
-                                bid1_comp = client.extract("Bid1")
-                                st.session_state.extraction_results["Bid1"] = bid1_comp
-                            if not bid2_comp:
-                                bid2_comp = client.extract("Bid2")
-                                st.session_state.extraction_results["Bid2"] = bid2_comp
+                            for b_to_ext in needed:
+                                res = client.extract(b_to_ext, save_output=True)
+                                st.session_state.extraction_results[b_to_ext] = res
                             st.rerun()
                         except Exception as e:
                             st.error(f"Failed extraction: {e}")
@@ -603,8 +661,8 @@ def main():
 
                 matrix_rows.append({
                     "Requirement Parameter": field,
-                    "Bid1 Value (Dallas ISD)": v1 or "Not found",
-                    "Bid2 Value (State of MD)": v2 or "Not found",
+                    f"{comp_bid1} Value": v1 or "Not found",
+                    f"{comp_bid2} Value": v2 or "Not found",
                     "Status": status_badge,
                 })
 
@@ -622,13 +680,28 @@ def main():
     with st.container(border=True):
         gng_col1, gng_col2, gng_col3 = st.columns([2, 3, 2])
         with gng_col1:
-            gng_bid = st.selectbox("Select Target Bid for Assessment", options=["Bid1", "Bid2"], key="gng_bid_sel")
+            gng_bid = st.selectbox("Select Target Bid for Assessment", options=selectable_bids, key="gng_bid_sel")
         with gng_col2:
             custom_profile = st.text_input("Company Profile YAML Path", value="config/company_profile.yaml", help="Path to company capability profile YAML file.")
         with gng_col3:
             st.write("")
             st.write("")
             run_gng_btn = st.button("⚖️ Evaluate Go / No-Go", type="primary", use_container_width=True)
+
+        # Check if selected bid has extraction datasheet
+        existing_gng_extract = client.load_local_extraction(gng_bid)
+        if not existing_gng_extract:
+            st.info(f"ℹ️ Extraction datasheet for `{gng_bid}` not found. Please extract `{gng_bid}` in Section F or click below.")
+            if st.button(f"🚀 Extract {gng_bid} for Suitability Assessment", key=f"btn_extract_for_gng_{gng_bid}"):
+                if is_connected:
+                    with st.spinner(f"Extracting {gng_bid}..."):
+                        try:
+                            ext_res = client.extract(gng_bid, save_output=True)
+                            st.session_state.extraction_results[gng_bid] = ext_res
+                            st.success(f"Extraction complete for {gng_bid}! Click 'Evaluate Go / No-Go' above.")
+                            st.rerun()
+                        except Exception as e:
+                            st.error(f"Extraction failed: {e}")
 
         if run_gng_btn:
             if not is_connected:
@@ -647,8 +720,16 @@ def main():
             rec = gng_data.get("recommendation", "REVIEW REQUIRED")
             summary = gng_data.get("summary", "")
             crit = gng_data.get("criteria", [])
-            unmet = gng_data.get("unmet_mandatory_reasons", [])
-            missing = gng_data.get("missing_facts_needed", [])
+            unmet = [
+                f"{c.get('criterion') or c.get('requirement')}: {c.get('explanation')}"
+                for c in crit
+                if (c.get("status") or c.get("evaluation_status")) == "UNMET" and c.get("is_mandatory", True)
+            ]
+            missing = [
+                f"{c.get('criterion') or c.get('requirement')}: {c.get('explanation')}"
+                for c in crit
+                if (c.get("status") or c.get("evaluation_status")) == "UNKNOWN" and c.get("is_mandatory", True)
+            ]
 
             # Recommendation Banner
             if rec == "GO":
@@ -659,9 +740,9 @@ def main():
                 st.warning(f"### 🟡 RECOMMENDATION: REVIEW REQUIRED\n{summary}")
 
             # Counts
-            passed_c = sum(1 for c in crit if c.get("evaluation_status") == "MET")
-            unmet_c = sum(1 for c in crit if c.get("evaluation_status") == "UNMET")
-            unknown_c = sum(1 for c in crit if c.get("evaluation_status") == "UNKNOWN")
+            passed_c = sum(1 for c in crit if (c.get("status") or c.get("evaluation_status")) == "MET")
+            unmet_c = sum(1 for c in crit if (c.get("status") or c.get("evaluation_status")) == "UNMET")
+            unknown_c = sum(1 for c in crit if (c.get("status") or c.get("evaluation_status")) == "UNKNOWN")
             st.markdown(
                 f"**Criteria Breakdown:** &nbsp; "
                 f"✅ `{passed_c} Met` &nbsp;•&nbsp; "
@@ -683,16 +764,16 @@ def main():
             # Criteria Table
             crit_rows = []
             for c in crit:
-                stat = c.get("evaluation_status")
+                stat = c.get("status") or c.get("evaluation_status")
                 stat_badge = "🟢 MET" if stat == "MET" else ("🔴 UNMET" if stat == "UNMET" else "🟡 UNKNOWN")
                 crit_rows.append({
-                    "Requirement": c.get("requirement"),
+                    "Requirement": c.get("criterion") or c.get("requirement"),
                     "Bid Value": str(c.get("extracted_bid_value") or "Not found")[:40],
                     "Company Capability": str(c.get("company_capability_value") or "None")[:40],
                     "Status": stat_badge,
                     "Mandatory": "Yes" if c.get("is_mandatory") else "No",
                     "Risk": c.get("risk_severity", "LOW"),
-                    "Citation": c.get("evidence_citation", "None"),
+                    "Citation": c.get("citation") or c.get("evidence_citation") or "None",
                     "Explanation": c.get("explanation", ""),
                 })
             st.dataframe(crit_rows, use_container_width=True, hide_index=True)

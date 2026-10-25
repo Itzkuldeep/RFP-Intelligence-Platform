@@ -1,7 +1,8 @@
 """Persistent ChromaDB vector store for dense retrieval."""
+import functools
 import logging
 from pathlib import Path
-from typing import Any, Dict, List, Optional
+from typing import Any, Dict, List, Optional, Tuple
 import chromadb
 from chromadb.utils import embedding_functions
 from rfp_intelligence.config import settings
@@ -36,6 +37,25 @@ class VectorStore:
         except Exception:
             logger.info("Sentence-transformers not installed; using built-in Chroma ONNX all-MiniLM-L6-v2.")
             return embedding_functions.DefaultEmbeddingFunction()
+
+    @functools.lru_cache(maxsize=512)
+    def _cached_embedding_tuple(self, model_key: str, query: str) -> Tuple[float, ...]:
+        """Compute query embedding using underlying embedding function, returning immutable tuple for caching."""
+        embs = self.embedding_fn([query])
+        return tuple(float(x) for x in embs[0])
+
+    def compute_query_embedding(self, query: str) -> Optional[List[float]]:
+        """Compute or retrieve cached query embedding for vector search, isolated by model configuration."""
+        try:
+            model_key = getattr(self.embedding_fn, "model_name", None) or type(self.embedding_fn).__name__
+            return list(self._cached_embedding_tuple(model_key, query))
+        except Exception as e:
+            logger.debug(f"Failed to precompute embedding for query '{query}': {e}")
+            return None
+
+    def clear_embedding_cache(self):
+        """Clear query embedding LRU cache."""
+        self._cached_embedding_tuple.cache_clear()
 
     def upsert_chunks(self, chunks: List[DocumentChunk]):
         """Upsert document chunks into ChromaDB."""
@@ -106,12 +126,21 @@ class VectorStore:
             where_clause = {"$and": where_conditions}
 
         try:
-            results = self.collection.query(
-                query_texts=[query],
-                n_results=top_k,
-                where=where_clause,
-                include=["documents", "metadatas", "distances"],
-            )
+            query_emb = self.compute_query_embedding(query)
+            if query_emb is not None:
+                results = self.collection.query(
+                    query_embeddings=[query_emb],
+                    n_results=top_k,
+                    where=where_clause,
+                    include=["documents", "metadatas", "distances"],
+                )
+            else:
+                results = self.collection.query(
+                    query_texts=[query],
+                    n_results=top_k,
+                    where=where_clause,
+                    include=["documents", "metadatas", "distances"],
+                )
         except Exception as e:
             logger.error(f"Vector search failed: {e}")
             return []

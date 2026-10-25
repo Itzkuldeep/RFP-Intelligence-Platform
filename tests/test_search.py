@@ -29,3 +29,21 @@ def test_vector_and_keyword_modes():
 
     sparse_res = retriever.search("Dell Latitude 5550 laptops", bid_id="Bid2", top_k=3, mode="keyword")
     assert len(sparse_res) > 0
+
+def test_bm25_corrupt_recovery(tmp_path):
+    from rfp_intelligence.search.keyword_store import KeywordStore
+    corrupt_file = tmp_path / "bm25_index.pkl"
+    corrupt_file.write_bytes(b"NOT_A_VALID_PICKLE_GARBAGE_BYTES")
+    ks = KeywordStore(persist_dir=str(tmp_path))
+    assert ks.bm25 is None
+    assert ks.chunks_map == {}
+
+def test_vector_store_model_cache_isolation():
+    from rfp_intelligence.search.vector_store import VectorStore
+    vs = VectorStore()
+    emb1 = vs.compute_query_embedding("Dell Latitude 5550")
+    assert emb1 is not None and len(emb1) > 0
+    # Different query yields different embedding
+    emb2 = vs.compute_query_embedding("Dallas ISD school laptops")
+    assert emb1 != emb2
+

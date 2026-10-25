@@ -35,3 +35,24 @@ def test_html_parsing_and_sections():
     assert pages[0].page_number is None, "HTML pages must have page_number=None"
     assert pages[0].doc_type == "bid_page"
     assert any("Dates" in (p.section or "") for p in pages)
+
+def test_empty_and_corrupt_pdf_handling(tmp_path):
+    parser = DocumentParser()
+    empty_pdf = tmp_path / "empty.pdf"
+    empty_pdf.write_bytes(b"")
+
+    corrupt_pdf = tmp_path / "corrupt.pdf"
+    corrupt_pdf.write_bytes(b"%PDF-1.4 completely broken content not a real pdf \x00\xff")
+
+    # Ensure empty and corrupt files return [] gracefully without throwing unhandled exceptions
+    pages_empty = parser.parse_file(empty_pdf)
+    assert pages_empty == []
+
+    pages_corrupt = parser.parse_file(corrupt_pdf)
+    assert pages_corrupt == []
+
+def test_configure_tesseract_autodiscovery():
+    """Verify that configure_tesseract discovers Tesseract on PATH or in standard Windows install dirs."""
+    is_available = DocumentParser.configure_tesseract()
+    assert is_available is True, "Tesseract OCR should be auto-discovered when installed"
+

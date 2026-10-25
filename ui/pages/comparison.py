@@ -56,7 +56,7 @@ def render_comparison(client: RFPClient):
     is_connected = client.is_connected()
     render_connection_banner(is_connected, client.base_url)
 
-    available_bids = client.list_available_bids()
+    available_bids = client.list_available_bids(status="valid") or client.list_available_bids(status="all") or ["Bid1", "Bid2"]
     b1_idx = 0
     b2_idx = min(1, len(available_bids) - 1)
 
