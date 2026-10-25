@@ -1,9 +1,11 @@
 """Hybrid retrieval combining dense vector similarity and BM25 via Reciprocal Rank Fusion (RRF)."""
 import logging
+from pathlib import Path
 from typing import Dict, List, Optional
 from rfp_intelligence.search.vector_store import VectorStore
 from rfp_intelligence.search.keyword_store import KeywordStore
 from rfp_intelligence.schemas import DocumentChunk, SearchResultItem
+from rfp_intelligence.config import settings
 
 logger = logging.getLogger("rfp_intelligence.search.hybrid_retriever")
 
@@ -23,12 +25,49 @@ class HybridRetriever:
         self.rrf_k = rrf_k
         self.dense_weight = dense_weight
         self.sparse_weight = sparse_weight
+        self._bootstrap_index_if_empty()
+
+    def _bootstrap_index_if_empty(self):
+        """Bootstrap default index from raw bid documents when no chunks are persisted yet."""
+        try:
+            if self.keyword_store.chunk_ids:
+                return
+            if self.vector_store.collection.count() > 0:
+                return
+
+            using_default_paths = (
+                Path(str(self.vector_store.persist_dir)).resolve() == Path(settings.CHROMA_PERSIST_DIR).resolve()
+                and self.keyword_store.persist_dir.resolve() == Path(settings.BM25_PERSIST_DIR).resolve()
+            )
+            if not using_default_paths:
+                return
+
+            raw_root = Path(settings.DATA_RAW_DIR)
+            if not raw_root.exists():
+                return
+
+            from rfp_intelligence.ingestion.pipeline import IngestionPipeline
+
+            pipeline = IngestionPipeline()
+            bid_chunks = pipeline.process_all_bids(raw_root, retriever=self)
+            total = 0
+            for chunks in bid_chunks.values():
+                if chunks:
+                    self.index_chunks(chunks)
+                    total += len(chunks)
+            if total > 0:
+                logger.info(f"Bootstrapped default retrieval index with {total} chunks from {raw_root}.")
+        except Exception as e:
+            logger.warning(f"Index bootstrap skipped due to error: {e}")
 
     def index_chunks(self, chunks: List[DocumentChunk]):
         """Index a batch of chunks into both dense and keyword indices."""
         if not chunks:
             return
-        self.vector_store.upsert_chunks(chunks)
+        try:
+            self.vector_store.upsert_chunks(chunks)
+        except Exception as e:
+            logger.warning(f"Vector index upsert failed; continuing with keyword index only: {e}")
         self.keyword_store.upsert_chunks(chunks)
         logger.info(f"HybridRetriever successfully indexed {len(chunks)} chunks.")
 

@@ -56,3 +56,7 @@ def test_configure_tesseract_autodiscovery():
     is_available = DocumentParser.configure_tesseract()
     assert is_available is True, "Tesseract OCR should be auto-discovered when installed"
 
+def test_configure_tesseract_path_fast_path(monkeypatch):
+    """When tesseract is already on PATH, autodiscovery should succeed immediately."""
+    monkeypatch.setattr("shutil.which", lambda _: "/usr/bin/tesseract")
+    assert DocumentParser.configure_tesseract() is True

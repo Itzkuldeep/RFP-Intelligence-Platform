@@ -36,12 +36,12 @@ class DocumentParser:
         try:
             import os
             import shutil
-            import pytesseract
             from rfp_intelligence.config import settings
 
             if shutil.which("tesseract"):
                 return True
 
+            import pytesseract
             candidates = [
                 getattr(settings, "TESSERACT_PATH", None),
                 os.environ.get("TESSERACT_PATH"),
