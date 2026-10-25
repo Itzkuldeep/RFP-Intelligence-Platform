@@ -33,15 +33,15 @@ jobs:
           pip install -r requirements.txt
           pip install -e .
 
+      - name: Build Index for Raw Solicitations
+        run: |
+          python main.py index --force
+
       - name: Run Pytest Suite (Unit, Security & Schema Validation)
         env:
           GEMINI_API_KEY: ""
         run: |
           pytest -v --tb=short
-
-      - name: Build Index for Raw Solicitations
-        run: |
-          python main.py index --force
 
       - name: Run Reproducible Retrieval Evaluation
         run: |

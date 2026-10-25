@@ -37,9 +37,25 @@ To make the platform easy to understand, here is an explanation of the core conc
   - *Addendum Agent*: Checks if any later document modified an earlier rule.
   - *Validator Agent*: Verifies that every extracted value is actually backed by evidence.
   - *Q&A Agent*: Writes clear, natural-language answers citing page numbers.
-- **Google Gemini (Sole Live LLM Provider)**:
-  - *Google Gemini (`GEMINI_MODEL=gemini-3.5-flash`)*: The sole live intelligence provider that reads retrieved passages and generates cited answers and structured extractions.
-  - *Strict Non-Fallback Policy*: No Groq fallback. No automatic or silent MockLLM fallback in production. If Gemini is unavailable, the application returns a structured, diagnostic error with a correlation ID.
+- **LLM Provider Architecture**:
+  - *Google Gemini Primary (`GEMINI_MODEL=gemini-flash-lite-latest` or `gemini-3.5-flash`)*: The primary live intelligence provider that reads retrieved passages and generates cited answers and structured extractions.
+  - *Fail-Fast & Strict Error Classification*: On 429 quota exhaustion, the system fails fast and protects existing data, providing structured diagnostic error messages and unique correlation IDs.
+  - *Optional Groq Secondary Fallback*: When `GROQ_API_KEY` is configured in `.env`, the system provides seamless automatic failover (`qwen/qwen3.8-27b`) for network or rate-limit interruptions.
+  - *Mock Isolation*: `MockLLMService` is strictly restricted to offline test doubles and never runs silently in live production.
+- **Bid Lifecycle & Authoritative Registry (`BidRegistry`)**:
+  - Automatically discovers and tracks bid folders across standard lifecycle states:
+    - `uploaded`: Raw documents received under `data/raw/<BidId>/`.
+    - `indexed`: Chunks parsed and indexed into ChromaDB and BM25 (query-ready).
+    - `extracted`: Structured 20-field JSON verified and saved in `outputs/<BidId>.json`.
+    - `failed`: Empty or invalid bid directories.
+  - Synchronizes dynamically with the UI via the `GET /bids` endpoint.
+- **Two-Tier Semantic Q&A Cache**:
+  - *Tier 1 (Exact Match)*: Instant lookup via NFKD-normalized query matching (<5ms).
+  - *Tier 2 (Semantic Match)*: Conservative cosine similarity matching ($\ge 0.88$) in Chroma collection `rfp_qa_cache`.
+  - *Invalidation*: Changes to raw documents or manifest immediately invalidate cached entries via SHA-256 hash checking.
+- **Extraction Disk Caching & Force Refresh**:
+  - Valid structured extractions are cached in `outputs/<BidId>.json` and served in <15ms with `cached=True` without making redundant LLM calls.
+  - Users can force complete re-extraction at any time by toggling "Force re-extraction" in the UI or passing `--force` via CLI.
 - **Source Citations and Confidence**:
   - *Citation*: The exact filename, page number, and quote supporting an answer.
   - *Confidence Score*: A rating from 0% to 100% indicating how clearly the source text supports the answer.
@@ -329,11 +345,19 @@ Evaluated via `python eval/evaluate_qa_regression.py` over 14 complex, multi-doc
 RFP-Intelligence-Platform/
 ├── Dockerfile                    # Multi-stage container build (api on :8000, ui on :8501)
 ├── docker-compose.yml            # Container orchestration with health checks and volume persistence
-├── .github/workflows/ci.yml      # CI pipeline: test, eval, report generation, artifact upload
+├── .github/workflows/ci.yml      # CI pipeline: test, index, eval, report generation, artifact upload
 ├── config/
 │   └── company_profile.yaml      # Configurable capabilities for Go/No-Go assessment
-├── main.py                       # CLI entry point (index, extract, ask, search, serve)
+├── main.py                       # CLI entry point (index, extract, ask, search, serve, --bid)
 ├── streamlit_app.py              # Consolidated single-page user interface
+├── scripts/                      # Automated production report & benchmark scripts
+│   ├── generate_all_reports.py   # Generates all 6 deliverable reports & runs evaluation
+│   └── export_reports.py         # Exports markdown reports to standalone artifacts
+├── eval/                         # Evaluation benchmarks & golden question datasets
+│   ├── evaluate.py               # 16-pair passage retrieval evaluation
+│   ├── evaluate_qa_regression.py # 14-question multi-doc agent retrieval benchmark
+│   ├── golden_questions.json     # PRD 16 gold question-passage pairs
+│   └── qa_regression_questions.json # Multi-document regression test queries
 ├── src/
 │   └── rfp_intelligence/
 │       ├── config.py             # Pydantic Settings and path configuration
@@ -344,18 +368,19 @@ RFP-Intelligence-Platform/
 │       ├── compliance/
 │       │   └── go_no_go.py       # Deterministic Go/No-Go suitability assessment engine
 │       ├── api/
-│       │   └── routes.py         # FastAPI endpoints (/health, /upload, /index, /search, /extract, /ask, /compliance, /telemetry)
+│       │   └── routes.py         # FastAPI endpoints (/health, /bids, /upload, /index, /search, /extract, /ask, /compliance, /telemetry)
 │       ├── ingestion/
 │       │   ├── parser.py         # PyMuPDF and BeautifulSoup parser with low-text detection
 │       │   ├── chunker.py        # Token-bounded, layout-aware document chunker
-│       │   └── pipeline.py       # Incremental indexing pipeline with SHA-256 hash manifest
+│       │   ├── pipeline.py       # Incremental indexing pipeline with SHA-256 hash manifest
+│       │   └── bid_registry.py   # Authoritative bid lifecycle discovery & status tracking
 │       ├── search/
 │       │   ├── vector_store.py   # Persistent ChromaDB vector store
 │       │   ├── keyword_store.py  # BM25 tokenized keyword search
 │       │   ├── hybrid_retriever.py # Reciprocal Rank Fusion (RRF) search engine
 │       │   └── semantic_cache.py # Semantic and exact Q&A response caching
 │       ├── llm/
-│       │   ├── client.py         # Gemini-only live LLM service with fail-fast error classification
+│       │   ├── client.py         # Gemini primary live LLM service with fail-fast 429 & optional Groq
 │       │   └── mock.py           # Deterministic offline mock service for unit testing
 │       └── agents/
 │           ├── state.py          # LangGraph typed workflow state
@@ -386,21 +411,33 @@ RFP-Intelligence-Platform/
 | Method | Endpoint | Description |
 | :--- | :--- | :--- |
 | `GET` | `/health` | Returns service status, model configuration, and indexed document count. |
+| `GET` | `/bids` | Returns authoritative list of bids with lifecycle status (`uploaded`, `indexed`, `extracted`, `failed`). |
 | `POST` | `/upload` | Securely uploads and extracts multipart ZIP archives to `data/raw/<bid_id>`. |
 | `POST` | `/index` | Discovers and indexes PDF and HTML documents incrementally. |
 | `GET` | `/search` | Executes hybrid, vector, or keyword search with metadata filtering. |
 | `POST` | `/ask` | Answers natural language questions with page citations and cache provenance. |
-| `POST` | `/extract` | Runs the multi-agent LangGraph workflow to extract all 20 fields. |
+| `POST` | `/extract` | Runs the multi-agent LangGraph workflow to extract all 20 fields (served from cache in <15ms if available). |
 | `POST` | `/cache/clear` | Clears all cached Q&A responses from Chroma `rfp_qa_cache`. |
 | `GET` | `/telemetry/latest` | Retrieves recent unified execution records from `data/telemetry.db`. |
 | `GET` | `/telemetry/export` | Exports execution telemetry to downloadable CSV or JSON format. |
 | `POST` | `/compliance/go-no-go` | Evaluates procurement suitability against configured company capabilities. |
 
 ### Running the Test Suite
-Run all unit, security, cache, and compliance tests:
+Run all unit, security, cache, and compliance tests offline:
 ```powershell
 .\.venv\Scripts\pytest.exe -v
 ```
+
+### CI Pipeline & Quality Gate (`.github/workflows/ci.yml`)
+The platform includes an automated GitHub Actions CI pipeline executing on every push and pull request:
+1. **Environment Setup**: Installs Python 3.12, system dependencies (`tesseract-ocr`, `tesseract-ocr-eng`), and Python packages (`requirements.txt` + `pip install -e .`).
+2. **Offline Test Suite**: Executes 245+ automated tests via `pytest -v --tb=short` using deterministic fixtures and `MockLLMService` without requiring live API keys.
+3. **Corpus Indexing**: Builds fresh Chroma vector and BM25 keyword indexes from raw documents via `python main.py index --force`.
+4. **Reproducible Report Generation**: Executes `python scripts/generate_all_reports.py` generating all 6 deliverable reports in `reports/` (Markdown, PDF, and JSON traces).
+5. **Quality Gate Verification**: Asserts that enhanced multi-document hybrid retrieval meets strict PRD thresholds:
+   - `all_sources_coverage_rate >= 0.90` (verified at 100%)
+   - `recall_at_5 >= 0.85` (verified at 92.86%)
+6. **Artifact Storage**: Automatically uploads the `reports/` directory as downloadable GitHub Actions build artifacts (14-day retention).
 
 ### Adding a New Bid
 To add a new solicitation (e.g. `Bid3`):
