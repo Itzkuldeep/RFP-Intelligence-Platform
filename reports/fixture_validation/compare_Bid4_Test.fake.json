@@ -1,0 +1,225 @@
+{
+  "bid_id": "Bid4_Test",
+  "fields": {
+    "Bid Number": {
+      "status": "value_match",
+      "generated_value": "SYN-MLPHL-26-0088",
+      "missing_terms": [],
+      "citation_file_match": true,
+      "citation_page_match": true,
+      "citation_quotes_verified": true
+    },
+    "Title": {
+      "status": "value_match",
+      "generated_value": "Laboratory Analysis Workstations and Clinical Review Displays",
+      "missing_terms": [],
+      "citation_file_match": true,
+      "citation_page_match": true,
+      "citation_quotes_verified": true
+    },
+    "Due Date": {
+      "status": "value_match",
+      "generated_value": "December 3, 2026, 11:00 AM Central Time (CT)",
+      "missing_terms": [],
+      "citation_file_match": true,
+      "citation_page_match": true,
+      "citation_quotes_verified": true
+    },
+    "Bid Submission Type": {
+      "status": "value_match",
+      "generated_value": "Email only to quotes@mlphl.example.org (one PDF, max 25 MB, required subject line); hand, mail, fax and portal submissions are rejected",
+      "missing_terms": [],
+      "citation_file_match": true,
+      "citation_page_match": true,
+      "citation_quotes_verified": true
+    },
+    "Term of Bid": {
+      "status": "value_match",
+      "generated_value": "Fixed-price agreement with an initial term of 24 months from award and one optional 12-month extension",
+      "missing_terms": [],
+      "citation_file_match": true,
+      "citation_page_match": true,
+      "citation_quotes_verified": true
+    },
+    "Pre Bid Meeting": {
+      "status": "correct_null",
+      "generated_value": null,
+      "missing_terms": [],
+      "citation_file_match": null,
+      "citation_page_match": null,
+      "citation_quotes_verified": null
+    },
+    "Installation": {
+      "status": "value_match",
+      "generated_value": "Not required; District laboratory IT staff will install and image all equipment (vendor removes packaging at delivery)",
+      "missing_terms": [],
+      "citation_file_match": true,
+      "citation_page_match": true,
+      "citation_quotes_verified": true
+    },
+    "Bid Bond Requirement": {
+      "status": "value_match",
+      "generated_value": "Required: bid security of 5% of the total quoted price (bid bond or certified check); scanned copy with the emailed quote, original delivered by the due date",
+      "missing_terms": [],
+      "citation_file_match": true,
+      "citation_page_match": true,
+      "citation_quotes_verified": true
+    },
+    "Delivery Date": {
+      "status": "value_match",
+      "generated_value": "No later than 30 calendar days after receipt of the purchase order; FOB destination, inside delivery to Receiving Dock 3, Building C, 1200 Fennimore Road",
+      "missing_terms": [],
+      "citation_file_match": true,
+      "citation_page_match": true,
+      "citation_quotes_verified": true
+    },
+    "Payment Terms": {
+      "status": "value_match",
+      "generated_value": "Net 45 days after receipt of a proper invoice for accepted equipment; invoices must reference the PO number and CLINs and be emailed to accountspayable@mlphl.example.org; partial shipments may be invoiced once accepted",
+      "missing_terms": [],
+      "citation_file_match": true,
+      "citation_page_match": true,
+      "citation_quotes_verified": true
+    },
+    "Any Additional Documentation Required": {
+      "status": "value_match",
+      "generated_value": "Mandatory: completed Pricing Schedule (Att. 2), Form A notarized Non-Collusion Affidavit, Form B Drug-Free Workplace Certification, Form C Debarment and Suspension Certification, Manufacturer's Certificate of Authorization, bid security. Optional: Form D Voluntary Small Business Self-Identification",
+      "missing_terms": [],
+      "citation_file_match": true,
+      "citation_page_match": true,
+      "citation_quotes_verified": true
+    },
+    "MFG for Registration": {
+      "status": "value_match",
+      "generated_value": "Orvane Systems (fictional): non-manufacturer vendors must be an Orvane Systems Authorized Healthcare Reseller and include a Manufacturer's Certificate of Authorization (MCA) with the quote",
+      "missing_terms": [],
+      "citation_file_match": true,
+      "citation_page_match": true,
+      "citation_quotes_verified": true
+    },
+    "Contract or Cooperative to use": {
+      "status": "value_match",
+      "generated_value": "Lakes Region Cooperative Purchasing Alliance (LRCPA) contract LRCPA-IT-2025-019 (fictional); quotes only from active LRCPA awardees at or below contract pricing",
+      "missing_terms": [],
+      "citation_file_match": true,
+      "citation_page_match": true,
+      "citation_quotes_verified": true
+    },
+    "Model_no": {
+      "status": "missed_value",
+      "generated_value": null,
+      "missing_terms": [
+        [
+          "LabStation T7"
+        ],
+        [
+          "ClearView 27M"
+        ]
+      ],
+      "citation_file_match": null,
+      "citation_page_match": null,
+      "citation_quotes_verified": null
+    },
+    "Part_no": {
+      "status": "value_mismatch",
+      "generated_value": "OLS-T7-64-W11",
+      "missing_terms": [
+        [
+          "OCV-27M-4K"
+        ]
+      ],
+      "citation_file_match": true,
+      "citation_page_match": true,
+      "citation_quotes_verified": true
+    },
+    "Product": {
+      "status": "value_match",
+      "generated_value": "CLIN 0001: 30 workstations; CLIN 0002: 60 displays",
+      "missing_terms": [],
+      "citation_file_match": true,
+      "citation_page_match": true,
+      "citation_quotes_verified": true
+    },
+    "contact_info": {
+      "status": "value_match",
+      "generated_value": "Priya Castellanos (fictional), Contract Specialist, Procurement & Contracts Unit, 1200 Fennimore Road, Building C, Meridian Lakes, EX 00088; (555) 010-8826; priya.castellanos@mlphl.example.org",
+      "missing_terms": [],
+      "citation_file_match": true,
+      "citation_page_match": true,
+      "citation_quotes_verified": true
+    },
+    "company_name": {
+      "status": "value_match",
+      "generated_value": "Meridian Lakes Public Health Laboratory District (fictional)",
+      "missing_terms": [],
+      "citation_file_match": true,
+      "citation_page_match": true,
+      "citation_quotes_verified": true
+    },
+    "Bid Summary": {
+      "status": "missed_value",
+      "generated_value": null,
+      "missing_terms": [
+        [
+          "workstation"
+        ],
+        [
+          "display"
+        ]
+      ],
+      "citation_file_match": null,
+      "citation_page_match": null,
+      "citation_quotes_verified": null
+    },
+    "Product Specification": {
+      "status": "value_mismatch",
+      "generated_value": "Memory: 64 GB DDR5 ECC (2 x 32 GB)",
+      "missing_terms": [
+        [
+          "3840 x 2160",
+          "3840x2160",
+          "4K"
+        ]
+      ],
+      "citation_file_match": true,
+      "citation_page_match": true,
+      "citation_quotes_verified": true
+    }
+  },
+  "addendum_changes": [
+    {
+      "field_name": "Product",
+      "matched": true,
+      "original_value_ok": true,
+      "source_file_ok": true,
+      "source_page_ok": true
+    },
+    {
+      "field_name": "Product Specification",
+      "matched": true,
+      "original_value_ok": true,
+      "source_file_ok": true,
+      "source_page_ok": true
+    },
+    {
+      "field_name": "Part_no",
+      "matched": true,
+      "original_value_ok": true,
+      "source_file_ok": true,
+      "source_page_ok": true
+    }
+  ],
+  "spurious_addendum_changes": [],
+  "summary": {
+    "fields_total": 20,
+    "value_match": 15,
+    "correct_null": 1,
+    "value_mismatch": 2,
+    "missed_value": 2,
+    "hallucinated_value": 0,
+    "field_accuracy": 0.8,
+    "addendum_changes_matched": 3,
+    "addendum_changes_expected": 3,
+    "spurious_addendum_changes": 0
+  }
+}

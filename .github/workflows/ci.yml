@@ -1,0 +1,74 @@
+name: CI Pipeline
+
+on:
+  push:
+    branches: [main, master]
+  pull_request:
+    branches: [main, master]
+  workflow_dispatch:
+
+jobs:
+  test-and-eval:
+    runs-on: ubuntu-latest
+    name: Test, Validate & Evaluate Retrieval
+
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: "pip"
+
+      - name: Install System Dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y tesseract-ocr tesseract-ocr-eng
+
+      - name: Install Python Dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+          pip install -e .
+
+      - name: Run Pytest Suite (Unit, Security & Schema Validation)
+        env:
+          GEMINI_API_KEY: ""
+        run: |
+          pytest -v --tb=short
+
+      - name: Run Reproducible Retrieval Evaluation
+        run: |
+          python scripts/generate_all_reports.py
+
+      - name: Verify Required Deliverable Reports Exist
+        run: |
+          test -f reports/sample_qa_log.md
+          test -f reports/sample_qa_log.pdf
+          test -f reports/agent_trace_extraction.json
+          test -f reports/agent_trace_extraction.md
+          test -f reports/retrieval_evaluation.json
+          test -f reports/retrieval_evaluation.md
+          echo "All deliverable files confirmed."
+
+      - name: Validate Retrieval Evaluation Thresholds
+        run: |
+          python -c "
+          import json
+          with open('reports/retrieval_evaluation.json') as f:
+              data = json.load(f)
+          hybrid = data['results']['enhanced_hybrid']
+          assert hybrid['all_sources_coverage_rate'] >= 0.90, f'Coverage failed: {hybrid[\"all_sources_coverage_rate\"]}'
+          assert hybrid['recall_at_5'] >= 0.85, f'Recall@5 failed: {hybrid[\"recall_at_5\"]}'
+          print('Retrieval benchmarks passed successfully.')
+          "
+
+      - name: Upload Test and Evaluation Artifacts
+        uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: rfp-evaluation-reports
+          path: reports/
+          retention-days: 14

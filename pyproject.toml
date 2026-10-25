@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rfp-intelligence-platform"
+version = "0.1.0"
+description = "RFP Intelligence Platform with hybrid search and LangGraph multi-agent workflow"
+authors = [{ name = "AI Engineering Team" }]
+dependencies = [
+    "pydantic>=2.0",
+    "pydantic-settings>=2.0",
+    "PyMuPDF>=1.24.0",
+    "beautifulsoup4>=4.12.0",
+    "chromadb>=0.4.0",
+    "rank-bm25>=0.2.2",
+    "fastapi>=0.100.0",
+    "uvicorn>=0.20.0",
+    "python-dotenv>=1.0.0",
+    "langgraph>=0.2.0",
+    "langchain-core>=0.2.0",
+    "langchain-google-genai>=1.0.0",
+    "groq>=0.9.0",
+    "pytest>=8.0.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src", "."]
+testpaths = ["tests"]
+

@@ -1,0 +1,77 @@
+# Company Profile for Automated Procurement Suitability (Go/No-Go) Assessment
+company_name: "NexTech Enterprise Solutions LLC"
+profile_version: "1.0.0"
+
+# Product categories supported by company sourcing and logistics
+supported_product_categories:
+  - "Laptop"
+  - "Laptops"
+  - "Latitude"
+  - "Notebook"
+  - "Notebooks"
+  - "Chromebook"
+  - "Chromebooks"
+  - "Desktop"
+  - "Desktops"
+  - "Monitor"
+  - "Monitors"
+  - "Dock"
+  - "Docking Station"
+  - "Docking Stations"
+  - "Tablet"
+  - "Student Tablets"
+  - "Computing Device"
+  - "Computing Devices"
+
+# Manufacturers for which the company is officially registered and authorized
+supported_manufacturers:
+  - "Dell"
+  - "HP"
+  - "Lenovo"
+  - "Apple"
+
+# Official authorization and tier status
+authorized_reseller_status:
+  Dell: "Tier-1 Titanium Solution Provider"
+  HP: "Authorized Platinum Partner"
+  Lenovo: "Authorized Commercial Reseller"
+
+# Manufacturer authorization letter (LOA) availability
+manufacturer_authorization_available: true
+
+# Delivery lead time capability (in calendar days after receipt of award/PO)
+max_delivery_days_capability: 40
+
+# Warranty servicing capabilities
+warranty_support:
+  oem_manufacturer_backed: true
+  third_party_warranty_only: false
+  max_supported_years: 5
+
+# Required compliance documents, affidavits, and certifications company can provide
+compliance_documents:
+  mercury_affidavit: true
+  conflict_of_interest: true
+  debarment_certification: true
+  non_collusion_affidavit: true
+  w9_tax_form: true
+  certificate_of_insurance: true
+
+# Financial & Bonding capacity
+bonding_capacity_usd: 5000000
+bid_bond_supported: true
+
+# Geographic & Service coverage
+geographic_coverage:
+  - "Texas"
+  - "Maryland"
+  - "Nationwide"
+
+# Minimum target gross margin percentage
+target_gross_margin: 0.15
+
+# Risk tolerance level: CONSERVATIVE | MODERATE | AGGRESSIVE
+risk_tolerance: "MODERATE"
+
+# Known mandatory requirements the company CANNOT satisfy (triggers immediate NO-GO if bid requires)
+incapable_mandatory_requirements: []

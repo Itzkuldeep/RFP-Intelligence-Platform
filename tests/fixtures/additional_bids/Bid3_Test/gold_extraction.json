@@ -1,0 +1,281 @@
+{
+  "bid_id": "Bid3_Test",
+  "fields": {
+    "Bid Number": {
+      "value": "SYN-HV-NET-2026-031",
+      "sources": [
+        {"file": "SYN-HV-NET-2026-031_RFP_Base_Solicitation.pdf", "page": 1, "quote": "RFP No. SYN-HV-NET-2026-031 Office Network Switching and Wireless Refresh"},
+        {"file": "SYN-HV-NET-2026-031_Bid_Information.html", "page": null, "quote": "Solicitation Number SYN-HV-NET-2026-031"}
+      ],
+      "confidence": 1.0, "notes": "",
+      "evidence_ids": ["B3-E01", "B3-E03"],
+      "match_terms": [["SYN-HV-NET-2026-031"]]
+    },
+    "Title": {
+      "value": "Office Network Switching and Wireless Refresh",
+      "sources": [
+        {"file": "SYN-HV-NET-2026-031_RFP_Base_Solicitation.pdf", "page": 1, "quote": "RFP No. SYN-HV-NET-2026-031 Office Network Switching and Wireless Refresh"}
+      ],
+      "confidence": 1.0, "notes": "",
+      "evidence_ids": ["B3-E01"],
+      "match_terms": [["Network Switching"], ["Wireless"]]
+    },
+    "Due Date": {
+      "value": "October 22, 2026 at 2:00 PM Eastern Time",
+      "sources": [
+        {"file": "SYN-HV-NET-2026-031_Addendum_1.pdf", "page": 1, "quote": "The revised Proposal Due Date and Time is October 22, 2026 at 2:00 PM Eastern Time."}
+      ],
+      "confidence": 1.0,
+      "notes": "Revised by Addendum No. 1. The original deadline (October 15, 2026 at 2:00 PM Eastern Time) still appears in the base RFP pages 1-2 and in the stale bid information page.",
+      "evidence_ids": ["B3-E07"],
+      "match_terms": [["October 22, 2026", "10/22/2026", "2026-10-22", "Oct 22, 2026", "Oct. 22, 2026"], ["2:00 PM", "2:00 p.m.", "14:00", "2 PM"]]
+    },
+    "Bid Submission Type": {
+      "value": "Electronic submission through the HVRSA eBid Portal only (https://ebid.example.org/hvrsa); email, fax, mail, courier and hand delivery are not accepted",
+      "sources": [
+        {"file": "SYN-HV-NET-2026-031_RFP_Base_Solicitation.pdf", "page": 2, "quote": "Proposals must be submitted electronically through the HVRSA eBid Portal at https://ebid.example.org/hvrsa in the solicitation folder for SYN-HV-NET-2026-031. Proposals submitted by email, fax, U.S. Mail, courier, or hand delivery will not be accepted."}
+      ],
+      "confidence": 1.0, "notes": "",
+      "evidence_ids": ["B3-E08"],
+      "match_terms": [["eBid Portal", "ebid.example.org"], ["electronic"]]
+    },
+    "Term of Bid": {
+      "value": "Initial term of three (3) years from award with two (2) optional one-year renewals; maximum five (5) years",
+      "sources": [
+        {"file": "SYN-HV-NET-2026-031_RFP_Base_Solicitation.pdf", "page": 5, "quote": "The resulting contract will have an initial term of three (3) years from the date of award, with two (2) optional one-year renewal periods exercisable at the Authority's sole discretion, for a maximum potential term of five (5) years."}
+      ],
+      "confidence": 1.0, "notes": "",
+      "evidence_ids": ["B3-E09"],
+      "match_terms": [["three (3) years", "3 years", "three years", "3-year", "three-year"], ["two (2)", "two optional", "2 optional", "two one-year", "2 one-year"]]
+    },
+    "Pre Bid Meeting": {
+      "value": "Non-mandatory pre-proposal conference on September 22, 2026 at 10:00 AM Eastern Time, Conference Room B, HVRSA Operations Center (virtual option available); attendance strongly recommended but not mandatory",
+      "sources": [
+        {"file": "SYN-HV-NET-2026-031_RFP_Base_Solicitation.pdf", "page": 2, "quote": "A pre-proposal conference will be held on September 22, 2026 at 10:00 AM Eastern Time in Conference Room B, HVRSA Operations Center"},
+        {"file": "SYN-HV-NET-2026-031_RFP_Base_Solicitation.pdf", "page": 2, "quote": "Attendance is strongly recommended but is NOT mandatory."}
+      ],
+      "confidence": 1.0, "notes": "Trap: recommended, not mandatory.",
+      "evidence_ids": ["B3-E10", "B3-E11"],
+      "match_terms": [["September 22, 2026", "09/22/2026", "2026-09-22", "Sept. 22, 2026", "Sep 22, 2026"], ["10:00 AM", "10:00 a.m.", "10 AM"], ["not mandatory", "non-mandatory", "optional", "not required"]]
+    },
+    "Installation": {
+      "value": "Required: rack/mount switches, mount access points, connect and label patch cables, apply configuration templates and acceptance-test each of 14 sites; complete within 120 calendar days after NTP; work at occupied sites only 7:00 PM-5:00 AM ET weekdays or any time on weekends",
+      "sources": [
+        {"file": "SYN-HV-NET-2026-031_RFP_Base_Solicitation.pdf", "page": 3, "quote": "The contractor shall rack and mount all switches, mount all access points, connect and label all patch cables, apply the Authority's configuration templates, and perform acceptance testing at each site."},
+        {"file": "SYN-HV-NET-2026-031_RFP_Base_Solicitation.pdf", "page": 3, "quote": "All installation shall be completed within one hundred twenty (120) calendar days after the NTP."},
+        {"file": "SYN-HV-NET-2026-031_Technical_Specifications.pdf", "page": 4, "quote": "Installation work at the fourteen (14) occupied office sites shall be performed only between 7:00 PM and 5:00 AM Eastern Time on weekdays, or at any time on weekends"}
+      ],
+      "confidence": 1.0, "notes": "Cross-document requirement: scope and deadline in the RFP, working hours in the Technical Specifications.",
+      "cross_document": true,
+      "evidence_ids": ["B3-E13", "B3-E12", "B3-E14"],
+      "match_terms": [["120", "one hundred twenty"], ["7:00 PM", "7 PM", "7:00 p.m.", "19:00"]]
+    },
+    "Bid Bond Requirement": {
+      "value": "Not required (no bid bond or other bid security); the awarded contractor must furnish a performance bond of 100% of the installation services value within 10 business days after award",
+      "sources": [
+        {"file": "SYN-HV-NET-2026-031_RFP_Base_Solicitation.pdf", "page": 2, "quote": "No bid bond or other bid security is required for this solicitation."},
+        {"file": "SYN-HV-NET-2026-031_RFP_Base_Solicitation.pdf", "page": 5, "quote": "the awarded contractor must furnish a performance bond equal to one hundred percent (100%) of the installation services value within ten (10) business days after award."}
+      ],
+      "confidence": 1.0, "notes": "Explicitly not required (this is a stated value, not a missing field). Addendum 1 Q1 reaffirms it without change.",
+      "evidence_ids": ["B3-E15", "B3-E16"],
+      "match_terms": [["not required", "no bid bond", "none required", "no bid security", "not be required"]]
+    },
+    "Delivery Date": {
+      "value": "Within sixty (60) calendar days after the Notice to Proceed, FOB destination to HVRSA Central Receiving, 400 Larkspur Way, Loading Dock 2",
+      "sources": [
+        {"file": "SYN-HV-NET-2026-031_RFP_Base_Solicitation.pdf", "page": 3, "quote": "All equipment shall be delivered within sixty (60) calendar days after the Notice to Proceed (NTP), FOB destination, to HVRSA Central Receiving, 400 Larkspur Way, Loading Dock 2"}
+      ],
+      "confidence": 1.0, "notes": "",
+      "evidence_ids": ["B3-E17"],
+      "match_terms": [["60", "sixty"], ["Notice to Proceed", "NTP"]]
+    },
+    "Payment Terms": {
+      "value": "Net 30 days after receipt of a correct, undisputed invoice and acceptance; separate equipment and installation invoices; 10% retainage on installation invoices released at final acceptance",
+      "sources": [
+        {"file": "SYN-HV-NET-2026-031_RFP_Base_Solicitation.pdf", "page": 4, "quote": "Payment will be made Net 30 days after the Authority's receipt of a correct, undisputed invoice and acceptance of the invoiced goods or services."},
+        {"file": "SYN-HV-NET-2026-031_RFP_Base_Solicitation.pdf", "page": 4, "quote": "The Authority will retain ten percent (10%) of each installation services invoice as retainage"}
+      ],
+      "confidence": 1.0, "notes": "",
+      "evidence_ids": ["B3-E18", "B3-E19"],
+      "match_terms": [["Net 30", "net thirty", "30 days"]]
+    },
+    "Any Additional Documentation Required": {
+      "value": "Mandatory: signed Proposal Form (Att. A), Price Schedule (Att. B), notarized Non-Collusion Affidavit (Att. C), Manufacturer Authorization Letter, IRS Form W-9, certificate of insurance (CGL >= $1,000,000 per occurrence), three customer references. Optional (not mandatory): sustainability/e-waste recycling plan; sample configuration files",
+      "sources": [
+        {"file": "SYN-HV-NET-2026-031_RFP_Base_Solicitation.pdf", "page": 5, "quote": "The following documents are MANDATORY. A proposal that omits any of them will be deemed non-responsive:"},
+        {"file": "SYN-HV-NET-2026-031_RFP_Base_Solicitation.pdf", "page": 5, "quote": "(c) Notarized Non-Collusion Affidavit (Attachment C);"},
+        {"file": "SYN-HV-NET-2026-031_RFP_Base_Solicitation.pdf", "page": 5, "quote": "A sustainability and electronic-waste recycling plan may be included at the proposer's option. It is informational only and is not a mandatory document."}
+      ],
+      "confidence": 1.0, "notes": "Trap: the recycling plan and sample configuration files are optional.",
+      "evidence_ids": ["B3-E21", "B3-E22", "B3-E23"],
+      "match_terms": [["Non-Collusion"], ["W-9"], ["Manufacturer Authorization"]]
+    },
+    "MFG for Registration": {
+      "value": "Veltrix Networks (fictional): proposer must be an authorized Veltrix reseller at Gold partner level or higher and submit a Manufacturer Authorization Letter on Veltrix letterhead dated within 90 days before the due date, referencing the RFP; distributor letters not accepted",
+      "sources": [
+        {"file": "SYN-HV-NET-2026-031_RFP_Base_Solicitation.pdf", "page": 5, "quote": "The proposer must be an authorized Veltrix Networks reseller at the Gold partner level or higher."},
+        {"file": "SYN-HV-NET-2026-031_RFP_Base_Solicitation.pdf", "page": 5, "quote": "dated no more than ninety (90) days before the Proposal Due Date, and specifically referencing RFP No. SYN-HV-NET-2026-031"}
+      ],
+      "confidence": 1.0, "notes": "",
+      "evidence_ids": ["B3-E24", "B3-E25"],
+      "match_terms": [["Veltrix"], ["Gold"]]
+    },
+    "Contract or Cooperative to use": {
+      "value": null,
+      "sources": [],
+      "confidence": 0.0,
+      "notes": "Not found in documents. No Bid3_Test document names a cooperative or pre-existing purchasing contract.",
+      "evidence_ids": [],
+      "match_terms": []
+    },
+    "Model_no": {
+      "value": "Veltrix VX-2400-48P, VX-2400-48T, VX-2400-24P, VX-AP650, VX-AP650-OD, VX-SFP10G-SR",
+      "sources": [
+        {"file": "SYN-HV-NET-2026-031_RFP_Base_Solicitation.pdf", "page": 3, "quote": "1 | 48-port PoE+ access switch | Veltrix VX-2400-48P | 36 units"},
+        {"file": "SYN-HV-NET-2026-031_RFP_Base_Solicitation.pdf", "page": 3, "quote": "2 | 48-port non-PoE access switch | Veltrix VX-2400-48T | 6 units"},
+        {"file": "SYN-HV-NET-2026-031_RFP_Base_Solicitation.pdf", "page": 3, "quote": "4 | Indoor Wi-Fi 6E access point | Veltrix VX-AP650 | 180 units"}
+      ],
+      "confidence": 1.0, "notes": "Trap: similar model names (48P vs 48T vs 24P; AP650 vs AP650-OD).",
+      "evidence_ids": ["B3-E26", "B3-E27", "B3-E28"],
+      "match_terms": [["VX-2400-48P"], ["VX-2400-48T"], ["VX-2400-24P"], ["VX-AP650"]]
+    },
+    "Part_no": {
+      "value": "VX-2400-48P-NA, VX-2400-48T-NA, VX-2400-24P-NA, VX-AP650-US, VX-AP650-OD-US, VX-SFP10G-SR",
+      "sources": [
+        {"file": "SYN-HV-NET-2026-031_Technical_Specifications.pdf", "page": 1, "quote": "Manufacturer part number: VX-2400-48P-NA"},
+        {"file": "SYN-HV-NET-2026-031_Technical_Specifications.pdf", "page": 2, "quote": "Manufacturer part number: VX-AP650-US"}
+      ],
+      "confidence": 1.0, "notes": "Part numbers appear only in the Technical Specifications.",
+      "evidence_ids": ["B3-E29", "B3-E32"],
+      "match_terms": [["VX-2400-48P-NA"], ["VX-AP650-US"]]
+    },
+    "Product": {
+      "value": "36 x VX-2400-48P 48-port PoE+ switches; 6 x VX-2400-48T 48-port non-PoE switches; 10 x VX-2400-24P 24-port PoE+ switches; 180 x VX-AP650 indoor Wi-Fi 6E APs; 12 x VX-AP650-OD outdoor APs; 104 x VX-SFP10G-SR transceivers",
+      "sources": [
+        {"file": "SYN-HV-NET-2026-031_RFP_Base_Solicitation.pdf", "page": 3, "quote": "1 | 48-port PoE+ access switch | Veltrix VX-2400-48P | 36 units"},
+        {"file": "SYN-HV-NET-2026-031_RFP_Base_Solicitation.pdf", "page": 3, "quote": "4 | Indoor Wi-Fi 6E access point | Veltrix VX-AP650 | 180 units"},
+        {"file": "SYN-HV-NET-2026-031_RFP_Base_Solicitation.pdf", "page": 3, "quote": "6 | 10GBASE-SR SFP+ transceiver | Veltrix VX-SFP10G-SR | 104 units"}
+      ],
+      "confidence": 1.0, "notes": "",
+      "evidence_ids": ["B3-E26", "B3-E28", "B3-E44"],
+      "match_terms": [["36"], ["180"], ["switch"], ["access point", "Wi-Fi", "AP"]]
+    },
+    "contact_info": {
+      "value": "Jordan Ellery (fictional), Senior Procurement Officer, (555) 010-3141, jordan.ellery@hvrsa.example.org, 400 Larkspur Way, Suite 210, Harrowgate Valley, EX 00031",
+      "sources": [
+        {"file": "SYN-HV-NET-2026-031_RFP_Base_Solicitation.pdf", "page": 2, "quote": "Telephone: (555) 010-3141 Email: jordan.ellery@hvrsa.example.org"},
+        {"file": "SYN-HV-NET-2026-031_Bid_Information.html", "page": null, "quote": "Jordan Ellery (fictional), Senior Procurement Officer, (555) 010-3141, jordan.ellery@hvrsa.example.org"}
+      ],
+      "confidence": 1.0, "notes": "",
+      "evidence_ids": ["B3-E34", "B3-E35"],
+      "match_terms": [["Jordan Ellery"], ["jordan.ellery@hvrsa.example.org", "010-3141"]]
+    },
+    "company_name": {
+      "value": "Harrowgate Valley Regional Services Authority (HVRSA) (fictional)",
+      "sources": [
+        {"file": "SYN-HV-NET-2026-031_RFP_Base_Solicitation.pdf", "page": 1, "quote": "The Harrowgate Valley Regional Services Authority (\"HVRSA\" or \"the Authority\") is soliciting proposals from qualified network equipment resellers"}
+      ],
+      "confidence": 1.0, "notes": "",
+      "evidence_ids": ["B3-E36"],
+      "match_terms": [["Harrowgate Valley Regional Services Authority", "HVRSA"]]
+    },
+    "Bid Summary": {
+      "value": "RFP to furnish, deliver, install, configure and support Veltrix managed access switches, Wi-Fi 6E access points and SFP+ optics, with installation and support services, at 14 HVRSA office sites",
+      "sources": [
+        {"file": "SYN-HV-NET-2026-031_RFP_Base_Solicitation.pdf", "page": 1, "quote": "to furnish, deliver, install, configure, and support managed Ethernet access switches, Wi-Fi 6E wireless access points, optical transceivers, and related installation and support services for fourteen (14) Authority office sites."}
+      ],
+      "confidence": 1.0, "notes": "",
+      "evidence_ids": ["B3-E36"],
+      "match_terms": [["switch"], ["access point", "wireless", "Wi-Fi"]]
+    },
+    "Product Specification": {
+      "value": "VX-2400-48P: 48 x 1GbE PoE+ (802.3at), 4 x 10G SFP+, 740 W PoE budget, 1U, dual PSUs; VX-2400-48T: non-PoE (0 W); VX-2400-24P: 24-port PoE+, 370 W; VX-AP650: tri-band Wi-Fi 6E (802.11ax) 2x2, 2.5GBASE-T uplink, PoE+ max 25.5 W; VX-AP650-OD: IP67, 802.3bt, max 38 W; VX-SFP10G-SR: 10GBASE-SR 850 nm",
+      "sources": [
+        {"file": "SYN-HV-NET-2026-031_Technical_Specifications.pdf", "page": 1, "quote": "PoE power budget: 740 W total"},
+        {"file": "SYN-HV-NET-2026-031_Technical_Specifications.pdf", "page": 1, "quote": "PoE power budget: none (0 W). This model does not supply PoE and must not be substituted for Line 1."},
+        {"file": "SYN-HV-NET-2026-031_Technical_Specifications.pdf", "page": 2, "quote": "Radios: tri-band 2.4 GHz / 5 GHz / 6 GHz, IEEE 802.11ax (Wi-Fi 6E), 2x2 MU-MIMO per band"}
+      ],
+      "confidence": 1.0, "notes": "",
+      "evidence_ids": ["B3-E30", "B3-E31", "B3-E33"],
+      "match_terms": [["740 W", "740W", "740-watt", "740 watt"], ["Wi-Fi 6E", "802.11ax", "WiFi 6E"]]
+    }
+  },
+  "addendum_changes": [
+    {
+      "field_name": "Due Date",
+      "original_value": "October 15, 2026 at 2:00 PM Eastern Time",
+      "new_value": "October 22, 2026 at 2:00 PM Eastern Time",
+      "source_file": "SYN-HV-NET-2026-031_Addendum_1.pdf",
+      "source_page": 1,
+      "reason": "Addendum No. 1, Item 1 revises the Proposal Due Date and Time.",
+      "quote": "The revised Proposal Due Date and Time is October 22, 2026 at 2:00 PM Eastern Time.",
+      "accepted_field_names": ["Due Date"],
+      "original_value_terms": [["October 15, 2026", "10/15/2026", "2026-10-15", "Oct 15, 2026", "Oct. 15, 2026"]],
+      "new_value_terms": [["October 22, 2026", "10/22/2026", "2026-10-22", "Oct 22, 2026", "Oct. 22, 2026"]],
+      "original_evidence_ids": ["B3-E04", "B3-E05", "B3-E06"],
+      "new_evidence_ids": ["B3-E07"]
+    }
+  ],
+  "validation": {"passed": 20, "failed": 0, "not_found": 1},
+  "fixture_metadata": {
+    "synthetic": true,
+    "notice": "SYNTHETIC EVALUATION FIXTURE. Fictional agency, people, products and contacts. Not an actual solicitation.",
+    "solicitation_number": "SYN-HV-NET-2026-031",
+    "source_folder": "data/tests/fixtures/additional_bids/Bid3_Test",
+    "documents": [
+      {"file": "SYN-HV-NET-2026-031_RFP_Base_Solicitation.pdf", "format": "pdf", "pages": 6, "expected_doc_type": "rfp", "expected_addendum_number": null},
+      {"file": "SYN-HV-NET-2026-031_Technical_Specifications.pdf", "format": "pdf", "pages": 4, "expected_doc_type": "specs", "expected_addendum_number": null},
+      {"file": "SYN-HV-NET-2026-031_Addendum_1.pdf", "format": "pdf", "pages": 2, "expected_doc_type": "addendum", "expected_addendum_number": 1},
+      {"file": "SYN-HV-NET-2026-031_Bid_Information.html", "format": "html", "pages": null, "expected_doc_type": "bid_page", "expected_addendum_number": null,
+       "sections": ["Office Network Switching and Wireless Refresh - Bid Information", "Basic Information", "Key Dates", "Submission", "Contact Information", "Documents"]}
+    ],
+    "null_fields": ["Contract or Cooperative to use"],
+    "unchanged_by_addendum": ["Bid Bond Requirement", "Pre Bid Meeting", "Product", "Model_no", "MFG for Registration", "Installation"],
+    "derivation": "Values and quotes were authored by hand from generate_fixtures.py text and verified against DocumentParser output by tests/test_additional_bid_fixtures.py. No LLM output was used."
+  },
+  "evidence": {
+    "B3-E01": {"file": "SYN-HV-NET-2026-031_RFP_Base_Solicitation.pdf", "page": 1, "section": null, "quote": "RFP No. SYN-HV-NET-2026-031 Office Network Switching and Wireless Refresh"},
+    "B3-E03": {"file": "SYN-HV-NET-2026-031_Bid_Information.html", "page": null, "section": "Basic Information", "quote": "Solicitation Number SYN-HV-NET-2026-031"},
+    "B3-E04": {"file": "SYN-HV-NET-2026-031_RFP_Base_Solicitation.pdf", "page": 1, "section": null, "quote": "Proposal Due Date and Time: October 15, 2026 at 2:00 PM Eastern Time"},
+    "B3-E05": {"file": "SYN-HV-NET-2026-031_RFP_Base_Solicitation.pdf", "page": 2, "section": null, "quote": "Proposals must be received by the eBid Portal no later than October 15, 2026 at 2:00 PM Eastern Time."},
+    "B3-E06": {"file": "SYN-HV-NET-2026-031_Bid_Information.html", "page": null, "section": "Key Dates", "quote": "Closing Date 10/15/2026 02:00 PM ET"},
+    "B3-E07": {"file": "SYN-HV-NET-2026-031_Addendum_1.pdf", "page": 1, "section": null, "quote": "The revised Proposal Due Date and Time is October 22, 2026 at 2:00 PM Eastern Time."},
+    "B3-E08": {"file": "SYN-HV-NET-2026-031_RFP_Base_Solicitation.pdf", "page": 2, "section": null, "quote": "Proposals must be submitted electronically through the HVRSA eBid Portal at https://ebid.example.org/hvrsa in the solicitation folder for SYN-HV-NET-2026-031. Proposals submitted by email, fax, U.S. Mail, courier, or hand delivery will not be accepted."},
+    "B3-E09": {"file": "SYN-HV-NET-2026-031_RFP_Base_Solicitation.pdf", "page": 5, "section": null, "quote": "The resulting contract will have an initial term of three (3) years from the date of award, with two (2) optional one-year renewal periods exercisable at the Authority's sole discretion, for a maximum potential term of five (5) years."},
+    "B3-E10": {"file": "SYN-HV-NET-2026-031_RFP_Base_Solicitation.pdf", "page": 2, "section": null, "quote": "A pre-proposal conference will be held on September 22, 2026 at 10:00 AM Eastern Time in Conference Room B, HVRSA Operations Center"},
+    "B3-E11": {"file": "SYN-HV-NET-2026-031_RFP_Base_Solicitation.pdf", "page": 2, "section": null, "quote": "Attendance is strongly recommended but is NOT mandatory."},
+    "B3-E12": {"file": "SYN-HV-NET-2026-031_RFP_Base_Solicitation.pdf", "page": 3, "section": null, "quote": "All installation shall be completed within one hundred twenty (120) calendar days after the NTP."},
+    "B3-E13": {"file": "SYN-HV-NET-2026-031_RFP_Base_Solicitation.pdf", "page": 3, "section": null, "quote": "The contractor shall rack and mount all switches, mount all access points, connect and label all patch cables, apply the Authority's configuration templates, and perform acceptance testing at each site."},
+    "B3-E14": {"file": "SYN-HV-NET-2026-031_Technical_Specifications.pdf", "page": 4, "section": null, "quote": "Installation work at the fourteen (14) occupied office sites shall be performed only between 7:00 PM and 5:00 AM Eastern Time on weekdays, or at any time on weekends"},
+    "B3-E15": {"file": "SYN-HV-NET-2026-031_RFP_Base_Solicitation.pdf", "page": 2, "section": null, "quote": "No bid bond or other bid security is required for this solicitation."},
+    "B3-E16": {"file": "SYN-HV-NET-2026-031_RFP_Base_Solicitation.pdf", "page": 5, "section": null, "quote": "the awarded contractor must furnish a performance bond equal to one hundred percent (100%) of the installation services value within ten (10) business days after award."},
+    "B3-E17": {"file": "SYN-HV-NET-2026-031_RFP_Base_Solicitation.pdf", "page": 3, "section": null, "quote": "All equipment shall be delivered within sixty (60) calendar days after the Notice to Proceed (NTP), FOB destination, to HVRSA Central Receiving, 400 Larkspur Way, Loading Dock 2"},
+    "B3-E18": {"file": "SYN-HV-NET-2026-031_RFP_Base_Solicitation.pdf", "page": 4, "section": null, "quote": "Payment will be made Net 30 days after the Authority's receipt of a correct, undisputed invoice and acceptance of the invoiced goods or services."},
+    "B3-E19": {"file": "SYN-HV-NET-2026-031_RFP_Base_Solicitation.pdf", "page": 4, "section": null, "quote": "The Authority will retain ten percent (10%) of each installation services invoice as retainage"},
+    "B3-E20": {"file": "SYN-HV-NET-2026-031_RFP_Base_Solicitation.pdf", "page": 4, "section": null, "quote": "The contractor shall submit separate invoices for (a) equipment, after delivery and inspection, and (b) installation services, after acceptance of each completed site."},
+    "B3-E21": {"file": "SYN-HV-NET-2026-031_RFP_Base_Solicitation.pdf", "page": 5, "section": null, "quote": "The following documents are MANDATORY. A proposal that omits any of them will be deemed non-responsive:"},
+    "B3-E22": {"file": "SYN-HV-NET-2026-031_RFP_Base_Solicitation.pdf", "page": 5, "section": null, "quote": "(c) Notarized Non-Collusion Affidavit (Attachment C);"},
+    "B3-E23": {"file": "SYN-HV-NET-2026-031_RFP_Base_Solicitation.pdf", "page": 5, "section": null, "quote": "A sustainability and electronic-waste recycling plan may be included at the proposer's option. It is informational only and is not a mandatory document."},
+    "B3-E24": {"file": "SYN-HV-NET-2026-031_RFP_Base_Solicitation.pdf", "page": 5, "section": null, "quote": "The proposer must be an authorized Veltrix Networks reseller at the Gold partner level or higher."},
+    "B3-E25": {"file": "SYN-HV-NET-2026-031_RFP_Base_Solicitation.pdf", "page": 5, "section": null, "quote": "dated no more than ninety (90) days before the Proposal Due Date, and specifically referencing RFP No. SYN-HV-NET-2026-031"},
+    "B3-E26": {"file": "SYN-HV-NET-2026-031_RFP_Base_Solicitation.pdf", "page": 3, "section": null, "quote": "1 | 48-port PoE+ access switch | Veltrix VX-2400-48P | 36 units"},
+    "B3-E27": {"file": "SYN-HV-NET-2026-031_RFP_Base_Solicitation.pdf", "page": 3, "section": null, "quote": "2 | 48-port non-PoE access switch | Veltrix VX-2400-48T | 6 units"},
+    "B3-E28": {"file": "SYN-HV-NET-2026-031_RFP_Base_Solicitation.pdf", "page": 3, "section": null, "quote": "4 | Indoor Wi-Fi 6E access point | Veltrix VX-AP650 | 180 units"},
+    "B3-E29": {"file": "SYN-HV-NET-2026-031_Technical_Specifications.pdf", "page": 1, "section": null, "quote": "Manufacturer part number: VX-2400-48P-NA"},
+    "B3-E30": {"file": "SYN-HV-NET-2026-031_Technical_Specifications.pdf", "page": 1, "section": null, "quote": "PoE power budget: 740 W total"},
+    "B3-E31": {"file": "SYN-HV-NET-2026-031_Technical_Specifications.pdf", "page": 1, "section": null, "quote": "PoE power budget: none (0 W). This model does not supply PoE and must not be substituted for Line 1."},
+    "B3-E32": {"file": "SYN-HV-NET-2026-031_Technical_Specifications.pdf", "page": 2, "section": null, "quote": "Manufacturer part number: VX-AP650-US"},
+    "B3-E33": {"file": "SYN-HV-NET-2026-031_Technical_Specifications.pdf", "page": 2, "section": null, "quote": "Radios: tri-band 2.4 GHz / 5 GHz / 6 GHz, IEEE 802.11ax (Wi-Fi 6E), 2x2 MU-MIMO per band"},
+    "B3-E34": {"file": "SYN-HV-NET-2026-031_RFP_Base_Solicitation.pdf", "page": 2, "section": null, "quote": "Telephone: (555) 010-3141 Email: jordan.ellery@hvrsa.example.org"},
+    "B3-E35": {"file": "SYN-HV-NET-2026-031_Bid_Information.html", "page": null, "section": "Contact Information", "quote": "Jordan Ellery (fictional), Senior Procurement Officer, (555) 010-3141, jordan.ellery@hvrsa.example.org"},
+    "B3-E36": {"file": "SYN-HV-NET-2026-031_RFP_Base_Solicitation.pdf", "page": 1, "section": null, "quote": "The Harrowgate Valley Regional Services Authority (\"HVRSA\" or \"the Authority\") is soliciting proposals from qualified network equipment resellers to furnish, deliver, install, configure, and support managed Ethernet access switches, Wi-Fi 6E wireless access points, optical transceivers, and related installation and support services for fourteen (14) Authority office sites."},
+    "B3-E37": {"file": "SYN-HV-NET-2026-031_Technical_Specifications.pdf", "page": 3, "section": null, "quote": "5.1 Switches (Lines 1-3): manufacturer limited lifetime hardware warranty with next-business-day (NBD) advance replacement."},
+    "B3-E38": {"file": "SYN-HV-NET-2026-031_Technical_Specifications.pdf", "page": 3, "section": null, "quote": "5.2 Access points (Lines 4-5): five (5) year manufacturer hardware warranty with next-business-day advance replacement."},
+    "B3-E39": {"file": "SYN-HV-NET-2026-031_Technical_Specifications.pdf", "page": 3, "section": null, "quote": "5.4 Technical support: five (5) years of 24x7 manufacturer technical assistance center (TAC) support"},
+    "B3-E40": {"file": "SYN-HV-NET-2026-031_RFP_Base_Solicitation.pdf", "page": 1, "section": null, "quote": "Proposal Validity Period: 120 calendar days after the Proposal Due Date"},
+    "B3-E41": {"file": "SYN-HV-NET-2026-031_Addendum_1.pdf", "page": 2, "section": null, "quote": "A1. No. As stated in Section 1.6 of the RFP, no bid bond or other bid security is required."},
+    "B3-E42": {"file": "SYN-HV-NET-2026-031_Technical_Specifications.pdf", "page": 1, "section": null, "quote": "PoE power budget: 370 W total"},
+    "B3-E44": {"file": "SYN-HV-NET-2026-031_RFP_Base_Solicitation.pdf", "page": 3, "section": null, "quote": "6 | 10GBASE-SR SFP+ transceiver | Veltrix VX-SFP10G-SR | 104 units"},
+    "B3-E46": {"file": "SYN-HV-NET-2026-031_RFP_Base_Solicitation.pdf", "page": 3, "section": null, "quote": "Proposers are encouraged, but not required, to submit sample switch configuration files and a proposed site sequencing plan."}
+  }
+}

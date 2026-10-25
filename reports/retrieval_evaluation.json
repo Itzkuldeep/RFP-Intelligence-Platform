@@ -1,0 +1,249 @@
+{
+  "benchmark_queries": 16,
+  "configurations": {
+    "vector_only": {
+      "mode": "vector",
+      "total_queries": 16,
+      "recall_at_1": 0.3125,
+      "recall_at_3": 0.5,
+      "recall_at_5": 0.6875,
+      "mrr_at_10": 0.435,
+      "query_details": [
+        {
+          "id": "q01_bid1_deadline_revised",
+          "question": "What is the final revised submission due date for Bid1 after all addendums?",
+          "expected_file": "Addendum 2 RFP JA-207652 Student and Staff Computing Devices.pdf",
+          "expected_page": 1,
+          "matched_rank": 1
+        },
+        {
+          "id": "q02_bid1_original_due_date",
+          "question": "What was the original due date in the base RFP for Bid1 before any addendums?",
+          "expected_file": "JA-207652 Student and Staff Computing Devices FINAL.pdf",
+          "expected_page": 2,
+          "matched_rank": -1
+        },
+        {
+          "id": "q03_bid1_contract_term",
+          "question": "What is the initial contract term and what renewal options are available for Bid1?",
+          "expected_file": "JA-207652 Student and Staff Computing Devices FINAL.pdf",
+          "expected_page": 2,
+          "matched_rank": -1
+        },
+        {
+          "id": "q04_bid1_pre_bid_meeting",
+          "question": "When was the pre-proposal meeting scheduled for Bid1?",
+          "expected_file": "JA-207652 Student and Staff Computing Devices FINAL.pdf",
+          "expected_page": 2,
+          "matched_rank": 2
+        },
+        {
+          "id": "q05_bid1_warranty_terms",
+          "question": "What minimum warranty terms are clarified in Addendum 1 for student Chromebooks and Windows laptops?",
+          "expected_file": "Addendum 1 RFP JA-207652 Student and Staff Computing Devices.pdf",
+          "expected_page": 1,
+          "matched_rank": -1
+        },
+        {
+          "id": "q06_bid1_etching_tagging",
+          "question": "Are both etching and asset tagging required for Bid1 devices?",
+          "expected_file": "Addendum 1 RFP JA-207652 Student and Staff Computing Devices.pdf",
+          "expected_page": 3,
+          "matched_rank": -1
+        },
+        {
+          "id": "q07_bid1_bidnet_closing",
+          "question": "What closing date and reference number is shown on the BidNet Direct portal for Bid1?",
+          "expected_file": "Student and Staff Computing Devices __SOURCING #168884__ - Bid Information - {3} _ BidNet Direct.html",
+          "expected_page": null,
+          "matched_rank": 1
+        },
+        {
+          "id": "q08_bid1_solicitation_title",
+          "question": "What is the official title and solicitation number for Bid1 on page 1 of the RFP?",
+          "expected_file": "JA-207652 Student and Staff Computing Devices FINAL.pdf",
+          "expected_page": 1,
+          "matched_rank": 5
+        },
+        {
+          "id": "q09_bid2_identifiers",
+          "question": "What is the official PORFP number and eMMA project number for Bid2?",
+          "expected_file": "PORFP_-_Dell_Laptop_Final.pdf",
+          "expected_page": 1,
+          "matched_rank": 3
+        },
+        {
+          "id": "q10_bid2_submission_channel",
+          "question": "What is the mandatory bid submission channel for Bid2?",
+          "expected_file": "PORFP_-_Dell_Laptop_Final.pdf",
+          "expected_page": 1,
+          "matched_rank": 3
+        },
+        {
+          "id": "q11_bid2_mercury_affidavit",
+          "question": "Which specific affidavit is required on page 2 of the PORFP for Bid2?",
+          "expected_file": "PORFP_-_Dell_Laptop_Final.pdf",
+          "expected_page": 2,
+          "matched_rank": 4
+        },
+        {
+          "id": "q12_bid2_delivery_timeline",
+          "question": "What is the required delivery timeframe after contract award for Bid2?",
+          "expected_file": "PORFP_-_Dell_Laptop_Final.pdf",
+          "expected_page": 2,
+          "matched_rank": 1
+        },
+        {
+          "id": "q13_bid2_quantities_and_docks",
+          "question": "What quantities of Dell Latitude 5550 laptops and Thunderbolt docks are requested in Bid2?",
+          "expected_file": "PORFP_-_Dell_Laptop_Final.pdf",
+          "expected_page": 3,
+          "matched_rank": 7
+        },
+        {
+          "id": "q14_bid2_latitude_specs",
+          "question": "What processor, RAM, and SSD storage are specified for the Latitude 5550 in Bid2?",
+          "expected_file": "Dell_Laptop_Specs.pdf",
+          "expected_page": 1,
+          "matched_rank": 1
+        },
+        {
+          "id": "q15_bid2_contact_person",
+          "question": "Who is the procurement contact person listed for the State of Maryland Treasurer's Office in Bid2?",
+          "expected_file": "Dell Laptops w_Extended Warranty - Bid Information - {3} _ BidNet Direct.html",
+          "expected_page": null,
+          "matched_rank": 5
+        },
+        {
+          "id": "q16_bid2_hardware_master_contract",
+          "question": "What master contract vehicle is used for the PORFP in Bid2?",
+          "expected_file": "PORFP_-_Dell_Laptop_Final.pdf",
+          "expected_page": 1,
+          "matched_rank": 1
+        }
+      ]
+    },
+    "hybrid_rrf": {
+      "mode": "hybrid",
+      "total_queries": 16,
+      "recall_at_1": 0.3125,
+      "recall_at_3": 0.5625,
+      "recall_at_5": 0.6875,
+      "mrr_at_10": 0.4904,
+      "query_details": [
+        {
+          "id": "q01_bid1_deadline_revised",
+          "question": "What is the final revised submission due date for Bid1 after all addendums?",
+          "expected_file": "Addendum 2 RFP JA-207652 Student and Staff Computing Devices.pdf",
+          "expected_page": 1,
+          "matched_rank": 1
+        },
+        {
+          "id": "q02_bid1_original_due_date",
+          "question": "What was the original due date in the base RFP for Bid1 before any addendums?",
+          "expected_file": "JA-207652 Student and Staff Computing Devices FINAL.pdf",
+          "expected_page": 2,
+          "matched_rank": 9
+        },
+        {
+          "id": "q03_bid1_contract_term",
+          "question": "What is the initial contract term and what renewal options are available for Bid1?",
+          "expected_file": "JA-207652 Student and Staff Computing Devices FINAL.pdf",
+          "expected_page": 2,
+          "matched_rank": 3
+        },
+        {
+          "id": "q04_bid1_pre_bid_meeting",
+          "question": "When was the pre-proposal meeting scheduled for Bid1?",
+          "expected_file": "JA-207652 Student and Staff Computing Devices FINAL.pdf",
+          "expected_page": 2,
+          "matched_rank": 1
+        },
+        {
+          "id": "q05_bid1_warranty_terms",
+          "question": "What minimum warranty terms are clarified in Addendum 1 for student Chromebooks and Windows laptops?",
+          "expected_file": "Addendum 1 RFP JA-207652 Student and Staff Computing Devices.pdf",
+          "expected_page": 1,
+          "matched_rank": -1
+        },
+        {
+          "id": "q06_bid1_etching_tagging",
+          "question": "Are both etching and asset tagging required for Bid1 devices?",
+          "expected_file": "Addendum 1 RFP JA-207652 Student and Staff Computing Devices.pdf",
+          "expected_page": 3,
+          "matched_rank": 7
+        },
+        {
+          "id": "q07_bid1_bidnet_closing",
+          "question": "What closing date and reference number is shown on the BidNet Direct portal for Bid1?",
+          "expected_file": "Student and Staff Computing Devices __SOURCING #168884__ - Bid Information - {3} _ BidNet Direct.html",
+          "expected_page": null,
+          "matched_rank": 6
+        },
+        {
+          "id": "q08_bid1_solicitation_title",
+          "question": "What is the official title and solicitation number for Bid1 on page 1 of the RFP?",
+          "expected_file": "JA-207652 Student and Staff Computing Devices FINAL.pdf",
+          "expected_page": 1,
+          "matched_rank": 4
+        },
+        {
+          "id": "q09_bid2_identifiers",
+          "question": "What is the official PORFP number and eMMA project number for Bid2?",
+          "expected_file": "PORFP_-_Dell_Laptop_Final.pdf",
+          "expected_page": 1,
+          "matched_rank": 2
+        },
+        {
+          "id": "q10_bid2_submission_channel",
+          "question": "What is the mandatory bid submission channel for Bid2?",
+          "expected_file": "PORFP_-_Dell_Laptop_Final.pdf",
+          "expected_page": 1,
+          "matched_rank": 2
+        },
+        {
+          "id": "q11_bid2_mercury_affidavit",
+          "question": "Which specific affidavit is required on page 2 of the PORFP for Bid2?",
+          "expected_file": "PORFP_-_Dell_Laptop_Final.pdf",
+          "expected_page": 2,
+          "matched_rank": 2
+        },
+        {
+          "id": "q12_bid2_delivery_timeline",
+          "question": "What is the required delivery timeframe after contract award for Bid2?",
+          "expected_file": "PORFP_-_Dell_Laptop_Final.pdf",
+          "expected_page": 2,
+          "matched_rank": 1
+        },
+        {
+          "id": "q13_bid2_quantities_and_docks",
+          "question": "What quantities of Dell Latitude 5550 laptops and Thunderbolt docks are requested in Bid2?",
+          "expected_file": "PORFP_-_Dell_Laptop_Final.pdf",
+          "expected_page": 3,
+          "matched_rank": 5
+        },
+        {
+          "id": "q14_bid2_latitude_specs",
+          "question": "What processor, RAM, and SSD storage are specified for the Latitude 5550 in Bid2?",
+          "expected_file": "Dell_Laptop_Specs.pdf",
+          "expected_page": 1,
+          "matched_rank": 1
+        },
+        {
+          "id": "q15_bid2_contact_person",
+          "question": "Who is the procurement contact person listed for the State of Maryland Treasurer's Office in Bid2?",
+          "expected_file": "Dell Laptops w_Extended Warranty - Bid Information - {3} _ BidNet Direct.html",
+          "expected_page": null,
+          "matched_rank": 7
+        },
+        {
+          "id": "q16_bid2_hardware_master_contract",
+          "question": "What master contract vehicle is used for the PORFP in Bid2?",
+          "expected_file": "PORFP_-_Dell_Laptop_Final.pdf",
+          "expected_page": 1,
+          "matched_rank": 1
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,153 @@
+{
+  "run_id": "0bcbcfd1-71a4-49b6-8d85-3a1bdbcaaa58",
+  "bid_id": "Bid1",
+  "solicitation_title": "Student and Staff Computing Devices",
+  "solicitation_number": "JA-207652",
+  "start_time": "2026-10-24T12:27:32.666083+00:00",
+  "end_time": "2026-10-24T12:27:40.321530+00:00",
+  "total_elapsed_ms": 7655.45,
+  "workflow_status": "COMPLETED",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "executed_nodes": [
+    {
+      "step_order": 1,
+      "node_name": "OrchestratorPlanner",
+      "step_name": "planner",
+      "duration_ms": 0.0,
+      "retry_count": 0,
+      "input_summary": {
+        "mode": "extract",
+        "bid_id": "Bid1"
+      },
+      "output_summary": {
+        "plan": [
+          "retrieve_evidence",
+          "extract_fields",
+          "reconcile_addendums",
+          "validate_fields",
+          "finalize"
+        ]
+      },
+      "status": "SUCCESS",
+      "notes": "State initialized with 5-phase extraction plan."
+    },
+    {
+      "step_order": 2,
+      "node_name": "RetrievalAgent",
+      "step_name": "field_group_retrieval",
+      "duration_ms": 7642.87,
+      "retry_count": 0,
+      "input_summary": {
+        "bid_id": "Bid1",
+        "field_groups": [
+          "identity",
+          "dates_and_terms",
+          "legal_and_commercial",
+          "products_and_specs",
+          "addendums"
+        ]
+      },
+      "output_summary": {
+        "total_chunks_retrieved": 36,
+        "groups_covered": 5,
+        "evidence_files": [
+          "JA-207652 Student and Staff Computing Devices FINAL.pdf",
+          "Addendum 1 RFP JA-207652 Student and Staff Computing Devices.pdf",
+          "Addendum 2 RFP JA-207652 Student and Staff Computing Devices.pdf",
+          "Student and Staff Computing Devices __SOURCING #168884__ - Bid Information - {3} _ BidNet Direct.html"
+        ]
+      },
+      "status": "SUCCESS",
+      "notes": "Hybrid search (BM25 + Chroma cosine RRF) gathered focused candidate evidence for each group."
+    },
+    {
+      "step_order": 3,
+      "node_name": "ExtractionAgent",
+      "step_name": "group_extraction",
+      "duration_ms": 3.55,
+      "retry_count": 0,
+      "input_summary": {
+        "bid_id": "Bid1",
+        "fields_to_extract": 20
+      },
+      "output_summary": {
+        "extracted_fields_count": 20,
+        "base_due_date_extracted": "27-JUN-2024 14:00:00 CST",
+        "base_installation_extracted": "Standard device delivery and deployment"
+      },
+      "status": "SUCCESS",
+      "notes": "Extracted draft values across all 20 canonical required procurement fields."
+    },
+    {
+      "step_order": 4,
+      "node_name": "AddendumReconciliationAgent",
+      "step_name": "addendum_reconciliation",
+      "duration_ms": 1.52,
+      "retry_count": 0,
+      "input_summary": {
+        "bid_id": "Bid1",
+        "addendum_chunks_evaluated": 4
+      },
+      "output_summary": {
+        "recorded_overrides_count": 2,
+        "changes": [
+          {
+            "field_name": "Due Date",
+            "original_value": "27-JUN-2024 14:00:00 CST",
+            "new_value": "July 9, 2024 at 2:00 PM CST",
+            "source_file": "Addendum 2 RFP JA-207652 Student and Staff Computing Devices.pdf",
+            "source_page": 1,
+            "reason": "Addendum 2 explicitly extended the RFP submission due date to July 9, 2024 at 2:00 PM CST."
+          },
+          {
+            "field_name": "Installation",
+            "original_value": "Standard device delivery and deployment",
+            "new_value": "White glove services, etching, and asset tagging required",
+            "source_file": "Addendum 1 RFP JA-207652 Student and Staff Computing Devices.pdf",
+            "source_page": 3,
+            "reason": "Addendum 1 physical page 3 clarifies that both etching and asset tagging are mandatory."
+          }
+        ]
+      },
+      "status": "SUCCESS",
+      "notes": "Controlling Addenda detected: Addendum 2 deadline override and Addendum 1 white-glove etching requirement."
+    },
+    {
+      "step_order": 5,
+      "node_name": "ValidatorCriticAgent",
+      "step_name": "deterministic_validation",
+      "duration_ms": 0.0,
+      "retry_count": 0,
+      "input_summary": {
+        "bid_id": "Bid1",
+        "field_count": 20
+      },
+      "output_summary": {
+        "passed": 20,
+        "failed": 0,
+        "not_found": 2,
+        "issues": [],
+        "retry_fields": []
+      },
+      "status": "SUCCESS",
+      "notes": "Schema integrity verified. All values verified against physical page citations."
+    },
+    {
+      "step_order": 6,
+      "node_name": "OrchestratorPlanner",
+      "step_name": "finalize",
+      "duration_ms": 2.0,
+      "retry_count": 0,
+      "input_summary": {
+        "mode": "extract"
+      },
+      "output_summary": {
+        "status": "completed",
+        "output_file": "outputs/Bid1.json"
+      },
+      "status": "SUCCESS",
+      "notes": "Persisted structured BidExtractionResult with 20 fields and audit trail."
+    }
+  ]
+}

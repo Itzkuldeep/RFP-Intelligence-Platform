@@ -1,0 +1,1088 @@
+2026-10-25 15:42:28,654 [INFO] [rfp_intelligence.search.vector_store] [-] Sentence-transformers not installed; using built-in Chroma ONNX all-MiniLM-L6-v2.
+2026-10-25 15:42:29,796 [INFO] [rfp_intelligence.llm.client] [-] Initialized Gemini client (model=gemini-3.5-flash, per-attempt timeout=25s)
+2026-10-25 15:43:57,350 [INFO] [rfp_intelligence.api] [91f6b0b4-2333-4793-9fe8-de57df02735f] Started GET /health
+2026-10-25 15:43:57,355 [INFO] [rfp_intelligence.api] [91f6b0b4-2333-4793-9fe8-de57df02735f] Completed GET /health status=200 in 5.0ms
+2026-10-25 15:43:58,443 [INFO] [rfp_intelligence.api] [f126146f-73ee-4813-bd67-baedf3961f2f] Started GET /bids
+2026-10-25 15:43:58,493 [INFO] [rfp_intelligence.api] [f126146f-73ee-4813-bd67-baedf3961f2f] Completed GET /bids status=200 in 49.52ms
+2026-10-25 15:43:59,221 [INFO] [rfp_intelligence.api] [aef2d4a0-dace-4a58-a606-62f1de32802e] Started GET /bids
+2026-10-25 15:43:59,251 [INFO] [rfp_intelligence.api] [aef2d4a0-dace-4a58-a606-62f1de32802e] Completed GET /bids status=200 in 30.02ms
+2026-10-25 15:43:59,713 [INFO] [rfp_intelligence.api] [65c5ec7a-a080-4fdd-a117-2057470d121f] Started GET /bids
+2026-10-25 15:43:59,730 [INFO] [rfp_intelligence.api] [65c5ec7a-a080-4fdd-a117-2057470d121f] Completed GET /bids status=200 in 15.55ms
+2026-10-25 15:44:00,339 [INFO] [rfp_intelligence.api] [4e771e29-263b-483e-a869-3f25dbb5fa09] Started GET /bids
+2026-10-25 15:44:00,359 [INFO] [rfp_intelligence.api] [4e771e29-263b-483e-a869-3f25dbb5fa09] Completed GET /bids status=200 in 20.33ms
+2026-10-25 15:44:02,830 [INFO] [rfp_intelligence.api] [10af8837-bc76-4adb-bfab-2bc9ae21b32f] Started GET /telemetry/latest
+2026-10-25 15:44:02,908 [INFO] [rfp_intelligence.api] [10af8837-bc76-4adb-bfab-2bc9ae21b32f] Completed GET /telemetry/latest status=200 in 79.69ms
+2026-10-25 15:44:16,969 [INFO] [rfp_intelligence.api] [c5475d57-d779-4a98-ac0c-99e268ca57c1] Started GET /health
+2026-10-25 15:44:16,971 [INFO] [rfp_intelligence.api] [c5475d57-d779-4a98-ac0c-99e268ca57c1] Completed GET /health status=200 in 1.82ms
+2026-10-25 15:44:17,346 [INFO] [rfp_intelligence.api] [05c84cb2-661b-4fa2-a221-68a539302639] Started GET /bids
+2026-10-25 15:44:17,355 [INFO] [rfp_intelligence.api] [05c84cb2-661b-4fa2-a221-68a539302639] Completed GET /bids status=200 in 9.34ms
+2026-10-25 15:44:17,743 [INFO] [rfp_intelligence.api] [9554371c-a40e-4d9f-9a68-9cdc6d958d85] Started GET /bids
+2026-10-25 15:44:17,761 [INFO] [rfp_intelligence.api] [9554371c-a40e-4d9f-9a68-9cdc6d958d85] Completed GET /bids status=200 in 17.86ms
+2026-10-25 15:44:18,204 [INFO] [rfp_intelligence.api] [c3c27fc4-659e-493b-9591-efa7c0fa0e0d] Started GET /bids
+2026-10-25 15:44:18,222 [INFO] [rfp_intelligence.api] [c3c27fc4-659e-493b-9591-efa7c0fa0e0d] Completed GET /bids status=200 in 18.7ms
+2026-10-25 15:44:18,591 [INFO] [rfp_intelligence.api] [0d4a71d4-6810-4e11-a941-1332c75b943d] Started GET /bids
+2026-10-25 15:44:18,601 [INFO] [rfp_intelligence.api] [0d4a71d4-6810-4e11-a941-1332c75b943d] Completed GET /bids status=200 in 9.52ms
+2026-10-25 15:44:19,078 [INFO] [rfp_intelligence.api] [82c2c731-ffd6-4e12-bdf2-143667fda5e2] Started GET /telemetry/latest
+2026-10-25 15:44:19,079 [INFO] [rfp_intelligence.api] [82c2c731-ffd6-4e12-bdf2-143667fda5e2] Completed GET /telemetry/latest status=200 in 1.15ms
+2026-10-25 15:44:19,639 [INFO] [rfp_intelligence.api] [27bb0ac2-5ce6-4ead-aeb5-02165292c5b1] Started GET /health
+2026-10-25 15:44:19,641 [INFO] [rfp_intelligence.api] [27bb0ac2-5ce6-4ead-aeb5-02165292c5b1] Completed GET /health status=200 in 0.0ms
+2026-10-25 15:44:20,043 [INFO] [rfp_intelligence.api] [cbea4611-ac9d-4a2a-8807-bc671013ebf2] Started GET /bids
+2026-10-25 15:44:20,050 [INFO] [rfp_intelligence.api] [cbea4611-ac9d-4a2a-8807-bc671013ebf2] Completed GET /bids status=200 in 7.01ms
+2026-10-25 15:44:20,542 [INFO] [rfp_intelligence.api] [90498191-08ea-482e-98b8-634b3f2fec14] Started GET /bids
+2026-10-25 15:44:20,550 [INFO] [rfp_intelligence.api] [90498191-08ea-482e-98b8-634b3f2fec14] Completed GET /bids status=200 in 8.06ms
+2026-10-25 15:44:20,636 [INFO] [rfp_intelligence.api] [e76b34e3-1ff3-4d25-9df6-02aa2ed9860e] Started GET /health
+2026-10-25 15:44:20,638 [INFO] [rfp_intelligence.api] [e76b34e3-1ff3-4d25-9df6-02aa2ed9860e] Completed GET /health status=200 in 2.31ms
+2026-10-25 15:44:21,061 [INFO] [rfp_intelligence.api] [98496649-0516-46a3-aa47-9135840ac9f4] Started GET /bids
+2026-10-25 15:44:21,074 [INFO] [rfp_intelligence.api] [98496649-0516-46a3-aa47-9135840ac9f4] Completed GET /bids status=200 in 12.99ms
+2026-10-25 15:44:21,117 [INFO] [rfp_intelligence.api] [cd913d82-8391-4171-a30d-be78b484908f] Started GET /bids
+2026-10-25 15:44:21,131 [INFO] [rfp_intelligence.api] [cd913d82-8391-4171-a30d-be78b484908f] Completed GET /bids status=200 in 14.02ms
+2026-10-25 15:44:21,528 [INFO] [rfp_intelligence.api] [f073f97a-0594-4091-914d-6ea1a01766d5] Started GET /bids
+2026-10-25 15:44:21,536 [INFO] [rfp_intelligence.api] [f073f97a-0594-4091-914d-6ea1a01766d5] Completed GET /bids status=200 in 8.41ms
+2026-10-25 15:44:21,904 [INFO] [rfp_intelligence.api] [b23bcf75-2b42-444f-a159-6b2c74d3f3a4] Started GET /bids
+2026-10-25 15:44:21,912 [INFO] [rfp_intelligence.api] [b23bcf75-2b42-444f-a159-6b2c74d3f3a4] Completed GET /bids status=200 in 8.0ms
+2026-10-25 15:44:22,286 [INFO] [rfp_intelligence.api] [5d503bc8-7261-4de0-a38a-ae739f3a6bf3] Started POST /upload
+2026-10-25 15:44:22,374 [INFO] [rfp_intelligence.api] [5d503bc8-7261-4de0-a38a-ae739f3a6bf3] Processing upload for file='Bid1.zip', bid_id='None', overwrite=True
+2026-10-25 15:44:22,492 [INFO] [rfp_intelligence.api] [5d503bc8-7261-4de0-a38a-ae739f3a6bf3] Successfully extracted 4 files into D:\RFP-Intelligence-Platform\data\raw\Bid1
+2026-10-25 15:44:22,494 [INFO] [rfp_intelligence.api] [5d503bc8-7261-4de0-a38a-ae739f3a6bf3] Completed POST /upload status=200 in 208.87ms
+2026-10-25 15:44:22,905 [INFO] [rfp_intelligence.api] [0708408a-7266-4ebf-8a33-08193548c123] Started POST /upload
+2026-10-25 15:44:22,922 [INFO] [rfp_intelligence.api] [0708408a-7266-4ebf-8a33-08193548c123] Processing upload for file='Bid2.zip', bid_id='None', overwrite=True
+2026-10-25 15:44:22,937 [INFO] [rfp_intelligence.api] [0708408a-7266-4ebf-8a33-08193548c123] Successfully extracted 5 files into D:\RFP-Intelligence-Platform\data\raw\Bid2
+2026-10-25 15:44:22,938 [INFO] [rfp_intelligence.api] [0708408a-7266-4ebf-8a33-08193548c123] Completed POST /upload status=200 in 31.39ms
+2026-10-25 15:44:23,398 [INFO] [rfp_intelligence.api] [74c6669f-52a6-4937-8906-cc000d403bb5] Started GET /health
+2026-10-25 15:44:23,399 [INFO] [rfp_intelligence.api] [74c6669f-52a6-4937-8906-cc000d403bb5] Completed GET /health status=200 in 1.0ms
+2026-10-25 15:44:23,752 [INFO] [rfp_intelligence.api] [35f60746-4430-4802-ba7f-a7a0e8ba5306] Started GET /bids
+2026-10-25 15:44:23,770 [INFO] [rfp_intelligence.api] [35f60746-4430-4802-ba7f-a7a0e8ba5306] Completed GET /bids status=200 in 17.08ms
+2026-10-25 15:44:24,136 [INFO] [rfp_intelligence.api] [46a4fb69-de14-40dc-90a5-e812b9697045] Started GET /bids
+2026-10-25 15:44:24,154 [INFO] [rfp_intelligence.api] [46a4fb69-de14-40dc-90a5-e812b9697045] Completed GET /bids status=200 in 19.65ms
+2026-10-25 15:44:24,534 [INFO] [rfp_intelligence.api] [296ed739-cfa8-421c-8489-a9895937599b] Started GET /bids
+2026-10-25 15:44:24,542 [INFO] [rfp_intelligence.api] [296ed739-cfa8-421c-8489-a9895937599b] Completed GET /bids status=200 in 7.0ms
+2026-10-25 15:44:24,808 [INFO] [rfp_intelligence.api] [6a940917-47d4-4710-b40a-797ff2f1c106] Started GET /bids
+2026-10-25 15:44:24,816 [INFO] [rfp_intelligence.api] [6a940917-47d4-4710-b40a-797ff2f1c106] Completed GET /bids status=200 in 7.73ms
+2026-10-25 15:44:25,238 [INFO] [rfp_intelligence.api] [2bba3880-15e2-4c17-90fb-d7925650dd2d] Started GET /telemetry/latest
+2026-10-25 15:44:25,241 [INFO] [rfp_intelligence.api] [2bba3880-15e2-4c17-90fb-d7925650dd2d] Completed GET /telemetry/latest status=200 in 3.0ms
+2026-10-25 15:44:30,325 [INFO] [rfp_intelligence.api] [6f598abb-d8ba-4c4c-8531-08571e651001] Started GET /health
+2026-10-25 15:44:30,326 [INFO] [rfp_intelligence.api] [6f598abb-d8ba-4c4c-8531-08571e651001] Completed GET /health status=200 in 1.37ms
+2026-10-25 15:44:30,651 [INFO] [rfp_intelligence.api] [0b710e94-6c9a-42c0-aa3e-f0a8af03f6cd] Started GET /bids
+2026-10-25 15:44:30,662 [INFO] [rfp_intelligence.api] [0b710e94-6c9a-42c0-aa3e-f0a8af03f6cd] Completed GET /bids status=200 in 11.01ms
+2026-10-25 15:44:31,057 [INFO] [rfp_intelligence.api] [2b00f65c-d7a7-4d98-a186-475ec1606af7] Started GET /bids
+2026-10-25 15:44:31,070 [INFO] [rfp_intelligence.api] [2b00f65c-d7a7-4d98-a186-475ec1606af7] Completed GET /bids status=200 in 13.92ms
+2026-10-25 15:44:31,542 [INFO] [rfp_intelligence.api] [bc221716-971f-4713-a98a-713e1cefa787] Started GET /bids
+2026-10-25 15:44:31,553 [INFO] [rfp_intelligence.api] [bc221716-971f-4713-a98a-713e1cefa787] Completed GET /bids status=200 in 11.49ms
+2026-10-25 15:44:31,654 [INFO] [rfp_intelligence.api] [93a5067e-ee5c-46fc-ac58-e2b0c1c44b57] Started GET /health
+2026-10-25 15:44:31,656 [INFO] [rfp_intelligence.api] [93a5067e-ee5c-46fc-ac58-e2b0c1c44b57] Completed GET /health status=200 in 1.89ms
+2026-10-25 15:44:31,999 [INFO] [rfp_intelligence.api] [aa0a08db-7761-484f-9231-c3f4ec0b8404] Started GET /bids
+2026-10-25 15:44:32,006 [INFO] [rfp_intelligence.api] [aa0a08db-7761-484f-9231-c3f4ec0b8404] Completed GET /bids status=200 in 7.04ms
+2026-10-25 15:44:32,296 [INFO] [rfp_intelligence.api] [c6a1851c-a0e8-47a4-994f-41dd165f50ca] Started GET /bids
+2026-10-25 15:44:32,304 [INFO] [rfp_intelligence.api] [c6a1851c-a0e8-47a4-994f-41dd165f50ca] Completed GET /bids status=200 in 9.0ms
+2026-10-25 15:44:32,631 [INFO] [rfp_intelligence.api] [9b17103f-2596-4446-9ea7-4ddf74a6d71b] Started GET /bids
+2026-10-25 15:44:32,642 [INFO] [rfp_intelligence.api] [9b17103f-2596-4446-9ea7-4ddf74a6d71b] Completed GET /bids status=200 in 10.54ms
+2026-10-25 15:44:33,007 [INFO] [rfp_intelligence.api] [ca30d577-40d7-4ef2-b608-c4fe8f86ca88] Started POST /index
+2026-10-25 15:44:33,008 [INFO] [rfp_intelligence.api] [ca30d577-40d7-4ef2-b608-c4fe8f86ca88] Starting document indexing for path='data/raw' (force=True)
+2026-10-25 15:44:33,009 [INFO] [rfp_intelligence.ingestion.pipeline] [ca30d577-40d7-4ef2-b608-c4fe8f86ca88] Processing bid 'Bid1' in data\raw\Bid1 (force=True)...
+2026-10-25 15:44:33,047 [INFO] [rfp_intelligence.search.vector_store] [ca30d577-40d7-4ef2-b608-c4fe8f86ca88] Deleted old chunks for file Addendum 1 RFP JA-207652 Student and Staff Computing Devices.pdf (bid=Bid1) from ChromaDB.
+2026-10-25 15:44:33,047 [INFO] [rfp_intelligence.ingestion.pipeline] [ca30d577-40d7-4ef2-b608-c4fe8f86ca88] Parsing & chunking Addendum 1 RFP JA-207652 Student and Staff Computing Devices.pdf...
+2026-10-25 15:44:33,143 [INFO] [rfp_intelligence.search.vector_store] [ca30d577-40d7-4ef2-b608-c4fe8f86ca88] Deleted old chunks for file Addendum 2 RFP JA-207652 Student and Staff Computing Devices.pdf (bid=Bid1) from ChromaDB.
+2026-10-25 15:44:33,143 [INFO] [rfp_intelligence.ingestion.pipeline] [ca30d577-40d7-4ef2-b608-c4fe8f86ca88] Parsing & chunking Addendum 2 RFP JA-207652 Student and Staff Computing Devices.pdf...
+2026-10-25 15:44:33,192 [INFO] [rfp_intelligence.search.vector_store] [ca30d577-40d7-4ef2-b608-c4fe8f86ca88] Deleted old chunks for file JA-207652 Student and Staff Computing Devices FINAL.pdf (bid=Bid1) from ChromaDB.
+2026-10-25 15:44:33,192 [INFO] [rfp_intelligence.ingestion.pipeline] [ca30d577-40d7-4ef2-b608-c4fe8f86ca88] Parsing & chunking JA-207652 Student and Staff Computing Devices FINAL.pdf...
+2026-10-25 15:44:35,109 [WARNING] [rfp_intelligence.ingestion.parser] [ca30d577-40d7-4ef2-b608-c4fe8f86ca88] JA-207652 Student and Staff Computing Devices FINAL.pdf physical p.54: Low text detected (4 chars, 0 images, 262 vector drawings). Attempting OCR fallback...
+2026-10-25 15:44:36,277 [INFO] [rfp_intelligence.ingestion.parser] [ca30d577-40d7-4ef2-b608-c4fe8f86ca88] JA-207652 Student and Staff Computing Devices FINAL.pdf physical p.54: OCR engine unavailable (tesseract is not installed or it's not in your PATH. See README file for more information.). Marking as OCR-needed.
+2026-10-25 15:44:39,148 [WARNING] [rfp_intelligence.ingestion.parser] [ca30d577-40d7-4ef2-b608-c4fe8f86ca88] JA-207652 Student and Staff Computing Devices FINAL.pdf physical p.55: Low text detected (0 chars, 0 images, 199 vector drawings). Attempting OCR fallback...
+2026-10-25 15:44:39,857 [INFO] [rfp_intelligence.ingestion.parser] [ca30d577-40d7-4ef2-b608-c4fe8f86ca88] JA-207652 Student and Staff Computing Devices FINAL.pdf physical p.55: OCR engine unavailable (tesseract is not installed or it's not in your PATH. See README file for more information.). Marking as OCR-needed.
+2026-10-25 15:44:41,643 [WARNING] [rfp_intelligence.ingestion.parser] [ca30d577-40d7-4ef2-b608-c4fe8f86ca88] JA-207652 Student and Staff Computing Devices FINAL.pdf physical p.56: Low text detected (0 chars, 0 images, 185 vector drawings). Attempting OCR fallback...
+2026-10-25 15:44:42,058 [INFO] [rfp_intelligence.ingestion.parser] [ca30d577-40d7-4ef2-b608-c4fe8f86ca88] JA-207652 Student and Staff Computing Devices FINAL.pdf physical p.56: OCR engine unavailable (tesseract is not installed or it's not in your PATH. See README file for more information.). Marking as OCR-needed.
+2026-10-25 15:44:44,262 [WARNING] [rfp_intelligence.ingestion.parser] [ca30d577-40d7-4ef2-b608-c4fe8f86ca88] JA-207652 Student and Staff Computing Devices FINAL.pdf physical p.57: Low text detected (0 chars, 0 images, 198 vector drawings). Attempting OCR fallback...
+2026-10-25 15:44:44,701 [INFO] [rfp_intelligence.ingestion.parser] [ca30d577-40d7-4ef2-b608-c4fe8f86ca88] JA-207652 Student and Staff Computing Devices FINAL.pdf physical p.57: OCR engine unavailable (tesseract is not installed or it's not in your PATH. See README file for more information.). Marking as OCR-needed.
+2026-10-25 15:44:46,427 [WARNING] [rfp_intelligence.ingestion.parser] [ca30d577-40d7-4ef2-b608-c4fe8f86ca88] JA-207652 Student and Staff Computing Devices FINAL.pdf physical p.58: Low text detected (0 chars, 0 images, 216 vector drawings). Attempting OCR fallback...
+2026-10-25 15:44:46,816 [INFO] [rfp_intelligence.ingestion.parser] [ca30d577-40d7-4ef2-b608-c4fe8f86ca88] JA-207652 Student and Staff Computing Devices FINAL.pdf physical p.58: OCR engine unavailable (tesseract is not installed or it's not in your PATH. See README file for more information.). Marking as OCR-needed.
+2026-10-25 15:44:47,371 [WARNING] [rfp_intelligence.ingestion.parser] [ca30d577-40d7-4ef2-b608-c4fe8f86ca88] JA-207652 Student and Staff Computing Devices FINAL.pdf physical p.59: Low text detected (0 chars, 0 images, 51 vector drawings). Attempting OCR fallback...
+2026-10-25 15:44:47,547 [INFO] [rfp_intelligence.ingestion.parser] [ca30d577-40d7-4ef2-b608-c4fe8f86ca88] JA-207652 Student and Staff Computing Devices FINAL.pdf physical p.59: OCR engine unavailable (tesseract is not installed or it's not in your PATH. See README file for more information.). Marking as OCR-needed.
+2026-10-25 15:44:48,474 [INFO] [rfp_intelligence.search.vector_store] [ca30d577-40d7-4ef2-b608-c4fe8f86ca88] Deleted old chunks for file Student and Staff Computing Devices __SOURCING #168884__ - Bid Information - {3} _ BidNet Direct.html (bid=Bid1) from ChromaDB.
+2026-10-25 15:44:48,475 [INFO] [rfp_intelligence.ingestion.pipeline] [ca30d577-40d7-4ef2-b608-c4fe8f86ca88] Parsing & chunking Student and Staff Computing Devices __SOURCING #168884__ - Bid Information - {3} _ BidNet Direct.html...
+2026-10-25 15:44:48,537 [INFO] [rfp_intelligence.ingestion.pipeline] [ca30d577-40d7-4ef2-b608-c4fe8f86ca88] Bid 'Bid1' processed: 4 files processed, 0 skipped, 74 chunks generated.
+2026-10-25 15:44:48,537 [INFO] [rfp_intelligence.ingestion.pipeline] [ca30d577-40d7-4ef2-b608-c4fe8f86ca88] Processing bid 'Bid2' in data\raw\Bid2 (force=True)...
+2026-10-25 15:44:48,563 [INFO] [rfp_intelligence.search.vector_store] [ca30d577-40d7-4ef2-b608-c4fe8f86ca88] Deleted old chunks for file PORFP_-_Dell_Laptop_Final.pdf (bid=Bid2) from ChromaDB.
+2026-10-25 15:44:48,563 [INFO] [rfp_intelligence.ingestion.pipeline] [ca30d577-40d7-4ef2-b608-c4fe8f86ca88] Parsing & chunking PORFP_-_Dell_Laptop_Final.pdf...
+2026-10-25 15:44:48,641 [INFO] [rfp_intelligence.search.vector_store] [ca30d577-40d7-4ef2-b608-c4fe8f86ca88] Deleted old chunks for file Dell_Laptop_Specs.pdf (bid=Bid2) from ChromaDB.
+2026-10-25 15:44:48,641 [INFO] [rfp_intelligence.ingestion.pipeline] [ca30d577-40d7-4ef2-b608-c4fe8f86ca88] Parsing & chunking Dell_Laptop_Specs.pdf...
+2026-10-25 15:44:48,689 [INFO] [rfp_intelligence.search.vector_store] [ca30d577-40d7-4ef2-b608-c4fe8f86ca88] Deleted old chunks for file Contract_Affidavit.pdf (bid=Bid2) from ChromaDB.
+2026-10-25 15:44:48,689 [INFO] [rfp_intelligence.ingestion.pipeline] [ca30d577-40d7-4ef2-b608-c4fe8f86ca88] Parsing & chunking Contract_Affidavit.pdf...
+2026-10-25 15:44:49,713 [INFO] [rfp_intelligence.search.vector_store] [ca30d577-40d7-4ef2-b608-c4fe8f86ca88] Deleted old chunks for file Dell Laptops w_Extended Warranty - Bid Information - {3} _ BidNet Direct.html (bid=Bid2) from ChromaDB.
+2026-10-25 15:44:49,713 [INFO] [rfp_intelligence.ingestion.pipeline] [ca30d577-40d7-4ef2-b608-c4fe8f86ca88] Parsing & chunking Dell Laptops w_Extended Warranty - Bid Information - {3} _ BidNet Direct.html...
+2026-10-25 15:44:49,748 [INFO] [rfp_intelligence.search.vector_store] [ca30d577-40d7-4ef2-b608-c4fe8f86ca88] Deleted old chunks for file Mercury_Affidavit.pdf (bid=Bid2) from ChromaDB.
+2026-10-25 15:44:49,748 [INFO] [rfp_intelligence.ingestion.pipeline] [ca30d577-40d7-4ef2-b608-c4fe8f86ca88] Parsing & chunking Mercury_Affidavit.pdf...
+2026-10-25 15:44:49,759 [INFO] [rfp_intelligence.ingestion.pipeline] [ca30d577-40d7-4ef2-b608-c4fe8f86ca88] Bid 'Bid2' processed: 5 files processed, 0 skipped, 16 chunks generated.
+2026-10-25 15:44:49,760 [INFO] [rfp_intelligence.ingestion.pipeline] [ca30d577-40d7-4ef2-b608-c4fe8f86ca88] Processing bid 'Bid3_Test' in data\raw\Bid3_Test (force=True)...
+2026-10-25 15:44:49,761 [INFO] [rfp_intelligence.ingestion.pipeline] [ca30d577-40d7-4ef2-b608-c4fe8f86ca88] Bid 'Bid3_Test' processed: 0 files processed, 0 skipped, 0 chunks generated.
+2026-10-25 15:44:49,762 [INFO] [rfp_intelligence.ingestion.pipeline] [ca30d577-40d7-4ef2-b608-c4fe8f86ca88] Processing bid 'Bid4_Test' in data\raw\Bid4_Test (force=True)...
+2026-10-25 15:44:49,764 [INFO] [rfp_intelligence.ingestion.pipeline] [ca30d577-40d7-4ef2-b608-c4fe8f86ca88] Bid 'Bid4_Test' processed: 0 files processed, 0 skipped, 0 chunks generated.
+2026-10-25 15:44:53,446 [INFO] [rfp_intelligence.api] [6a642758-3c2d-4cd4-a982-b6e9a9436629] Started GET /health
+2026-10-25 15:44:53,454 [INFO] [rfp_intelligence.api] [6a642758-3c2d-4cd4-a982-b6e9a9436629] Completed GET /health status=200 in 7.61ms
+2026-10-25 15:44:54,209 [INFO] [rfp_intelligence.search.vector_store] [ca30d577-40d7-4ef2-b608-c4fe8f86ca88] Upserted 74 chunks into ChromaDB.
+2026-10-25 15:44:54,209 [INFO] [rfp_intelligence.api] [4d9f4b85-16b8-42bd-af8b-2d3e228575ee] Started GET /bids
+2026-10-25 15:44:54,239 [INFO] [rfp_intelligence.search.keyword_store] [ca30d577-40d7-4ef2-b608-c4fe8f86ca88] BM25 index updated with 74 chunks (total: 74).
+2026-10-25 15:44:54,240 [INFO] [rfp_intelligence.search.hybrid_retriever] [ca30d577-40d7-4ef2-b608-c4fe8f86ca88] HybridRetriever successfully indexed 74 chunks.
+2026-10-25 15:44:54,301 [INFO] [rfp_intelligence.api] [4d9f4b85-16b8-42bd-af8b-2d3e228575ee] Completed GET /bids status=200 in 92.04ms
+2026-10-25 15:44:54,973 [INFO] [rfp_intelligence.api] [aeb98392-03b3-4ee6-a3e4-06bd1b2fea56] Started GET /bids
+2026-10-25 15:44:54,995 [INFO] [rfp_intelligence.api] [aeb98392-03b3-4ee6-a3e4-06bd1b2fea56] Completed GET /bids status=200 in 22.2ms
+2026-10-25 15:44:55,577 [INFO] [rfp_intelligence.search.vector_store] [ca30d577-40d7-4ef2-b608-c4fe8f86ca88] Upserted 16 chunks into ChromaDB.
+2026-10-25 15:44:55,621 [INFO] [rfp_intelligence.search.keyword_store] [ca30d577-40d7-4ef2-b608-c4fe8f86ca88] BM25 index updated with 16 chunks (total: 90).
+2026-10-25 15:44:55,621 [INFO] [rfp_intelligence.search.hybrid_retriever] [ca30d577-40d7-4ef2-b608-c4fe8f86ca88] HybridRetriever successfully indexed 16 chunks.
+2026-10-25 15:44:55,623 [INFO] [rfp_intelligence.api] [ca30d577-40d7-4ef2-b608-c4fe8f86ca88] Completed POST /index status=200 in 22617.07ms
+2026-10-25 15:44:55,758 [INFO] [rfp_intelligence.api] [fe3fe48a-f258-4663-88f8-265c945532e1] Started GET /bids
+2026-10-25 15:44:55,763 [INFO] [rfp_intelligence.api] [fe3fe48a-f258-4663-88f8-265c945532e1] Completed GET /bids status=200 in 5.32ms
+2026-10-25 15:44:56,052 [INFO] [rfp_intelligence.api] [24f7b53f-28e7-4959-919f-3aafab3fe4eb] Started POST /index
+2026-10-25 15:44:56,054 [INFO] [rfp_intelligence.api] [24f7b53f-28e7-4959-919f-3aafab3fe4eb] Starting document indexing for path='data/raw' (force=True)
+2026-10-25 15:44:56,055 [INFO] [rfp_intelligence.ingestion.pipeline] [24f7b53f-28e7-4959-919f-3aafab3fe4eb] Processing bid 'Bid1' in data\raw\Bid1 (force=True)...
+2026-10-25 15:44:56,112 [INFO] [rfp_intelligence.search.vector_store] [24f7b53f-28e7-4959-919f-3aafab3fe4eb] Deleted old chunks for file Addendum 1 RFP JA-207652 Student and Staff Computing Devices.pdf (bid=Bid1) from ChromaDB.
+2026-10-25 15:44:56,132 [INFO] [rfp_intelligence.search.keyword_store] [24f7b53f-28e7-4959-919f-3aafab3fe4eb] Deleted 5 BM25 chunks for Addendum 1 RFP JA-207652 Student and Staff Computing Devices.pdf (bid=Bid1).
+2026-10-25 15:44:56,132 [INFO] [rfp_intelligence.ingestion.pipeline] [24f7b53f-28e7-4959-919f-3aafab3fe4eb] Parsing & chunking Addendum 1 RFP JA-207652 Student and Staff Computing Devices.pdf...
+2026-10-25 15:44:56,202 [INFO] [rfp_intelligence.search.vector_store] [24f7b53f-28e7-4959-919f-3aafab3fe4eb] Deleted old chunks for file Addendum 2 RFP JA-207652 Student and Staff Computing Devices.pdf (bid=Bid1) from ChromaDB.
+2026-10-25 15:44:56,222 [INFO] [rfp_intelligence.search.keyword_store] [24f7b53f-28e7-4959-919f-3aafab3fe4eb] Deleted 1 BM25 chunks for Addendum 2 RFP JA-207652 Student and Staff Computing Devices.pdf (bid=Bid1).
+2026-10-25 15:44:56,222 [INFO] [rfp_intelligence.ingestion.pipeline] [24f7b53f-28e7-4959-919f-3aafab3fe4eb] Parsing & chunking Addendum 2 RFP JA-207652 Student and Staff Computing Devices.pdf...
+2026-10-25 15:44:56,311 [INFO] [rfp_intelligence.search.vector_store] [24f7b53f-28e7-4959-919f-3aafab3fe4eb] Deleted old chunks for file JA-207652 Student and Staff Computing Devices FINAL.pdf (bid=Bid1) from ChromaDB.
+2026-10-25 15:44:56,316 [INFO] [rfp_intelligence.search.keyword_store] [24f7b53f-28e7-4959-919f-3aafab3fe4eb] Deleted 62 BM25 chunks for JA-207652 Student and Staff Computing Devices FINAL.pdf (bid=Bid1).
+2026-10-25 15:44:56,316 [INFO] [rfp_intelligence.ingestion.pipeline] [24f7b53f-28e7-4959-919f-3aafab3fe4eb] Parsing & chunking JA-207652 Student and Staff Computing Devices FINAL.pdf...
+2026-10-25 15:44:57,837 [WARNING] [rfp_intelligence.ingestion.parser] [24f7b53f-28e7-4959-919f-3aafab3fe4eb] JA-207652 Student and Staff Computing Devices FINAL.pdf physical p.54: Low text detected (4 chars, 0 images, 262 vector drawings). Attempting OCR fallback...
+2026-10-25 15:44:58,142 [INFO] [rfp_intelligence.ingestion.parser] [24f7b53f-28e7-4959-919f-3aafab3fe4eb] JA-207652 Student and Staff Computing Devices FINAL.pdf physical p.54: OCR engine unavailable (tesseract is not installed or it's not in your PATH. See README file for more information.). Marking as OCR-needed.
+2026-10-25 15:45:00,416 [WARNING] [rfp_intelligence.ingestion.parser] [24f7b53f-28e7-4959-919f-3aafab3fe4eb] JA-207652 Student and Staff Computing Devices FINAL.pdf physical p.55: Low text detected (0 chars, 0 images, 199 vector drawings). Attempting OCR fallback...
+2026-10-25 15:45:00,862 [INFO] [rfp_intelligence.ingestion.parser] [24f7b53f-28e7-4959-919f-3aafab3fe4eb] JA-207652 Student and Staff Computing Devices FINAL.pdf physical p.55: OCR engine unavailable (tesseract is not installed or it's not in your PATH. See README file for more information.). Marking as OCR-needed.
+2026-10-25 15:45:02,340 [WARNING] [rfp_intelligence.ingestion.parser] [24f7b53f-28e7-4959-919f-3aafab3fe4eb] JA-207652 Student and Staff Computing Devices FINAL.pdf physical p.56: Low text detected (0 chars, 0 images, 185 vector drawings). Attempting OCR fallback...
+2026-10-25 15:45:02,748 [INFO] [rfp_intelligence.ingestion.parser] [24f7b53f-28e7-4959-919f-3aafab3fe4eb] JA-207652 Student and Staff Computing Devices FINAL.pdf physical p.56: OCR engine unavailable (tesseract is not installed or it's not in your PATH. See README file for more information.). Marking as OCR-needed.
+2026-10-25 15:45:04,348 [WARNING] [rfp_intelligence.ingestion.parser] [24f7b53f-28e7-4959-919f-3aafab3fe4eb] JA-207652 Student and Staff Computing Devices FINAL.pdf physical p.57: Low text detected (0 chars, 0 images, 198 vector drawings). Attempting OCR fallback...
+2026-10-25 15:45:04,719 [INFO] [rfp_intelligence.ingestion.parser] [24f7b53f-28e7-4959-919f-3aafab3fe4eb] JA-207652 Student and Staff Computing Devices FINAL.pdf physical p.57: OCR engine unavailable (tesseract is not installed or it's not in your PATH. See README file for more information.). Marking as OCR-needed.
+2026-10-25 15:45:06,005 [WARNING] [rfp_intelligence.ingestion.parser] [24f7b53f-28e7-4959-919f-3aafab3fe4eb] JA-207652 Student and Staff Computing Devices FINAL.pdf physical p.58: Low text detected (0 chars, 0 images, 216 vector drawings). Attempting OCR fallback...
+2026-10-25 15:45:06,298 [INFO] [rfp_intelligence.ingestion.parser] [24f7b53f-28e7-4959-919f-3aafab3fe4eb] JA-207652 Student and Staff Computing Devices FINAL.pdf physical p.58: OCR engine unavailable (tesseract is not installed or it's not in your PATH. See README file for more information.). Marking as OCR-needed.
+2026-10-25 15:45:06,726 [WARNING] [rfp_intelligence.ingestion.parser] [24f7b53f-28e7-4959-919f-3aafab3fe4eb] JA-207652 Student and Staff Computing Devices FINAL.pdf physical p.59: Low text detected (0 chars, 0 images, 51 vector drawings). Attempting OCR fallback...
+2026-10-25 15:45:06,867 [INFO] [rfp_intelligence.ingestion.parser] [24f7b53f-28e7-4959-919f-3aafab3fe4eb] JA-207652 Student and Staff Computing Devices FINAL.pdf physical p.59: OCR engine unavailable (tesseract is not installed or it's not in your PATH. See README file for more information.). Marking as OCR-needed.
+2026-10-25 15:45:06,920 [INFO] [rfp_intelligence.search.vector_store] [24f7b53f-28e7-4959-919f-3aafab3fe4eb] Deleted old chunks for file Student and Staff Computing Devices __SOURCING #168884__ - Bid Information - {3} _ BidNet Direct.html (bid=Bid1) from ChromaDB.
+2026-10-25 15:45:06,923 [INFO] [rfp_intelligence.search.keyword_store] [24f7b53f-28e7-4959-919f-3aafab3fe4eb] Deleted 6 BM25 chunks for Student and Staff Computing Devices __SOURCING #168884__ - Bid Information - {3} _ BidNet Direct.html (bid=Bid1).
+2026-10-25 15:45:06,924 [INFO] [rfp_intelligence.ingestion.pipeline] [24f7b53f-28e7-4959-919f-3aafab3fe4eb] Parsing & chunking Student and Staff Computing Devices __SOURCING #168884__ - Bid Information - {3} _ BidNet Direct.html...
+2026-10-25 15:45:06,941 [INFO] [rfp_intelligence.ingestion.pipeline] [24f7b53f-28e7-4959-919f-3aafab3fe4eb] Bid 'Bid1' processed: 4 files processed, 0 skipped, 74 chunks generated.
+2026-10-25 15:45:06,942 [INFO] [rfp_intelligence.ingestion.pipeline] [24f7b53f-28e7-4959-919f-3aafab3fe4eb] Processing bid 'Bid2' in data\raw\Bid2 (force=True)...
+2026-10-25 15:45:06,974 [INFO] [rfp_intelligence.search.vector_store] [24f7b53f-28e7-4959-919f-3aafab3fe4eb] Deleted old chunks for file PORFP_-_Dell_Laptop_Final.pdf (bid=Bid2) from ChromaDB.
+2026-10-25 15:45:06,977 [INFO] [rfp_intelligence.search.keyword_store] [24f7b53f-28e7-4959-919f-3aafab3fe4eb] Deleted 4 BM25 chunks for PORFP_-_Dell_Laptop_Final.pdf (bid=Bid2).
+2026-10-25 15:45:06,977 [INFO] [rfp_intelligence.ingestion.pipeline] [24f7b53f-28e7-4959-919f-3aafab3fe4eb] Parsing & chunking PORFP_-_Dell_Laptop_Final.pdf...
+2026-10-25 15:45:07,027 [INFO] [rfp_intelligence.search.vector_store] [24f7b53f-28e7-4959-919f-3aafab3fe4eb] Deleted old chunks for file Dell_Laptop_Specs.pdf (bid=Bid2) from ChromaDB.
+2026-10-25 15:45:07,029 [INFO] [rfp_intelligence.search.keyword_store] [24f7b53f-28e7-4959-919f-3aafab3fe4eb] Deleted 3 BM25 chunks for Dell_Laptop_Specs.pdf (bid=Bid2).
+2026-10-25 15:45:07,029 [INFO] [rfp_intelligence.ingestion.pipeline] [24f7b53f-28e7-4959-919f-3aafab3fe4eb] Parsing & chunking Dell_Laptop_Specs.pdf...
+2026-10-25 15:45:07,071 [INFO] [rfp_intelligence.search.vector_store] [24f7b53f-28e7-4959-919f-3aafab3fe4eb] Deleted old chunks for file Contract_Affidavit.pdf (bid=Bid2) from ChromaDB.
+2026-10-25 15:45:07,072 [INFO] [rfp_intelligence.search.keyword_store] [24f7b53f-28e7-4959-919f-3aafab3fe4eb] Deleted 3 BM25 chunks for Contract_Affidavit.pdf (bid=Bid2).
+2026-10-25 15:45:07,073 [INFO] [rfp_intelligence.ingestion.pipeline] [24f7b53f-28e7-4959-919f-3aafab3fe4eb] Parsing & chunking Contract_Affidavit.pdf...
+2026-10-25 15:45:07,115 [INFO] [rfp_intelligence.search.vector_store] [24f7b53f-28e7-4959-919f-3aafab3fe4eb] Deleted old chunks for file Dell Laptops w_Extended Warranty - Bid Information - {3} _ BidNet Direct.html (bid=Bid2) from ChromaDB.
+2026-10-25 15:45:07,116 [INFO] [rfp_intelligence.search.keyword_store] [24f7b53f-28e7-4959-919f-3aafab3fe4eb] Deleted 5 BM25 chunks for Dell Laptops w_Extended Warranty - Bid Information - {3} _ BidNet Direct.html (bid=Bid2).
+2026-10-25 15:45:07,116 [INFO] [rfp_intelligence.ingestion.pipeline] [24f7b53f-28e7-4959-919f-3aafab3fe4eb] Parsing & chunking Dell Laptops w_Extended Warranty - Bid Information - {3} _ BidNet Direct.html...
+2026-10-25 15:45:07,160 [INFO] [rfp_intelligence.search.vector_store] [24f7b53f-28e7-4959-919f-3aafab3fe4eb] Deleted old chunks for file Mercury_Affidavit.pdf (bid=Bid2) from ChromaDB.
+2026-10-25 15:45:07,160 [INFO] [rfp_intelligence.search.keyword_store] [24f7b53f-28e7-4959-919f-3aafab3fe4eb] Deleted 1 BM25 chunks for Mercury_Affidavit.pdf (bid=Bid2).
+2026-10-25 15:45:07,160 [INFO] [rfp_intelligence.ingestion.pipeline] [24f7b53f-28e7-4959-919f-3aafab3fe4eb] Parsing & chunking Mercury_Affidavit.pdf...
+2026-10-25 15:45:07,168 [INFO] [rfp_intelligence.ingestion.pipeline] [24f7b53f-28e7-4959-919f-3aafab3fe4eb] Bid 'Bid2' processed: 5 files processed, 0 skipped, 16 chunks generated.
+2026-10-25 15:45:09,959 [INFO] [rfp_intelligence.search.vector_store] [24f7b53f-28e7-4959-919f-3aafab3fe4eb] Upserted 74 chunks into ChromaDB.
+2026-10-25 15:45:09,977 [INFO] [rfp_intelligence.search.keyword_store] [24f7b53f-28e7-4959-919f-3aafab3fe4eb] BM25 index updated with 74 chunks (total: 74).
+2026-10-25 15:45:09,978 [INFO] [rfp_intelligence.search.hybrid_retriever] [24f7b53f-28e7-4959-919f-3aafab3fe4eb] HybridRetriever successfully indexed 74 chunks.
+2026-10-25 15:45:10,816 [INFO] [rfp_intelligence.search.vector_store] [24f7b53f-28e7-4959-919f-3aafab3fe4eb] Upserted 16 chunks into ChromaDB.
+2026-10-25 15:45:10,840 [INFO] [rfp_intelligence.search.keyword_store] [24f7b53f-28e7-4959-919f-3aafab3fe4eb] BM25 index updated with 16 chunks (total: 90).
+2026-10-25 15:45:10,841 [INFO] [rfp_intelligence.search.hybrid_retriever] [24f7b53f-28e7-4959-919f-3aafab3fe4eb] HybridRetriever successfully indexed 16 chunks.
+2026-10-25 15:45:10,842 [INFO] [rfp_intelligence.api] [24f7b53f-28e7-4959-919f-3aafab3fe4eb] Completed POST /index status=200 in 14790.23ms
+2026-10-25 15:45:11,138 [INFO] [rfp_intelligence.api] [abd37989-7cc5-4de1-88e2-c1708e89d4ec] Started GET /health
+2026-10-25 15:45:11,140 [INFO] [rfp_intelligence.api] [abd37989-7cc5-4de1-88e2-c1708e89d4ec] Completed GET /health status=200 in 2.0ms
+2026-10-25 15:45:11,385 [INFO] [rfp_intelligence.api] [eeaeed49-873b-4757-9bb3-2dfd3997e14e] Started GET /bids
+2026-10-25 15:45:11,389 [INFO] [rfp_intelligence.api] [eeaeed49-873b-4757-9bb3-2dfd3997e14e] Completed GET /bids status=200 in 4.03ms
+2026-10-25 15:45:11,591 [INFO] [rfp_intelligence.api] [7c2a1bb2-d6d8-4472-9070-fa5ee7a4b366] Started GET /bids
+2026-10-25 15:45:11,598 [INFO] [rfp_intelligence.api] [7c2a1bb2-d6d8-4472-9070-fa5ee7a4b366] Completed GET /bids status=200 in 7.21ms
+2026-10-25 15:45:11,794 [INFO] [rfp_intelligence.api] [1be9fc20-d84f-45c1-a985-7a4e15d708df] Started GET /bids
+2026-10-25 15:45:11,797 [INFO] [rfp_intelligence.api] [1be9fc20-d84f-45c1-a985-7a4e15d708df] Completed GET /bids status=200 in 3.0ms
+2026-10-25 15:45:12,046 [INFO] [rfp_intelligence.api] [cf9f04a7-3269-421f-bbb2-0ebe23913879] Started GET /bids
+2026-10-25 15:45:12,051 [INFO] [rfp_intelligence.api] [cf9f04a7-3269-421f-bbb2-0ebe23913879] Completed GET /bids status=200 in 5.01ms
+2026-10-25 15:45:12,286 [INFO] [rfp_intelligence.api] [98546471-afef-4276-97b2-65cb7081e225] Started GET /telemetry/latest
+2026-10-25 15:45:12,288 [INFO] [rfp_intelligence.api] [98546471-afef-4276-97b2-65cb7081e225] Completed GET /telemetry/latest status=200 in 2.53ms
+2026-10-25 15:45:52,205 [INFO] [rfp_intelligence.api] [9ba8b0da-211b-48e1-81ee-28491ba2a573] Started GET /health
+2026-10-25 15:45:52,207 [INFO] [rfp_intelligence.api] [9ba8b0da-211b-48e1-81ee-28491ba2a573] Completed GET /health status=200 in 1.9ms
+2026-10-25 15:45:52,611 [INFO] [rfp_intelligence.api] [9bee93e2-a948-46f9-b04b-274fc0e3847c] Started GET /bids
+2026-10-25 15:45:52,615 [INFO] [rfp_intelligence.api] [9bee93e2-a948-46f9-b04b-274fc0e3847c] Completed GET /bids status=200 in 4.01ms
+2026-10-25 15:45:52,972 [INFO] [rfp_intelligence.api] [49378365-f4d3-4353-babf-5b15ae12a9bd] Started GET /bids
+2026-10-25 15:45:52,981 [INFO] [rfp_intelligence.api] [49378365-f4d3-4353-babf-5b15ae12a9bd] Completed GET /bids status=200 in 7.03ms
+2026-10-25 15:45:53,323 [INFO] [rfp_intelligence.api] [3496df89-cf32-4340-9518-65eb85b3c457] Started GET /bids
+2026-10-25 15:45:53,328 [INFO] [rfp_intelligence.api] [3496df89-cf32-4340-9518-65eb85b3c457] Completed GET /bids status=200 in 4.4ms
+2026-10-25 15:45:53,709 [INFO] [rfp_intelligence.api] [08801a42-81da-4cfd-9ec8-819827a10d6e] Started GET /bids
+2026-10-25 15:45:53,713 [INFO] [rfp_intelligence.api] [08801a42-81da-4cfd-9ec8-819827a10d6e] Completed GET /bids status=200 in 4.01ms
+2026-10-25 15:45:54,122 [INFO] [rfp_intelligence.api] [b5b9916c-8e97-46d2-9237-8e373211d468] Started GET /telemetry/latest
+2026-10-25 15:45:54,123 [INFO] [rfp_intelligence.api] [b5b9916c-8e97-46d2-9237-8e373211d468] Completed GET /telemetry/latest status=200 in 1.0ms
+2026-10-25 15:45:55,474 [INFO] [rfp_intelligence.api] [ec4a075c-f57c-491f-a43c-f12cf2a13d94] Started GET /health
+2026-10-25 15:45:55,475 [INFO] [rfp_intelligence.api] [ec4a075c-f57c-491f-a43c-f12cf2a13d94] Completed GET /health status=200 in 1.0ms
+2026-10-25 15:45:55,813 [INFO] [rfp_intelligence.api] [f87f77f7-9c83-421a-92f4-0e5bb5425afb] Started GET /bids
+2026-10-25 15:45:55,818 [INFO] [rfp_intelligence.api] [f87f77f7-9c83-421a-92f4-0e5bb5425afb] Completed GET /bids status=200 in 5.01ms
+2026-10-25 15:45:56,182 [INFO] [rfp_intelligence.api] [b13837a8-691e-4dda-a578-b97ef5f35d2a] Started GET /bids
+2026-10-25 15:45:56,194 [INFO] [rfp_intelligence.api] [b13837a8-691e-4dda-a578-b97ef5f35d2a] Completed GET /bids status=200 in 11.71ms
+2026-10-25 15:45:56,611 [INFO] [rfp_intelligence.api] [d4f168c4-6ccc-43a4-b772-6d15a9365163] Started GET /bids
+2026-10-25 15:45:56,621 [INFO] [rfp_intelligence.api] [d4f168c4-6ccc-43a4-b772-6d15a9365163] Completed GET /bids status=200 in 11.06ms
+2026-10-25 15:45:57,029 [INFO] [rfp_intelligence.api] [0de0eece-17ab-4810-b7dd-d7119fb3e8ca] Started GET /bids
+2026-10-25 15:45:57,038 [INFO] [rfp_intelligence.api] [0de0eece-17ab-4810-b7dd-d7119fb3e8ca] Completed GET /bids status=200 in 9.19ms
+2026-10-25 15:45:57,508 [INFO] [rfp_intelligence.api] [db8bcacb-b5ca-4d48-8d88-00a4ec23b191] Started GET /telemetry/latest
+2026-10-25 15:45:57,510 [INFO] [rfp_intelligence.api] [db8bcacb-b5ca-4d48-8d88-00a4ec23b191] Completed GET /telemetry/latest status=200 in 1.99ms
+2026-10-25 15:46:03,620 [INFO] [rfp_intelligence.api] [123a876a-6844-4d34-bec1-ddf6ac9c7d68] Started GET /health
+2026-10-25 15:46:03,622 [INFO] [rfp_intelligence.api] [123a876a-6844-4d34-bec1-ddf6ac9c7d68] Completed GET /health status=200 in 2.0ms
+2026-10-25 15:46:04,001 [INFO] [rfp_intelligence.api] [5eea63b5-4c5b-41bc-9102-d3ed893b9300] Started GET /bids
+2026-10-25 15:46:04,007 [INFO] [rfp_intelligence.api] [5eea63b5-4c5b-41bc-9102-d3ed893b9300] Completed GET /bids status=200 in 6.0ms
+2026-10-25 15:46:04,400 [INFO] [rfp_intelligence.api] [150ed4ae-004c-46da-8396-f74820c36800] Started GET /bids
+2026-10-25 15:46:04,413 [INFO] [rfp_intelligence.api] [150ed4ae-004c-46da-8396-f74820c36800] Completed GET /bids status=200 in 14.6ms
+2026-10-25 15:46:04,798 [INFO] [rfp_intelligence.api] [a5d77725-7bce-4bc8-be75-5e4770c47b10] Started GET /bids
+2026-10-25 15:46:04,804 [INFO] [rfp_intelligence.api] [a5d77725-7bce-4bc8-be75-5e4770c47b10] Completed GET /bids status=200 in 6.39ms
+2026-10-25 15:46:05,285 [INFO] [rfp_intelligence.api] [6af72d2a-3c10-4f56-81b3-56ac89f49dab] Started GET /bids
+2026-10-25 15:46:05,290 [INFO] [rfp_intelligence.api] [6af72d2a-3c10-4f56-81b3-56ac89f49dab] Completed GET /bids status=200 in 3.99ms
+2026-10-25 15:46:05,707 [INFO] [rfp_intelligence.api] [742b682e-50b8-4a98-8c7b-f5766fef0247] Started GET /search
+2026-10-25 15:46:06,168 [INFO] [rfp_intelligence.api] [742b682e-50b8-4a98-8c7b-f5766fef0247] Completed GET /search status=200 in 460.83ms
+2026-10-25 15:46:06,665 [INFO] [rfp_intelligence.api] [6a6fb51c-8dbd-40e3-a69d-c226ba76953c] Started GET /telemetry/latest
+2026-10-25 15:46:06,667 [INFO] [rfp_intelligence.api] [6a6fb51c-8dbd-40e3-a69d-c226ba76953c] Completed GET /telemetry/latest status=200 in 2.0ms
+2026-10-25 15:46:22,382 [INFO] [rfp_intelligence.api] [95461b87-eff7-4369-bc78-13b558b8882e] Started GET /health
+2026-10-25 15:46:22,384 [INFO] [rfp_intelligence.api] [95461b87-eff7-4369-bc78-13b558b8882e] Completed GET /health status=200 in 2.14ms
+2026-10-25 15:46:22,823 [INFO] [rfp_intelligence.api] [b6bffa4e-8730-4043-80da-e10103d0b4a4] Started GET /bids
+2026-10-25 15:46:22,829 [INFO] [rfp_intelligence.api] [b6bffa4e-8730-4043-80da-e10103d0b4a4] Completed GET /bids status=200 in 6.0ms
+2026-10-25 15:46:23,282 [INFO] [rfp_intelligence.api] [013f352c-44d9-408e-8be6-c7fa2a9f34ae] Started GET /health
+2026-10-25 15:46:23,283 [INFO] [rfp_intelligence.api] [013f352c-44d9-408e-8be6-c7fa2a9f34ae] Completed GET /health status=200 in 0.98ms
+2026-10-25 15:46:23,391 [INFO] [rfp_intelligence.api] [e4194403-7a97-4396-bd6a-9c441c805583] Started GET /bids
+2026-10-25 15:46:23,405 [INFO] [rfp_intelligence.api] [e4194403-7a97-4396-bd6a-9c441c805583] Completed GET /bids status=200 in 14.68ms
+2026-10-25 15:46:23,797 [INFO] [rfp_intelligence.api] [19685cf6-0f3b-4a5d-84f3-d0822021e63a] Started GET /bids
+2026-10-25 15:46:23,802 [INFO] [rfp_intelligence.api] [19685cf6-0f3b-4a5d-84f3-d0822021e63a] Completed GET /bids status=200 in 5.66ms
+2026-10-25 15:46:23,963 [INFO] [rfp_intelligence.api] [4588899a-ce32-4a18-91c4-5e04bf89afd8] Started GET /bids
+2026-10-25 15:46:23,980 [INFO] [rfp_intelligence.api] [4588899a-ce32-4a18-91c4-5e04bf89afd8] Completed GET /bids status=200 in 16.55ms
+2026-10-25 15:46:24,566 [INFO] [rfp_intelligence.api] [85cc27ee-5d26-4479-83d8-e29754697c75] Started GET /bids
+2026-10-25 15:46:24,574 [INFO] [rfp_intelligence.api] [85cc27ee-5d26-4479-83d8-e29754697c75] Completed GET /bids status=200 in 8.08ms
+2026-10-25 15:46:24,975 [INFO] [rfp_intelligence.api] [1cb34ed8-f2c1-4982-af93-6e85aab295c0] Started GET /bids
+2026-10-25 15:46:24,981 [INFO] [rfp_intelligence.api] [1cb34ed8-f2c1-4982-af93-6e85aab295c0] Completed GET /bids status=200 in 5.55ms
+2026-10-25 15:46:25,316 [INFO] [rfp_intelligence.api] [79dea612-0609-41b3-8160-d8a7197cd425] Started GET /bids
+2026-10-25 15:46:25,321 [INFO] [rfp_intelligence.api] [79dea612-0609-41b3-8160-d8a7197cd425] Completed GET /bids status=200 in 5.11ms
+2026-10-25 15:46:25,706 [INFO] [rfp_intelligence.api] [d1b27b46-dcfd-4470-ad14-422cd1f01c25] Started GET /search
+2026-10-25 15:46:25,713 [INFO] [rfp_intelligence.api] [d1b27b46-dcfd-4470-ad14-422cd1f01c25] Completed GET /search status=200 in 6.92ms
+2026-10-25 15:46:26,207 [INFO] [rfp_intelligence.api] [cd1fa3f0-2642-4980-83bf-95f163cb6a8d] Started GET /telemetry/latest
+2026-10-25 15:46:26,209 [INFO] [rfp_intelligence.api] [cd1fa3f0-2642-4980-83bf-95f163cb6a8d] Completed GET /telemetry/latest status=200 in 1.06ms
+2026-10-25 15:46:29,804 [INFO] [rfp_intelligence.api] [6bda4a42-fd20-4d21-9be9-ba4642bddb38] Started GET /health
+2026-10-25 15:46:29,805 [INFO] [rfp_intelligence.api] [6bda4a42-fd20-4d21-9be9-ba4642bddb38] Completed GET /health status=200 in 1.0ms
+2026-10-25 15:46:30,195 [INFO] [rfp_intelligence.api] [215d3f1b-db43-455d-95a9-62fea0bc37a3] Started GET /bids
+2026-10-25 15:46:30,201 [INFO] [rfp_intelligence.api] [215d3f1b-db43-455d-95a9-62fea0bc37a3] Completed GET /bids status=200 in 6.0ms
+2026-10-25 15:46:30,586 [INFO] [rfp_intelligence.api] [da31f966-9e7a-4318-9156-f2a6ce87faed] Started GET /bids
+2026-10-25 15:46:30,597 [INFO] [rfp_intelligence.api] [da31f966-9e7a-4318-9156-f2a6ce87faed] Completed GET /bids status=200 in 11.66ms
+2026-10-25 15:46:31,033 [INFO] [rfp_intelligence.api] [f2a5adfd-d361-4445-bb9b-f8e87682f92d] Started GET /bids
+2026-10-25 15:46:31,041 [INFO] [rfp_intelligence.api] [f2a5adfd-d361-4445-bb9b-f8e87682f92d] Completed GET /bids status=200 in 8.01ms
+2026-10-25 15:46:31,486 [INFO] [rfp_intelligence.api] [f2e1fa38-f4eb-4d0d-b06d-62a77ad0823a] Started GET /bids
+2026-10-25 15:46:31,498 [INFO] [rfp_intelligence.api] [f2e1fa38-f4eb-4d0d-b06d-62a77ad0823a] Completed GET /bids status=200 in 11.77ms
+2026-10-25 15:46:31,935 [INFO] [rfp_intelligence.api] [bf5506a4-0c6d-4e5a-a6f0-19e617b0efc4] Started GET /telemetry/latest
+2026-10-25 15:46:31,937 [INFO] [rfp_intelligence.api] [bf5506a4-0c6d-4e5a-a6f0-19e617b0efc4] Completed GET /telemetry/latest status=200 in 2.02ms
+2026-10-25 15:46:33,463 [INFO] [rfp_intelligence.api] [1a9ac46f-64e4-4a3e-beb7-2ec5c576c5d9] Started GET /health
+2026-10-25 15:46:33,464 [INFO] [rfp_intelligence.api] [1a9ac46f-64e4-4a3e-beb7-2ec5c576c5d9] Completed GET /health status=200 in 1.0ms
+2026-10-25 15:46:33,792 [INFO] [rfp_intelligence.api] [e48efe88-f2ce-4c37-aac5-11d17e87899d] Started GET /bids
+2026-10-25 15:46:33,799 [INFO] [rfp_intelligence.api] [e48efe88-f2ce-4c37-aac5-11d17e87899d] Completed GET /bids status=200 in 7.0ms
+2026-10-25 15:46:34,147 [INFO] [rfp_intelligence.api] [a7440f16-bd23-4c03-b356-08c10396b839] Started GET /bids
+2026-10-25 15:46:34,154 [INFO] [rfp_intelligence.api] [a7440f16-bd23-4c03-b356-08c10396b839] Completed GET /bids status=200 in 7.0ms
+2026-10-25 15:46:34,477 [INFO] [rfp_intelligence.api] [a15ca24e-50c2-482d-96df-c97a017be7a2] Started GET /bids
+2026-10-25 15:46:34,482 [INFO] [rfp_intelligence.api] [a15ca24e-50c2-482d-96df-c97a017be7a2] Completed GET /bids status=200 in 5.01ms
+2026-10-25 15:46:34,889 [INFO] [rfp_intelligence.api] [c470d5f9-e85d-49e9-abf6-051fd7a693e1] Started GET /bids
+2026-10-25 15:46:34,898 [INFO] [rfp_intelligence.api] [c470d5f9-e85d-49e9-abf6-051fd7a693e1] Completed GET /bids status=200 in 8.72ms
+2026-10-25 15:46:35,308 [INFO] [rfp_intelligence.api] [60781c63-a37e-41f1-b5f4-c4f717180eaf] Started GET /search
+2026-10-25 15:46:35,317 [INFO] [rfp_intelligence.api] [60781c63-a37e-41f1-b5f4-c4f717180eaf] Completed GET /search status=200 in 8.22ms
+2026-10-25 15:46:35,768 [INFO] [rfp_intelligence.api] [97ce9fc5-0caa-454f-a3a5-e5a1af1656d3] Started GET /telemetry/latest
+2026-10-25 15:46:35,770 [INFO] [rfp_intelligence.api] [97ce9fc5-0caa-454f-a3a5-e5a1af1656d3] Completed GET /telemetry/latest status=200 in 2.02ms
+2026-10-25 15:46:57,417 [INFO] [rfp_intelligence.api] [3482a3c1-c21d-49ee-8716-cbf786d534a5] Started GET /health
+2026-10-25 15:46:57,418 [INFO] [rfp_intelligence.api] [3482a3c1-c21d-49ee-8716-cbf786d534a5] Completed GET /health status=200 in 1.3ms
+2026-10-25 15:46:57,550 [INFO] [rfp_intelligence.api] [c77651d8-4d72-48e3-b9b4-814f5dc3b8f4] Started GET /health
+2026-10-25 15:46:57,552 [INFO] [rfp_intelligence.api] [c77651d8-4d72-48e3-b9b4-814f5dc3b8f4] Completed GET /health status=200 in 2.14ms
+2026-10-25 15:46:57,839 [INFO] [rfp_intelligence.api] [c71525c6-4435-43f6-b6f6-1352e4c4df23] Started GET /bids
+2026-10-25 15:46:57,846 [INFO] [rfp_intelligence.api] [c71525c6-4435-43f6-b6f6-1352e4c4df23] Completed GET /bids status=200 in 7.01ms
+2026-10-25 15:46:57,944 [INFO] [rfp_intelligence.api] [647e18cc-6fd3-496e-9d14-f771eae87a3f] Started GET /bids
+2026-10-25 15:46:57,953 [INFO] [rfp_intelligence.api] [647e18cc-6fd3-496e-9d14-f771eae87a3f] Completed GET /bids status=200 in 8.99ms
+2026-10-25 15:46:58,277 [INFO] [rfp_intelligence.api] [a4c1a301-5941-4a1a-9e8f-59696b336803] Started GET /bids
+2026-10-25 15:46:58,285 [INFO] [rfp_intelligence.api] [a4c1a301-5941-4a1a-9e8f-59696b336803] Completed GET /bids status=200 in 8.03ms
+2026-10-25 15:46:58,401 [INFO] [rfp_intelligence.api] [39280505-6757-4ca6-b356-15c0686ae7c5] Started GET /bids
+2026-10-25 15:46:58,410 [INFO] [rfp_intelligence.api] [39280505-6757-4ca6-b356-15c0686ae7c5] Completed GET /bids status=200 in 9.13ms
+2026-10-25 15:46:58,809 [INFO] [rfp_intelligence.api] [0092088d-1a80-4eff-a1fd-2154f985dd15] Started GET /bids
+2026-10-25 15:46:58,815 [INFO] [rfp_intelligence.api] [0092088d-1a80-4eff-a1fd-2154f985dd15] Completed GET /bids status=200 in 5.54ms
+2026-10-25 15:46:58,921 [INFO] [rfp_intelligence.api] [8b561178-8bb1-4783-832b-11deea04617b] Started GET /bids
+2026-10-25 15:46:58,928 [INFO] [rfp_intelligence.api] [8b561178-8bb1-4783-832b-11deea04617b] Completed GET /bids status=200 in 6.99ms
+2026-10-25 15:46:59,321 [INFO] [rfp_intelligence.api] [de1be98a-9e53-4deb-bbd3-c709c2a9566f] Started GET /bids
+2026-10-25 15:46:59,326 [INFO] [rfp_intelligence.api] [de1be98a-9e53-4deb-bbd3-c709c2a9566f] Completed GET /bids status=200 in 5.03ms
+2026-10-25 15:46:59,643 [INFO] [rfp_intelligence.api] [f3471bd4-6adb-4a1b-a209-8c756be8d9b5] Started GET /search
+2026-10-25 15:47:00,032 [INFO] [rfp_intelligence.api] [f3471bd4-6adb-4a1b-a209-8c756be8d9b5] Completed GET /search status=200 in 387.96ms
+2026-10-25 15:47:00,507 [INFO] [rfp_intelligence.api] [717fe48b-3fcd-48ed-9d03-e3ced7d59e15] Started GET /telemetry/latest
+2026-10-25 15:47:00,509 [INFO] [rfp_intelligence.api] [717fe48b-3fcd-48ed-9d03-e3ced7d59e15] Completed GET /telemetry/latest status=200 in 1.61ms
+2026-10-25 15:47:12,324 [INFO] [rfp_intelligence.api] [a064a938-085f-43c3-8c7c-7f6a2f03dd42] Started GET /health
+2026-10-25 15:47:12,325 [INFO] [rfp_intelligence.api] [a064a938-085f-43c3-8c7c-7f6a2f03dd42] Completed GET /health status=200 in 1.01ms
+2026-10-25 15:47:12,620 [INFO] [rfp_intelligence.api] [2b427741-7756-47c9-ab60-3ef614a02313] Started GET /bids
+2026-10-25 15:47:12,627 [INFO] [rfp_intelligence.api] [2b427741-7756-47c9-ab60-3ef614a02313] Completed GET /bids status=200 in 7.62ms
+2026-10-25 15:47:13,014 [INFO] [rfp_intelligence.api] [c1568f6c-3cf2-42e5-9fb7-d154e51fdf42] Started GET /bids
+2026-10-25 15:47:13,024 [INFO] [rfp_intelligence.api] [c1568f6c-3cf2-42e5-9fb7-d154e51fdf42] Completed GET /bids status=200 in 8.9ms
+2026-10-25 15:47:13,108 [INFO] [rfp_intelligence.api] [f72480c4-6471-41e4-b4c6-0243b94af7f7] Started GET /health
+2026-10-25 15:47:13,109 [INFO] [rfp_intelligence.api] [f72480c4-6471-41e4-b4c6-0243b94af7f7] Completed GET /health status=200 in 1.01ms
+2026-10-25 15:47:13,453 [INFO] [rfp_intelligence.api] [e586d570-8934-4296-af8c-bb113146aa62] Started GET /bids
+2026-10-25 15:47:13,462 [INFO] [rfp_intelligence.api] [e586d570-8934-4296-af8c-bb113146aa62] Completed GET /bids status=200 in 9.13ms
+2026-10-25 15:47:13,514 [INFO] [rfp_intelligence.api] [44b77174-3275-4a83-ad19-82256bf783fa] Started GET /bids
+2026-10-25 15:47:13,523 [INFO] [rfp_intelligence.api] [44b77174-3275-4a83-ad19-82256bf783fa] Completed GET /bids status=200 in 8.49ms
+2026-10-25 15:47:13,774 [INFO] [rfp_intelligence.api] [fc027787-9651-423c-96bb-3b86b684de4c] Started GET /bids
+2026-10-25 15:47:13,777 [INFO] [rfp_intelligence.api] [fc027787-9651-423c-96bb-3b86b684de4c] Completed GET /bids status=200 in 4.52ms
+2026-10-25 15:47:14,062 [INFO] [rfp_intelligence.api] [9789091b-4c19-4c0e-b897-bda7ed89b4d8] Started GET /bids
+2026-10-25 15:47:14,069 [INFO] [rfp_intelligence.api] [9789091b-4c19-4c0e-b897-bda7ed89b4d8] Completed GET /bids status=200 in 7.84ms
+2026-10-25 15:47:14,333 [INFO] [rfp_intelligence.api] [853a0e95-3249-4523-a0fb-93e2e6dfaee3] Started GET /bids
+2026-10-25 15:47:14,337 [INFO] [rfp_intelligence.api] [853a0e95-3249-4523-a0fb-93e2e6dfaee3] Completed GET /bids status=200 in 4.02ms
+2026-10-25 15:47:14,611 [INFO] [rfp_intelligence.api] [03d73d9b-3ab8-4a86-89c7-4a116e4fd9e6] Started GET /search
+2026-10-25 15:47:14,617 [INFO] [rfp_intelligence.api] [03d73d9b-3ab8-4a86-89c7-4a116e4fd9e6] Completed GET /search status=200 in 5.17ms
+2026-10-25 15:47:14,941 [INFO] [rfp_intelligence.api] [a554f353-446a-42f1-8ebf-96c9b077319d] Started GET /telemetry/latest
+2026-10-25 15:47:14,942 [INFO] [rfp_intelligence.api] [a554f353-446a-42f1-8ebf-96c9b077319d] Completed GET /telemetry/latest status=200 in 1.01ms
+2026-10-25 15:47:25,600 [INFO] [rfp_intelligence.api] [fef976ea-f7b6-4f0a-96e0-faad963345fa] Started GET /health
+2026-10-25 15:47:25,601 [INFO] [rfp_intelligence.api] [fef976ea-f7b6-4f0a-96e0-faad963345fa] Completed GET /health status=200 in 1.01ms
+2026-10-25 15:47:25,896 [INFO] [rfp_intelligence.api] [1e4e536d-8885-439d-b86d-9c8deb7bf69a] Started GET /bids
+2026-10-25 15:47:25,905 [INFO] [rfp_intelligence.api] [1e4e536d-8885-439d-b86d-9c8deb7bf69a] Completed GET /bids status=200 in 9.0ms
+2026-10-25 15:47:26,279 [INFO] [rfp_intelligence.api] [ed8049e9-dfae-4a54-bfcc-c3f06f93feaa] Started GET /health
+2026-10-25 15:47:26,280 [INFO] [rfp_intelligence.api] [ed8049e9-dfae-4a54-bfcc-c3f06f93feaa] Completed GET /health status=200 in 1.0ms
+2026-10-25 15:47:26,284 [INFO] [rfp_intelligence.api] [f794b956-d4f8-4577-a271-bd822c1812d1] Started GET /bids
+2026-10-25 15:47:26,289 [INFO] [rfp_intelligence.api] [f794b956-d4f8-4577-a271-bd822c1812d1] Completed GET /bids status=200 in 5.34ms
+2026-10-25 15:47:26,670 [INFO] [rfp_intelligence.api] [f05da33a-2343-4c63-90b7-2a9355514582] Started GET /bids
+2026-10-25 15:47:26,675 [INFO] [rfp_intelligence.api] [28f10255-e612-4ce6-9f7a-04ac14adbd23] Started GET /bids
+2026-10-25 15:47:26,677 [INFO] [rfp_intelligence.api] [f05da33a-2343-4c63-90b7-2a9355514582] Completed GET /bids status=200 in 6.99ms
+2026-10-25 15:47:26,683 [INFO] [rfp_intelligence.api] [28f10255-e612-4ce6-9f7a-04ac14adbd23] Completed GET /bids status=200 in 7.98ms
+2026-10-25 15:47:27,025 [INFO] [rfp_intelligence.api] [a2a5f16e-3746-4045-9ad8-3d4cec0ffb20] Started GET /bids
+2026-10-25 15:47:27,033 [INFO] [rfp_intelligence.api] [a2a5f16e-3746-4045-9ad8-3d4cec0ffb20] Completed GET /bids status=200 in 8.1ms
+2026-10-25 15:47:27,320 [INFO] [rfp_intelligence.api] [a5c25007-540d-4cfa-81f8-2a26911993c5] Started GET /bids
+2026-10-25 15:47:27,325 [INFO] [rfp_intelligence.api] [a5c25007-540d-4cfa-81f8-2a26911993c5] Completed GET /bids status=200 in 4.51ms
+2026-10-25 15:47:27,616 [INFO] [rfp_intelligence.api] [07e77d93-3041-4392-b77e-0a807c4dce02] Started GET /bids
+2026-10-25 15:47:27,621 [INFO] [rfp_intelligence.api] [07e77d93-3041-4392-b77e-0a807c4dce02] Completed GET /bids status=200 in 4.14ms
+2026-10-25 15:47:27,926 [INFO] [rfp_intelligence.api] [27029616-2109-4527-8d59-5f8f748d94c3] Started GET /search
+2026-10-25 15:47:27,931 [INFO] [rfp_intelligence.api] [27029616-2109-4527-8d59-5f8f748d94c3] Completed GET /search status=200 in 5.05ms
+2026-10-25 15:47:28,312 [INFO] [rfp_intelligence.api] [66cdfaa4-654d-4fb9-94d2-a7b563041fb7] Started GET /telemetry/latest
+2026-10-25 15:47:28,314 [INFO] [rfp_intelligence.api] [66cdfaa4-654d-4fb9-94d2-a7b563041fb7] Completed GET /telemetry/latest status=200 in 1.72ms
+2026-10-25 15:47:42,254 [INFO] [rfp_intelligence.api] [7d92b316-f06b-44b7-9e9b-b134b723efb7] Started GET /health
+2026-10-25 15:47:42,256 [INFO] [rfp_intelligence.api] [7d92b316-f06b-44b7-9e9b-b134b723efb7] Completed GET /health status=200 in 2.02ms
+2026-10-25 15:47:42,579 [INFO] [rfp_intelligence.api] [4a97a441-f12c-4a2b-abc6-50942f4c11fc] Started GET /bids
+2026-10-25 15:47:42,588 [INFO] [rfp_intelligence.api] [4a97a441-f12c-4a2b-abc6-50942f4c11fc] Completed GET /bids status=200 in 7.11ms
+2026-10-25 15:47:42,904 [INFO] [rfp_intelligence.api] [1e967df5-7ce4-414c-98e5-0374b9e2c616] Started GET /bids
+2026-10-25 15:47:42,907 [INFO] [rfp_intelligence.api] [1e967df5-7ce4-414c-98e5-0374b9e2c616] Completed GET /bids status=200 in 2.97ms
+2026-10-25 15:47:43,213 [INFO] [rfp_intelligence.api] [09bf2c25-e65c-4570-977f-3930bdb9c587] Started GET /bids
+2026-10-25 15:47:43,221 [INFO] [rfp_intelligence.api] [09bf2c25-e65c-4570-977f-3930bdb9c587] Completed GET /bids status=200 in 8.75ms
+2026-10-25 15:47:43,543 [INFO] [rfp_intelligence.api] [4d041a3b-d1e3-4db4-a86b-73adbc3608bf] Started GET /bids
+2026-10-25 15:47:43,547 [INFO] [rfp_intelligence.api] [4d041a3b-d1e3-4db4-a86b-73adbc3608bf] Completed GET /bids status=200 in 4.0ms
+2026-10-25 15:47:43,841 [INFO] [rfp_intelligence.api] [95cf0787-c85b-4f4c-8ed5-47d72b26ba5c] Started POST /ask
+2026-10-25 15:47:43,843 [INFO] [rfp_intelligence.api] [95cf0787-c85b-4f4c-8ed5-47d72b26ba5c] Initiating Q&A for question='What is the final submission deadline for Bid1 after all addendums?' target_bid='None' (run_id=95cf0787-c85b-4f4c-8ed5-47d72b26ba5c)
+2026-10-25 15:47:44,252 [INFO] [rfp_intelligence.agents.retrieval] [95cf0787-c85b-4f4c-8ed5-47d72b26ba5c] Target bid resolution: requested='', effective='Bid1', target_bids=['Bid1'], is_comparison=False
+2026-10-25 15:47:45,275 [INFO] [rfp_intelligence.llm.client] [95cf0787-c85b-4f4c-8ed5-47d72b26ba5c] Calling Gemini (gemini-3.5-flash), attempt 1/2...
+2026-10-25 15:47:45,291 [INFO] [google_genai.models] [95cf0787-c85b-4f4c-8ed5-47d72b26ba5c] AFC is enabled with max remote calls: 10.
+2026-10-25 15:47:54,336 [INFO] [httpx] [95cf0787-c85b-4f4c-8ed5-47d72b26ba5c] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-10-25 15:47:54,359 [INFO] [rfp_intelligence.llm.client] [95cf0787-c85b-4f4c-8ed5-47d72b26ba5c] Gemini call succeeded (9083.72ms, model=gemini-3.5-flash)
+2026-10-25 15:47:54,906 [INFO] [rfp_intelligence.search.semantic_cache] [95cf0787-c85b-4f4c-8ed5-47d72b26ba5c] Cached Q&A response for query='What is the final submission deadline fo...' (bid=ALL)
+2026-10-25 15:47:54,928 [INFO] [rfp_intelligence.api] [95cf0787-c85b-4f4c-8ed5-47d72b26ba5c] Completed POST /ask status=200 in 11087.0ms
+2026-10-25 15:47:55,416 [INFO] [rfp_intelligence.api] [173a5d4c-dda7-44d9-87d1-17543b666789] Started GET /telemetry/latest
+2026-10-25 15:47:55,418 [INFO] [rfp_intelligence.api] [173a5d4c-dda7-44d9-87d1-17543b666789] Completed GET /telemetry/latest status=200 in 2.02ms
+2026-10-25 15:48:22,801 [INFO] [rfp_intelligence.api] [23c840e4-062c-4952-86df-c80c02b8caca] Started GET /health
+2026-10-25 15:48:22,802 [INFO] [rfp_intelligence.api] [23c840e4-062c-4952-86df-c80c02b8caca] Completed GET /health status=200 in 1.0ms
+2026-10-25 15:48:23,077 [INFO] [rfp_intelligence.api] [6fc76d57-5506-4d34-9bb6-bb5a9f7746ba] Started GET /bids
+2026-10-25 15:48:23,084 [INFO] [rfp_intelligence.api] [6fc76d57-5506-4d34-9bb6-bb5a9f7746ba] Completed GET /bids status=200 in 7.2ms
+2026-10-25 15:48:23,382 [INFO] [rfp_intelligence.api] [7320cc95-d502-4f13-a2d3-ae4a5ce10b40] Started GET /bids
+2026-10-25 15:48:23,389 [INFO] [rfp_intelligence.api] [7320cc95-d502-4f13-a2d3-ae4a5ce10b40] Completed GET /bids status=200 in 7.01ms
+2026-10-25 15:48:23,712 [INFO] [rfp_intelligence.api] [f9b247ac-ebb8-4ed9-9c8b-deaaa1b5a5a1] Started GET /bids
+2026-10-25 15:48:23,720 [INFO] [rfp_intelligence.api] [f9b247ac-ebb8-4ed9-9c8b-deaaa1b5a5a1] Completed GET /bids status=200 in 8.01ms
+2026-10-25 15:48:24,073 [INFO] [rfp_intelligence.api] [55364cc2-2f04-4b3c-9cdf-38d5e9d356b3] Started GET /bids
+2026-10-25 15:48:24,081 [INFO] [rfp_intelligence.api] [55364cc2-2f04-4b3c-9cdf-38d5e9d356b3] Completed GET /bids status=200 in 8.6ms
+2026-10-25 15:48:24,437 [INFO] [rfp_intelligence.api] [0ff5a238-67ff-47ab-a4f0-e52eb07d6dd1] Started POST /ask
+2026-10-25 15:48:24,439 [INFO] [rfp_intelligence.api] [0ff5a238-67ff-47ab-a4f0-e52eb07d6dd1] Initiating Q&A for question='Is a bid bond required, and if so, how much?' target_bid='None' (run_id=0ff5a238-67ff-47ab-a4f0-e52eb07d6dd1)
+2026-10-25 15:48:24,727 [INFO] [rfp_intelligence.agents.retrieval] [0ff5a238-67ff-47ab-a4f0-e52eb07d6dd1] Target bid resolution: requested='', effective='None', target_bids=[None], is_comparison=False
+2026-10-25 15:48:25,000 [INFO] [rfp_intelligence.llm.client] [0ff5a238-67ff-47ab-a4f0-e52eb07d6dd1] Calling Gemini (gemini-3.5-flash), attempt 1/2...
+2026-10-25 15:48:25,001 [INFO] [google_genai.models] [0ff5a238-67ff-47ab-a4f0-e52eb07d6dd1] AFC is enabled with max remote calls: 10.
+2026-10-25 15:48:29,547 [INFO] [httpx] [0ff5a238-67ff-47ab-a4f0-e52eb07d6dd1] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-10-25 15:48:29,548 [INFO] [rfp_intelligence.llm.client] [0ff5a238-67ff-47ab-a4f0-e52eb07d6dd1] Gemini call succeeded (4547.89ms, model=gemini-3.5-flash)
+2026-10-25 15:48:29,564 [INFO] [rfp_intelligence.api] [0ff5a238-67ff-47ab-a4f0-e52eb07d6dd1] Completed POST /ask status=200 in 5127.0ms
+2026-10-25 15:48:29,766 [INFO] [rfp_intelligence.api] [cbe5a467-d70d-4cc4-a2ba-7e1b1ae004cb] Started GET /telemetry/latest
+2026-10-25 15:48:29,768 [INFO] [rfp_intelligence.api] [cbe5a467-d70d-4cc4-a2ba-7e1b1ae004cb] Completed GET /telemetry/latest status=200 in 1.51ms
+2026-10-25 15:48:55,001 [INFO] [rfp_intelligence.api] [facedf9a-175d-47ef-bbab-d5ea21b9523a] Started GET /health
+2026-10-25 15:48:55,003 [INFO] [rfp_intelligence.api] [facedf9a-175d-47ef-bbab-d5ea21b9523a] Completed GET /health status=200 in 1.0ms
+2026-10-25 15:48:55,353 [INFO] [rfp_intelligence.api] [d34ed1f2-88f1-401b-b85a-91b5422ee22f] Started GET /bids
+2026-10-25 15:48:55,359 [INFO] [rfp_intelligence.api] [d34ed1f2-88f1-401b-b85a-91b5422ee22f] Completed GET /bids status=200 in 6.01ms
+2026-10-25 15:48:55,760 [INFO] [rfp_intelligence.api] [35110819-bf7f-432d-b216-340898b3a5f7] Started GET /bids
+2026-10-25 15:48:55,769 [INFO] [rfp_intelligence.api] [35110819-bf7f-432d-b216-340898b3a5f7] Completed GET /bids status=200 in 9.09ms
+2026-10-25 15:48:56,142 [INFO] [rfp_intelligence.api] [a17ce80a-427e-49d7-b851-1ed7c314441b] Started GET /bids
+2026-10-25 15:48:56,149 [INFO] [rfp_intelligence.api] [a17ce80a-427e-49d7-b851-1ed7c314441b] Completed GET /bids status=200 in 6.0ms
+2026-10-25 15:48:56,566 [INFO] [rfp_intelligence.api] [581da592-579c-4120-a5c1-f234a5a42744] Started GET /bids
+2026-10-25 15:48:56,569 [INFO] [rfp_intelligence.api] [581da592-579c-4120-a5c1-f234a5a42744] Completed GET /bids status=200 in 3.99ms
+2026-10-25 15:48:56,896 [INFO] [rfp_intelligence.api] [41213408-5453-4141-9e6d-b5bb5ac9f081] Started POST /extract
+2026-10-25 15:48:56,898 [INFO] [rfp_intelligence.api] [41213408-5453-4141-9e6d-b5bb5ac9f081] Initiating extraction for bid='Bid1' (run_id=41213408-5453-4141-9e6d-b5bb5ac9f081)
+2026-10-25 15:49:04,640 [INFO] [rfp_intelligence.llm.client] [41213408-5453-4141-9e6d-b5bb5ac9f081] Calling Gemini (gemini-3.5-flash), attempt 1/2...
+2026-10-25 15:49:04,642 [INFO] [google_genai.models] [41213408-5453-4141-9e6d-b5bb5ac9f081] AFC is enabled with max remote calls: 10.
+2026-10-25 15:49:16,831 [INFO] [httpx] [41213408-5453-4141-9e6d-b5bb5ac9f081] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-10-25 15:49:16,833 [INFO] [rfp_intelligence.llm.client] [41213408-5453-4141-9e6d-b5bb5ac9f081] Gemini call succeeded (12193.31ms, model=gemini-3.5-flash)
+2026-10-25 15:49:16,833 [INFO] [rfp_intelligence.llm.client] [41213408-5453-4141-9e6d-b5bb5ac9f081] Calling Gemini (gemini-3.5-flash), attempt 1/2...
+2026-10-25 15:49:16,833 [INFO] [google_genai.models] [41213408-5453-4141-9e6d-b5bb5ac9f081] AFC is enabled with max remote calls: 10.
+2026-10-25 15:49:33,410 [INFO] [httpx] [41213408-5453-4141-9e6d-b5bb5ac9f081] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-10-25 15:49:33,418 [INFO] [rfp_intelligence.llm.client] [41213408-5453-4141-9e6d-b5bb5ac9f081] Gemini call succeeded (16584.88ms, model=gemini-3.5-flash)
+2026-10-25 15:49:33,419 [INFO] [rfp_intelligence.llm.client] [41213408-5453-4141-9e6d-b5bb5ac9f081] Calling Gemini (gemini-3.5-flash), attempt 1/2...
+2026-10-25 15:49:33,419 [INFO] [google_genai.models] [41213408-5453-4141-9e6d-b5bb5ac9f081] AFC is enabled with max remote calls: 10.
+2026-10-25 15:49:35,990 [INFO] [httpx] [41213408-5453-4141-9e6d-b5bb5ac9f081] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash:generateContent "HTTP/1.1 503 Service Unavailable"
+2026-10-25 15:49:35,996 [WARNING] [rfp_intelligence.llm.client] [41213408-5453-4141-9e6d-b5bb5ac9f081] Gemini attempt 1 failed in 2575.35ms: [SERVICE_UNAVAILABLE] Gemini is temporarily unavailable (503): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}} (retryable=True, quota_exhausted=False)
+2026-10-25 15:49:35,997 [INFO] [rfp_intelligence.llm.client] [41213408-5453-4141-9e6d-b5bb5ac9f081] Retrying Gemini in 1.0s (attempt 2)...
+2026-10-25 15:49:36,999 [INFO] [rfp_intelligence.llm.client] [41213408-5453-4141-9e6d-b5bb5ac9f081] Calling Gemini (gemini-3.5-flash), attempt 2/2...
+2026-10-25 15:49:36,999 [INFO] [google_genai.models] [41213408-5453-4141-9e6d-b5bb5ac9f081] AFC is enabled with max remote calls: 10.
+2026-10-25 15:49:41,932 [INFO] [httpx] [41213408-5453-4141-9e6d-b5bb5ac9f081] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash:generateContent "HTTP/1.1 503 Service Unavailable"
+2026-10-25 15:49:41,935 [WARNING] [rfp_intelligence.llm.client] [41213408-5453-4141-9e6d-b5bb5ac9f081] Gemini attempt 2 failed in 8515.33ms: [SERVICE_UNAVAILABLE] Gemini is temporarily unavailable (503): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}} (retryable=True, quota_exhausted=False)
+2026-10-25 15:49:41,937 [ERROR] [rfp_intelligence.agents.extraction] [41213408-5453-4141-9e6d-b5bb5ac9f081] Provider failure during extraction for Bid1 group legal_and_commercial: Gemini is temporarily unavailable (503): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+2026-10-25 15:49:41,939 [ERROR] [rfp_intelligence.api] [41213408-5453-4141-9e6d-b5bb5ac9f081] Extraction aborted due to Gemini [SERVICE_UNAVAILABLE]: Gemini is temporarily unavailable (503): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+2026-10-25 15:49:41,944 [INFO] [rfp_intelligence.api] [41213408-5453-4141-9e6d-b5bb5ac9f081] Completed POST /extract status=503 in 45047.71ms
+2026-10-25 15:49:44,907 [INFO] [rfp_intelligence.api] [d11c1cc5-719a-44c0-bd04-c10c297470bc] Started GET /health
+2026-10-25 15:49:44,911 [INFO] [rfp_intelligence.api] [d11c1cc5-719a-44c0-bd04-c10c297470bc] Completed GET /health status=200 in 3.99ms
+2026-10-25 15:49:45,471 [INFO] [rfp_intelligence.api] [0edc5373-f92f-453b-b9a6-75d5d9d0e01d] Started GET /bids
+2026-10-25 15:49:45,481 [INFO] [rfp_intelligence.api] [0edc5373-f92f-453b-b9a6-75d5d9d0e01d] Completed GET /bids status=200 in 10.01ms
+2026-10-25 15:49:46,026 [INFO] [rfp_intelligence.api] [b976edff-7af5-4694-8d91-1d86b7347be0] Started GET /bids
+2026-10-25 15:49:46,037 [INFO] [rfp_intelligence.api] [b976edff-7af5-4694-8d91-1d86b7347be0] Completed GET /bids status=200 in 10.95ms
+2026-10-25 15:49:46,592 [INFO] [rfp_intelligence.api] [c3ba129a-88a9-4bdb-8fca-f9e7b71aedf9] Started GET /bids
+2026-10-25 15:49:46,600 [INFO] [rfp_intelligence.api] [c3ba129a-88a9-4bdb-8fca-f9e7b71aedf9] Completed GET /bids status=200 in 8.52ms
+2026-10-25 15:49:47,142 [INFO] [rfp_intelligence.api] [748a04fa-14ef-4a83-96ed-2e74e437f371] Started GET /bids
+2026-10-25 15:49:47,155 [INFO] [rfp_intelligence.api] [748a04fa-14ef-4a83-96ed-2e74e437f371] Completed GET /bids status=200 in 12.31ms
+2026-10-25 15:49:47,800 [INFO] [rfp_intelligence.api] [848e11b0-59a6-4133-874d-4f9db51fa3c1] Started GET /telemetry/latest
+2026-10-25 15:49:47,805 [INFO] [rfp_intelligence.api] [848e11b0-59a6-4133-874d-4f9db51fa3c1] Completed GET /telemetry/latest status=200 in 5.0ms
+2026-10-25 15:49:56,529 [INFO] [rfp_intelligence.api] [05ea7fff-b625-4e96-9916-ce657cf672bb] Started GET /health
+2026-10-25 15:49:56,532 [INFO] [rfp_intelligence.api] [05ea7fff-b625-4e96-9916-ce657cf672bb] Completed GET /health status=200 in 3.0ms
+2026-10-25 15:49:57,109 [INFO] [rfp_intelligence.api] [d44daf8f-9b03-4f3b-b9f6-782bb2a9c7ac] Started GET /bids
+2026-10-25 15:49:57,133 [INFO] [rfp_intelligence.api] [d44daf8f-9b03-4f3b-b9f6-782bb2a9c7ac] Completed GET /bids status=200 in 23.0ms
+2026-10-25 15:49:57,586 [INFO] [rfp_intelligence.api] [2714c349-9c43-4739-8626-1d01523870d1] Started GET /bids
+2026-10-25 15:49:57,591 [INFO] [rfp_intelligence.api] [2714c349-9c43-4739-8626-1d01523870d1] Completed GET /bids status=200 in 6.12ms
+2026-10-25 15:49:57,914 [INFO] [rfp_intelligence.api] [fec0e7c2-fb3f-41e1-afc6-f391b9cc7c43] Started GET /bids
+2026-10-25 15:49:57,919 [INFO] [rfp_intelligence.api] [fec0e7c2-fb3f-41e1-afc6-f391b9cc7c43] Completed GET /bids status=200 in 5.0ms
+2026-10-25 15:49:58,261 [INFO] [rfp_intelligence.api] [e7b4a5b1-ff73-4a44-a93a-ef8bde486e18] Started GET /bids
+2026-10-25 15:49:58,267 [INFO] [rfp_intelligence.api] [e7b4a5b1-ff73-4a44-a93a-ef8bde486e18] Completed GET /bids status=200 in 6.05ms
+2026-10-25 15:49:58,597 [INFO] [rfp_intelligence.api] [ca8bb8cd-a190-4067-bd3f-642e6d8b9bf8] Started POST /extract
+2026-10-25 15:49:58,598 [INFO] [rfp_intelligence.api] [ca8bb8cd-a190-4067-bd3f-642e6d8b9bf8] Initiating extraction for bid='Bid1' (run_id=ca8bb8cd-a190-4067-bd3f-642e6d8b9bf8)
+2026-10-25 15:49:58,748 [INFO] [rfp_intelligence.llm.client] [ca8bb8cd-a190-4067-bd3f-642e6d8b9bf8] Calling Gemini (gemini-3.5-flash), attempt 1/2...
+2026-10-25 15:49:58,749 [INFO] [google_genai.models] [ca8bb8cd-a190-4067-bd3f-642e6d8b9bf8] AFC is enabled with max remote calls: 10.
+2026-10-25 15:50:04,626 [INFO] [httpx] [ca8bb8cd-a190-4067-bd3f-642e6d8b9bf8] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash:generateContent "HTTP/1.1 503 Service Unavailable"
+2026-10-25 15:50:04,627 [WARNING] [rfp_intelligence.llm.client] [ca8bb8cd-a190-4067-bd3f-642e6d8b9bf8] Gemini attempt 1 failed in 5878.82ms: [SERVICE_UNAVAILABLE] Gemini is temporarily unavailable (503): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}} (retryable=True, quota_exhausted=False)
+2026-10-25 15:50:04,627 [INFO] [rfp_intelligence.llm.client] [ca8bb8cd-a190-4067-bd3f-642e6d8b9bf8] Retrying Gemini in 1.0s (attempt 2)...
+2026-10-25 15:50:05,628 [INFO] [rfp_intelligence.llm.client] [ca8bb8cd-a190-4067-bd3f-642e6d8b9bf8] Calling Gemini (gemini-3.5-flash), attempt 2/2...
+2026-10-25 15:50:05,628 [INFO] [google_genai.models] [ca8bb8cd-a190-4067-bd3f-642e6d8b9bf8] AFC is enabled with max remote calls: 10.
+2026-10-25 15:50:08,606 [INFO] [httpx] [ca8bb8cd-a190-4067-bd3f-642e6d8b9bf8] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash:generateContent "HTTP/1.1 503 Service Unavailable"
+2026-10-25 15:50:08,607 [WARNING] [rfp_intelligence.llm.client] [ca8bb8cd-a190-4067-bd3f-642e6d8b9bf8] Gemini attempt 2 failed in 9858.72ms: [SERVICE_UNAVAILABLE] Gemini is temporarily unavailable (503): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}} (retryable=True, quota_exhausted=False)
+2026-10-25 15:50:08,607 [ERROR] [rfp_intelligence.agents.extraction] [ca8bb8cd-a190-4067-bd3f-642e6d8b9bf8] Provider failure during extraction for Bid1 group identity: Gemini is temporarily unavailable (503): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+2026-10-25 15:50:08,607 [ERROR] [rfp_intelligence.api] [ca8bb8cd-a190-4067-bd3f-642e6d8b9bf8] Extraction aborted due to Gemini [SERVICE_UNAVAILABLE]: Gemini is temporarily unavailable (503): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+2026-10-25 15:50:08,608 [INFO] [rfp_intelligence.api] [ca8bb8cd-a190-4067-bd3f-642e6d8b9bf8] Completed POST /extract status=503 in 10011.22ms
+2026-10-25 15:50:08,857 [INFO] [rfp_intelligence.api] [fce0c36c-1e97-4164-a170-293823915ba0] Started GET /telemetry/latest
+2026-10-25 15:50:08,859 [INFO] [rfp_intelligence.api] [fce0c36c-1e97-4164-a170-293823915ba0] Completed GET /telemetry/latest status=200 in 1.99ms
+2026-10-25 15:50:13,380 [INFO] [rfp_intelligence.api] [d8211337-aabf-4f97-8f89-961dfd7900e8] Started GET /health
+2026-10-25 15:50:13,383 [INFO] [rfp_intelligence.api] [d8211337-aabf-4f97-8f89-961dfd7900e8] Completed GET /health status=200 in 2.57ms
+2026-10-25 15:50:13,728 [INFO] [rfp_intelligence.api] [6a04dddf-33f8-49da-b7c4-36b3fb80925f] Started GET /bids
+2026-10-25 15:50:13,734 [INFO] [rfp_intelligence.api] [6a04dddf-33f8-49da-b7c4-36b3fb80925f] Completed GET /bids status=200 in 6.03ms
+2026-10-25 15:50:14,085 [INFO] [rfp_intelligence.api] [4b2cb302-c39d-490f-bd09-4ca104be7fe8] Started GET /bids
+2026-10-25 15:50:14,089 [INFO] [rfp_intelligence.api] [4b2cb302-c39d-490f-bd09-4ca104be7fe8] Completed GET /bids status=200 in 4.64ms
+2026-10-25 15:50:14,445 [INFO] [rfp_intelligence.api] [00e8310f-67c1-4419-8f14-038ae0111df8] Started GET /bids
+2026-10-25 15:50:14,456 [INFO] [rfp_intelligence.api] [00e8310f-67c1-4419-8f14-038ae0111df8] Completed GET /bids status=200 in 10.44ms
+2026-10-25 15:50:14,725 [INFO] [rfp_intelligence.api] [4e5050e6-33af-4523-9644-558c726c83c2] Started GET /bids
+2026-10-25 15:50:14,731 [INFO] [rfp_intelligence.api] [4e5050e6-33af-4523-9644-558c726c83c2] Completed GET /bids status=200 in 6.62ms
+2026-10-25 15:50:15,008 [INFO] [rfp_intelligence.api] [342095e8-503e-4924-84ac-7a97f725d40f] Started POST /extract
+2026-10-25 15:50:15,009 [INFO] [rfp_intelligence.api] [342095e8-503e-4924-84ac-7a97f725d40f] Initiating extraction for bid='Bid1' (run_id=342095e8-503e-4924-84ac-7a97f725d40f)
+2026-10-25 15:50:15,115 [INFO] [rfp_intelligence.llm.client] [342095e8-503e-4924-84ac-7a97f725d40f] Calling Gemini (gemini-3.5-flash), attempt 1/2...
+2026-10-25 15:50:15,115 [INFO] [google_genai.models] [342095e8-503e-4924-84ac-7a97f725d40f] AFC is enabled with max remote calls: 10.
+2026-10-25 15:50:27,925 [INFO] [httpx] [342095e8-503e-4924-84ac-7a97f725d40f] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-10-25 15:50:27,928 [INFO] [rfp_intelligence.llm.client] [342095e8-503e-4924-84ac-7a97f725d40f] Gemini call succeeded (12812.35ms, model=gemini-3.5-flash)
+2026-10-25 15:50:27,928 [INFO] [rfp_intelligence.llm.client] [342095e8-503e-4924-84ac-7a97f725d40f] Calling Gemini (gemini-3.5-flash), attempt 1/2...
+2026-10-25 15:50:27,929 [INFO] [google_genai.models] [342095e8-503e-4924-84ac-7a97f725d40f] AFC is enabled with max remote calls: 10.
+2026-10-25 15:50:31,916 [INFO] [httpx] [342095e8-503e-4924-84ac-7a97f725d40f] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash:generateContent "HTTP/1.1 503 Service Unavailable"
+2026-10-25 15:50:31,917 [WARNING] [rfp_intelligence.llm.client] [342095e8-503e-4924-84ac-7a97f725d40f] Gemini attempt 1 failed in 3989.26ms: [SERVICE_UNAVAILABLE] Gemini is temporarily unavailable (503): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}} (retryable=True, quota_exhausted=False)
+2026-10-25 15:50:31,917 [INFO] [rfp_intelligence.llm.client] [342095e8-503e-4924-84ac-7a97f725d40f] Retrying Gemini in 1.0s (attempt 2)...
+2026-10-25 15:50:32,918 [INFO] [rfp_intelligence.llm.client] [342095e8-503e-4924-84ac-7a97f725d40f] Calling Gemini (gemini-3.5-flash), attempt 2/2...
+2026-10-25 15:50:32,918 [INFO] [google_genai.models] [342095e8-503e-4924-84ac-7a97f725d40f] AFC is enabled with max remote calls: 10.
+2026-10-25 15:50:33,288 [INFO] [httpx] [342095e8-503e-4924-84ac-7a97f725d40f] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash:generateContent "HTTP/1.1 429 Too Many Requests"
+2026-10-25 15:50:33,289 [WARNING] [rfp_intelligence.llm.client] [342095e8-503e-4924-84ac-7a97f725d40f] Gemini attempt 2 failed in 5360.93ms: [QUOTA_EXHAUSTED] Gemini 429: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-3.6-flash, description: Generate content requests per day limit exceeded on Free Tier. See https://ai.google.dev/gemini-api/docs/rate-limits.\nPlease retry in 20h39m26.488485656s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://ai.google.dev/gemini-api/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per day limit exceeded on Free Tier. See https://ai.google.dev/gemini-api/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-3.6-flash'}, 'quotaValue': '20'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '74366s'}]}} (retryable=False, quota_exhausted=True)
+2026-10-25 15:50:33,290 [ERROR] [rfp_intelligence.llm.client] [342095e8-503e-4924-84ac-7a97f725d40f] Failing fast on Gemini QUOTA_EXHAUSTED: Gemini 429: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-3.6-flash, description: Generate content requests per day limit exceeded on Free Tier. See https://ai.google.dev/gemini-api/docs/rate-limits.\nPlease retry in 20h39m26.488485656s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://ai.google.dev/gemini-api/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per day limit exceeded on Free Tier. See https://ai.google.dev/gemini-api/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-3.6-flash'}, 'quotaValue': '20'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '74366s'}]}}
+2026-10-25 15:50:33,290 [ERROR] [rfp_intelligence.agents.extraction] [342095e8-503e-4924-84ac-7a97f725d40f] Provider failure during extraction for Bid1 group dates_and_terms: Gemini 429: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-3.6-flash, description: Generate content requests per day limit exceeded on Free Tier. See https://ai.google.dev/gemini-api/docs/rate-limits.\nPlease retry in 20h39m26.488485656s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://ai.google.dev/gemini-api/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per day limit exceeded on Free Tier. See https://ai.google.dev/gemini-api/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-3.6-flash'}, 'quotaValue': '20'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '74366s'}]}}
+2026-10-25 15:50:33,290 [ERROR] [rfp_intelligence.api] [342095e8-503e-4924-84ac-7a97f725d40f] Extraction aborted due to Gemini [QUOTA_EXHAUSTED]: Gemini 429: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-3.6-flash, description: Generate content requests per day limit exceeded on Free Tier. See https://ai.google.dev/gemini-api/docs/rate-limits.\nPlease retry in 20h39m26.488485656s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://ai.google.dev/gemini-api/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per day limit exceeded on Free Tier. See https://ai.google.dev/gemini-api/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-3.6-flash'}, 'quotaValue': '20'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '74366s'}]}}
+2026-10-25 15:50:33,291 [INFO] [rfp_intelligence.api] [342095e8-503e-4924-84ac-7a97f725d40f] Completed POST /extract status=429 in 18282.37ms
+2026-10-25 15:50:33,522 [INFO] [rfp_intelligence.api] [8a85aeef-72d0-4af4-90fb-25065555fd1d] Started GET /telemetry/latest
+2026-10-25 15:50:33,524 [INFO] [rfp_intelligence.api] [8a85aeef-72d0-4af4-90fb-25065555fd1d] Completed GET /telemetry/latest status=200 in 2.01ms
+2026-10-25 15:51:00,438 [INFO] [rfp_intelligence.api] [6cb8f6d5-3b89-469a-b1ef-6a21edc1c281] Started GET /health
+2026-10-25 15:51:00,440 [INFO] [rfp_intelligence.api] [6cb8f6d5-3b89-469a-b1ef-6a21edc1c281] Completed GET /health status=200 in 1.99ms
+2026-10-25 15:51:00,778 [INFO] [rfp_intelligence.api] [708c85c9-58c8-430c-a145-e3b26796ee0c] Started GET /bids
+2026-10-25 15:51:00,786 [INFO] [rfp_intelligence.api] [708c85c9-58c8-430c-a145-e3b26796ee0c] Completed GET /bids status=200 in 8.0ms
+2026-10-25 15:51:01,157 [INFO] [rfp_intelligence.api] [f47c0247-d01b-4c6e-92cc-62220618ec40] Started GET /bids
+2026-10-25 15:51:01,165 [INFO] [rfp_intelligence.api] [f47c0247-d01b-4c6e-92cc-62220618ec40] Completed GET /bids status=200 in 7.95ms
+2026-10-25 15:51:01,528 [INFO] [rfp_intelligence.api] [a0e86ac0-80d6-4cab-8dd4-e12a0a68a713] Started GET /bids
+2026-10-25 15:51:01,537 [INFO] [rfp_intelligence.api] [a0e86ac0-80d6-4cab-8dd4-e12a0a68a713] Completed GET /bids status=200 in 9.05ms
+2026-10-25 15:51:01,809 [INFO] [rfp_intelligence.api] [f4b72abf-b8a6-4ead-ad7c-06e625b089dc] Started GET /bids
+2026-10-25 15:51:01,815 [INFO] [rfp_intelligence.api] [f4b72abf-b8a6-4ead-ad7c-06e625b089dc] Completed GET /bids status=200 in 6.02ms
+2026-10-25 15:51:02,125 [INFO] [rfp_intelligence.api] [8d68ffef-95d2-484c-bfe7-e9ee106ca499] Started POST /extract
+2026-10-25 15:51:02,126 [INFO] [rfp_intelligence.api] [8d68ffef-95d2-484c-bfe7-e9ee106ca499] Initiating extraction for bid='Bid1' (run_id=8d68ffef-95d2-484c-bfe7-e9ee106ca499)
+2026-10-25 15:51:02,251 [INFO] [rfp_intelligence.llm.client] [8d68ffef-95d2-484c-bfe7-e9ee106ca499] Calling Gemini (gemini-3.5-flash), attempt 1/2...
+2026-10-25 15:51:02,251 [INFO] [google_genai.models] [8d68ffef-95d2-484c-bfe7-e9ee106ca499] AFC is enabled with max remote calls: 10.
+2026-10-25 15:51:02,668 [INFO] [httpx] [8d68ffef-95d2-484c-bfe7-e9ee106ca499] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash:generateContent "HTTP/1.1 429 Too Many Requests"
+2026-10-25 15:51:02,669 [WARNING] [rfp_intelligence.llm.client] [8d68ffef-95d2-484c-bfe7-e9ee106ca499] Gemini attempt 1 failed in 417.9ms: [QUOTA_EXHAUSTED] Gemini 429: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-3.6-flash, description: Generate content requests per day limit exceeded on Free Tier. See https://ai.google.dev/gemini-api/docs/rate-limits.\nPlease retry in 20h38m57.107641181s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://ai.google.dev/gemini-api/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per day limit exceeded on Free Tier. See https://ai.google.dev/gemini-api/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-3.6-flash'}, 'quotaValue': '20'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '74337s'}]}} (retryable=False, quota_exhausted=True)
+2026-10-25 15:51:02,669 [ERROR] [rfp_intelligence.llm.client] [8d68ffef-95d2-484c-bfe7-e9ee106ca499] Failing fast on Gemini QUOTA_EXHAUSTED: Gemini 429: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-3.6-flash, description: Generate content requests per day limit exceeded on Free Tier. See https://ai.google.dev/gemini-api/docs/rate-limits.\nPlease retry in 20h38m57.107641181s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://ai.google.dev/gemini-api/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per day limit exceeded on Free Tier. See https://ai.google.dev/gemini-api/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-3.6-flash'}, 'quotaValue': '20'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '74337s'}]}}
+2026-10-25 15:51:02,670 [ERROR] [rfp_intelligence.agents.extraction] [8d68ffef-95d2-484c-bfe7-e9ee106ca499] Provider failure during extraction for Bid1 group identity: Gemini 429: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-3.6-flash, description: Generate content requests per day limit exceeded on Free Tier. See https://ai.google.dev/gemini-api/docs/rate-limits.\nPlease retry in 20h38m57.107641181s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://ai.google.dev/gemini-api/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per day limit exceeded on Free Tier. See https://ai.google.dev/gemini-api/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-3.6-flash'}, 'quotaValue': '20'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '74337s'}]}}
+2026-10-25 15:51:02,670 [ERROR] [rfp_intelligence.api] [8d68ffef-95d2-484c-bfe7-e9ee106ca499] Extraction aborted due to Gemini [QUOTA_EXHAUSTED]: Gemini 429: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-3.6-flash, description: Generate content requests per day limit exceeded on Free Tier. See https://ai.google.dev/gemini-api/docs/rate-limits.\nPlease retry in 20h38m57.107641181s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://ai.google.dev/gemini-api/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per day limit exceeded on Free Tier. See https://ai.google.dev/gemini-api/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-3.6-flash'}, 'quotaValue': '20'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '74337s'}]}}
+2026-10-25 15:51:02,671 [INFO] [rfp_intelligence.api] [8d68ffef-95d2-484c-bfe7-e9ee106ca499] Completed POST /extract status=429 in 546.09ms
+2026-10-25 15:51:02,930 [INFO] [rfp_intelligence.api] [12c55b98-c48e-4bc2-922f-3e28f93a4d2b] Started GET /telemetry/latest
+2026-10-25 15:51:02,932 [INFO] [rfp_intelligence.api] [12c55b98-c48e-4bc2-922f-3e28f93a4d2b] Completed GET /telemetry/latest status=200 in 2.05ms
+2026-10-25 15:51:10,687 [INFO] [rfp_intelligence.api] [ee45c716-8bb1-40f0-80dc-2e404c364c55] Started GET /health
+2026-10-25 15:51:10,689 [INFO] [rfp_intelligence.api] [ee45c716-8bb1-40f0-80dc-2e404c364c55] Completed GET /health status=200 in 1.94ms
+2026-10-25 15:51:10,989 [INFO] [rfp_intelligence.api] [ea8099ec-a2d5-4a48-a960-193ef36435b4] Started GET /bids
+2026-10-25 15:51:10,994 [INFO] [rfp_intelligence.api] [ea8099ec-a2d5-4a48-a960-193ef36435b4] Completed GET /bids status=200 in 5.16ms
+2026-10-25 15:51:11,320 [INFO] [rfp_intelligence.api] [7f8712dc-6732-4812-9c64-c33550d99716] Started GET /bids
+2026-10-25 15:51:11,323 [INFO] [rfp_intelligence.api] [7f8712dc-6732-4812-9c64-c33550d99716] Completed GET /bids status=200 in 3.15ms
+2026-10-25 15:51:11,646 [INFO] [rfp_intelligence.api] [9726b857-022a-4535-b8cd-4436652342fd] Started GET /bids
+2026-10-25 15:51:11,650 [INFO] [rfp_intelligence.api] [9726b857-022a-4535-b8cd-4436652342fd] Completed GET /bids status=200 in 3.95ms
+2026-10-25 15:51:11,886 [INFO] [rfp_intelligence.api] [804971c1-aa76-429b-a40d-693c909db075] Started GET /bids
+2026-10-25 15:51:11,890 [INFO] [rfp_intelligence.api] [804971c1-aa76-429b-a40d-693c909db075] Completed GET /bids status=200 in 4.05ms
+2026-10-25 15:51:12,142 [INFO] [rfp_intelligence.api] [222dba44-36b2-447b-94fe-ae23ff5b73e8] Started POST /extract
+2026-10-25 15:51:12,143 [INFO] [rfp_intelligence.api] [222dba44-36b2-447b-94fe-ae23ff5b73e8] Initiating extraction for bid='Bid1' (run_id=222dba44-36b2-447b-94fe-ae23ff5b73e8)
+2026-10-25 15:51:12,256 [INFO] [rfp_intelligence.llm.client] [222dba44-36b2-447b-94fe-ae23ff5b73e8] Calling Gemini (gemini-3.5-flash), attempt 1/2...
+2026-10-25 15:51:12,257 [INFO] [google_genai.models] [222dba44-36b2-447b-94fe-ae23ff5b73e8] AFC is enabled with max remote calls: 10.
+2026-10-25 15:51:12,744 [INFO] [httpx] [222dba44-36b2-447b-94fe-ae23ff5b73e8] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash:generateContent "HTTP/1.1 429 Too Many Requests"
+2026-10-25 15:51:12,745 [WARNING] [rfp_intelligence.llm.client] [222dba44-36b2-447b-94fe-ae23ff5b73e8] Gemini attempt 1 failed in 489.41ms: [QUOTA_EXHAUSTED] Gemini 429: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-3.6-flash, description: Generate content requests per day limit exceeded on Free Tier. See https://ai.google.dev/gemini-api/docs/rate-limits.\nPlease retry in 20h38m47.03029321s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://ai.google.dev/gemini-api/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per day limit exceeded on Free Tier. See https://ai.google.dev/gemini-api/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-3.6-flash'}, 'quotaValue': '20'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '74327s'}]}} (retryable=False, quota_exhausted=True)
+2026-10-25 15:51:12,745 [ERROR] [rfp_intelligence.llm.client] [222dba44-36b2-447b-94fe-ae23ff5b73e8] Failing fast on Gemini QUOTA_EXHAUSTED: Gemini 429: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-3.6-flash, description: Generate content requests per day limit exceeded on Free Tier. See https://ai.google.dev/gemini-api/docs/rate-limits.\nPlease retry in 20h38m47.03029321s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://ai.google.dev/gemini-api/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per day limit exceeded on Free Tier. See https://ai.google.dev/gemini-api/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-3.6-flash'}, 'quotaValue': '20'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '74327s'}]}}
+2026-10-25 15:51:12,745 [ERROR] [rfp_intelligence.agents.extraction] [222dba44-36b2-447b-94fe-ae23ff5b73e8] Provider failure during extraction for Bid1 group identity: Gemini 429: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-3.6-flash, description: Generate content requests per day limit exceeded on Free Tier. See https://ai.google.dev/gemini-api/docs/rate-limits.\nPlease retry in 20h38m47.03029321s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://ai.google.dev/gemini-api/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per day limit exceeded on Free Tier. See https://ai.google.dev/gemini-api/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-3.6-flash'}, 'quotaValue': '20'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '74327s'}]}}
+2026-10-25 15:51:12,746 [ERROR] [rfp_intelligence.api] [222dba44-36b2-447b-94fe-ae23ff5b73e8] Extraction aborted due to Gemini [QUOTA_EXHAUSTED]: Gemini 429: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-3.6-flash, description: Generate content requests per day limit exceeded on Free Tier. See https://ai.google.dev/gemini-api/docs/rate-limits.\nPlease retry in 20h38m47.03029321s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://ai.google.dev/gemini-api/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per day limit exceeded on Free Tier. See https://ai.google.dev/gemini-api/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-3.6-flash'}, 'quotaValue': '20'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '74327s'}]}}
+2026-10-25 15:51:12,746 [INFO] [rfp_intelligence.api] [222dba44-36b2-447b-94fe-ae23ff5b73e8] Completed POST /extract status=429 in 604.25ms
+2026-10-25 15:51:12,955 [INFO] [rfp_intelligence.api] [f1726746-1ced-40a0-aad3-cf4276c3d129] Started GET /telemetry/latest
+2026-10-25 15:51:12,957 [INFO] [rfp_intelligence.api] [f1726746-1ced-40a0-aad3-cf4276c3d129] Completed GET /telemetry/latest status=200 in 2.11ms
+2026-10-25 15:51:33,140 [INFO] [rfp_intelligence.search.vector_store] [-] Sentence-transformers not installed; using built-in Chroma ONNX all-MiniLM-L6-v2.
+2026-10-25 15:51:33,149 [INFO] [rfp_intelligence.search.keyword_store] [-] Loaded BM25 index with 90 documents.
+2026-10-25 15:51:36,977 [INFO] [rfp_intelligence.llm.client] [-] Initialized Gemini client (model=gemini-3.5-flash, per-attempt timeout=25s)
+2026-10-25 15:51:49,249 [INFO] [rfp_intelligence.api] [0f80a455-7371-431b-b9a3-c097bc4c8997] Started GET /health
+2026-10-25 15:51:49,254 [INFO] [rfp_intelligence.api] [0f80a455-7371-431b-b9a3-c097bc4c8997] Completed GET /health status=200 in 5.0ms
+2026-10-25 15:51:49,749 [INFO] [rfp_intelligence.api] [5a9e8278-de58-4cf5-8922-1189ba2511cf] Started GET /bids
+2026-10-25 15:51:49,765 [INFO] [rfp_intelligence.api] [5a9e8278-de58-4cf5-8922-1189ba2511cf] Completed GET /bids status=200 in 16.54ms
+2026-10-25 15:51:50,303 [INFO] [rfp_intelligence.api] [39aeb90b-d3b8-4080-8d8d-9623592be40e] Started GET /bids
+2026-10-25 15:51:50,314 [INFO] [rfp_intelligence.api] [39aeb90b-d3b8-4080-8d8d-9623592be40e] Completed GET /bids status=200 in 10.94ms
+2026-10-25 15:51:50,679 [INFO] [rfp_intelligence.api] [178276a0-ba8a-4a69-b283-16c32604532c] Started GET /bids
+2026-10-25 15:51:50,685 [INFO] [rfp_intelligence.api] [178276a0-ba8a-4a69-b283-16c32604532c] Completed GET /bids status=200 in 5.71ms
+2026-10-25 15:51:51,015 [INFO] [rfp_intelligence.api] [d05ee322-cf08-46fa-8112-c221c7a3367b] Started GET /bids
+2026-10-25 15:51:51,022 [INFO] [rfp_intelligence.api] [d05ee322-cf08-46fa-8112-c221c7a3367b] Completed GET /bids status=200 in 5.89ms
+2026-10-25 15:51:51,350 [INFO] [rfp_intelligence.api] [b40e7d0d-cf26-4b75-8200-735c818e3156] Started POST /extract
+2026-10-25 15:51:51,352 [INFO] [rfp_intelligence.api] [b40e7d0d-cf26-4b75-8200-735c818e3156] Initiating extraction for bid='Bid1' (run_id=b40e7d0d-cf26-4b75-8200-735c818e3156)
+2026-10-25 15:52:00,556 [INFO] [rfp_intelligence.llm.client] [b40e7d0d-cf26-4b75-8200-735c818e3156] Calling Gemini (gemini-3.5-flash), attempt 1/2...
+2026-10-25 15:52:00,576 [INFO] [google_genai.models] [b40e7d0d-cf26-4b75-8200-735c818e3156] AFC is enabled with max remote calls: 10.
+2026-10-25 15:52:13,106 [INFO] [httpx] [b40e7d0d-cf26-4b75-8200-735c818e3156] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash:generateContent "HTTP/1.1 503 Service Unavailable"
+2026-10-25 15:52:13,108 [WARNING] [rfp_intelligence.llm.client] [b40e7d0d-cf26-4b75-8200-735c818e3156] Gemini attempt 1 failed in 12551.41ms: [SERVICE_UNAVAILABLE] Gemini is temporarily unavailable (503): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}} (retryable=True, quota_exhausted=False)
+2026-10-25 15:52:13,108 [INFO] [rfp_intelligence.llm.client] [b40e7d0d-cf26-4b75-8200-735c818e3156] Retrying Gemini in 1.0s (attempt 2)...
+2026-10-25 15:52:14,109 [INFO] [rfp_intelligence.llm.client] [b40e7d0d-cf26-4b75-8200-735c818e3156] Calling Gemini (gemini-3.5-flash), attempt 2/2...
+2026-10-25 15:52:14,110 [INFO] [google_genai.models] [b40e7d0d-cf26-4b75-8200-735c818e3156] AFC is enabled with max remote calls: 10.
+2026-10-25 15:52:18,264 [INFO] [httpx] [b40e7d0d-cf26-4b75-8200-735c818e3156] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash:generateContent "HTTP/1.1 503 Service Unavailable"
+2026-10-25 15:52:18,265 [WARNING] [rfp_intelligence.llm.client] [b40e7d0d-cf26-4b75-8200-735c818e3156] Gemini attempt 2 failed in 17709.54ms: [SERVICE_UNAVAILABLE] Gemini is temporarily unavailable (503): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}} (retryable=True, quota_exhausted=False)
+2026-10-25 15:52:18,266 [ERROR] [rfp_intelligence.agents.extraction] [b40e7d0d-cf26-4b75-8200-735c818e3156] Provider failure during extraction for Bid1 group identity: Gemini is temporarily unavailable (503): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+2026-10-25 15:52:18,266 [ERROR] [rfp_intelligence.api] [b40e7d0d-cf26-4b75-8200-735c818e3156] Extraction aborted due to Gemini [SERVICE_UNAVAILABLE]: Gemini is temporarily unavailable (503): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+2026-10-25 15:52:18,267 [INFO] [rfp_intelligence.api] [b40e7d0d-cf26-4b75-8200-735c818e3156] Completed POST /extract status=503 in 26917.27ms
+2026-10-25 15:52:18,693 [INFO] [rfp_intelligence.api] [5476d025-3a85-4034-a1b3-0670c0078419] Started GET /telemetry/latest
+2026-10-25 15:52:18,696 [INFO] [rfp_intelligence.api] [5476d025-3a85-4034-a1b3-0670c0078419] Completed GET /telemetry/latest status=200 in 3.01ms
+2026-10-25 15:52:33,617 [INFO] [rfp_intelligence.api] [b0d4093e-3f4e-481f-a1ec-ac9e31e493d3] Started GET /health
+2026-10-25 15:52:33,623 [INFO] [rfp_intelligence.api] [b0d4093e-3f4e-481f-a1ec-ac9e31e493d3] Completed GET /health status=200 in 5.59ms
+2026-10-25 15:52:34,436 [INFO] [rfp_intelligence.api] [4d69124e-0906-4ee7-9f78-e94ea828c48e] Started GET /bids
+2026-10-25 15:52:34,454 [INFO] [rfp_intelligence.api] [4d69124e-0906-4ee7-9f78-e94ea828c48e] Completed GET /bids status=200 in 18.13ms
+2026-10-25 15:52:35,304 [INFO] [rfp_intelligence.api] [e534db0a-e9b0-4970-894f-46e6d3b049cf] Started GET /bids
+2026-10-25 15:52:35,313 [INFO] [rfp_intelligence.api] [e534db0a-e9b0-4970-894f-46e6d3b049cf] Completed GET /bids status=200 in 8.55ms
+2026-10-25 15:52:35,759 [INFO] [rfp_intelligence.api] [dacd0039-1494-447f-9514-fb4a9a0d9eb8] Started GET /bids
+2026-10-25 15:52:35,767 [INFO] [rfp_intelligence.api] [dacd0039-1494-447f-9514-fb4a9a0d9eb8] Completed GET /bids status=200 in 8.0ms
+2026-10-25 15:52:36,226 [INFO] [rfp_intelligence.api] [c668e1e0-087e-434e-af94-3c8f2516fc38] Started GET /bids
+2026-10-25 15:52:36,234 [INFO] [rfp_intelligence.api] [c668e1e0-087e-434e-af94-3c8f2516fc38] Completed GET /bids status=200 in 7.73ms
+2026-10-25 15:52:36,699 [INFO] [rfp_intelligence.api] [dacaff7c-f257-4b2c-aae3-047aa626751d] Started POST /extract
+2026-10-25 15:52:36,700 [INFO] [rfp_intelligence.api] [dacaff7c-f257-4b2c-aae3-047aa626751d] Initiating extraction for bid='Bid1' (run_id=dacaff7c-f257-4b2c-aae3-047aa626751d)
+2026-10-25 15:52:36,870 [INFO] [rfp_intelligence.llm.client] [dacaff7c-f257-4b2c-aae3-047aa626751d] Calling Gemini (gemini-3.5-flash), attempt 1/2...
+2026-10-25 15:52:36,871 [INFO] [google_genai.models] [dacaff7c-f257-4b2c-aae3-047aa626751d] AFC is enabled with max remote calls: 10.
+2026-10-25 15:52:51,170 [INFO] [httpx] [dacaff7c-f257-4b2c-aae3-047aa626751d] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-10-25 15:52:51,185 [INFO] [rfp_intelligence.llm.client] [dacaff7c-f257-4b2c-aae3-047aa626751d] Gemini call succeeded (14314.91ms, model=gemini-3.5-flash)
+2026-10-25 15:52:51,186 [INFO] [rfp_intelligence.llm.client] [dacaff7c-f257-4b2c-aae3-047aa626751d] Calling Gemini (gemini-3.5-flash), attempt 1/2...
+2026-10-25 15:52:51,186 [INFO] [google_genai.models] [dacaff7c-f257-4b2c-aae3-047aa626751d] AFC is enabled with max remote calls: 10.
+2026-10-25 15:53:07,232 [INFO] [httpx] [dacaff7c-f257-4b2c-aae3-047aa626751d] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-10-25 15:53:07,235 [INFO] [rfp_intelligence.llm.client] [dacaff7c-f257-4b2c-aae3-047aa626751d] Gemini call succeeded (16050.21ms, model=gemini-3.5-flash)
+2026-10-25 15:53:07,236 [INFO] [rfp_intelligence.llm.client] [dacaff7c-f257-4b2c-aae3-047aa626751d] Calling Gemini (gemini-3.5-flash), attempt 1/2...
+2026-10-25 15:53:07,236 [INFO] [google_genai.models] [dacaff7c-f257-4b2c-aae3-047aa626751d] AFC is enabled with max remote calls: 10.
+2026-10-25 15:53:31,369 [INFO] [httpx] [dacaff7c-f257-4b2c-aae3-047aa626751d] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash:generateContent "HTTP/1.1 504 Gateway Timeout"
+2026-10-25 15:53:31,369 [WARNING] [rfp_intelligence.llm.client] [dacaff7c-f257-4b2c-aae3-047aa626751d] Gemini attempt 1 failed in 24132.08ms: [DEADLINE_EXCEEDED] Gemini request timed out: 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could complete.', 'status': 'DEADLINE_EXCEEDED'}} (retryable=True, quota_exhausted=False)
+2026-10-25 15:53:31,369 [INFO] [rfp_intelligence.llm.client] [dacaff7c-f257-4b2c-aae3-047aa626751d] Retrying Gemini in 1.0s (attempt 2)...
+2026-10-25 15:53:32,370 [INFO] [rfp_intelligence.llm.client] [dacaff7c-f257-4b2c-aae3-047aa626751d] Calling Gemini (gemini-3.5-flash), attempt 2/2...
+2026-10-25 15:53:32,370 [INFO] [google_genai.models] [dacaff7c-f257-4b2c-aae3-047aa626751d] AFC is enabled with max remote calls: 10.
+2026-10-25 15:53:32,745 [INFO] [httpx] [dacaff7c-f257-4b2c-aae3-047aa626751d] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash:generateContent "HTTP/1.1 429 Too Many Requests"
+2026-10-25 15:53:32,746 [WARNING] [rfp_intelligence.llm.client] [dacaff7c-f257-4b2c-aae3-047aa626751d] Gemini attempt 2 failed in 25510.06ms: [QUOTA_EXHAUSTED] Gemini 429: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-3.6-flash, description: Generate content requests per day limit exceeded on Free Tier. See https://ai.google.dev/gemini-api/docs/rate-limits.\nPlease retry in 20h36m27.028075192s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://ai.google.dev/gemini-api/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per day limit exceeded on Free Tier. See https://ai.google.dev/gemini-api/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-3.6-flash'}, 'quotaValue': '20'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '74187s'}]}} (retryable=False, quota_exhausted=True)
+2026-10-25 15:53:32,746 [ERROR] [rfp_intelligence.llm.client] [dacaff7c-f257-4b2c-aae3-047aa626751d] Failing fast on Gemini QUOTA_EXHAUSTED: Gemini 429: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-3.6-flash, description: Generate content requests per day limit exceeded on Free Tier. See https://ai.google.dev/gemini-api/docs/rate-limits.\nPlease retry in 20h36m27.028075192s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://ai.google.dev/gemini-api/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per day limit exceeded on Free Tier. See https://ai.google.dev/gemini-api/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-3.6-flash'}, 'quotaValue': '20'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '74187s'}]}}
+2026-10-25 15:53:32,746 [ERROR] [rfp_intelligence.agents.extraction] [dacaff7c-f257-4b2c-aae3-047aa626751d] Provider failure during extraction for Bid1 group legal_and_commercial: Gemini 429: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-3.6-flash, description: Generate content requests per day limit exceeded on Free Tier. See https://ai.google.dev/gemini-api/docs/rate-limits.\nPlease retry in 20h36m27.028075192s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://ai.google.dev/gemini-api/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per day limit exceeded on Free Tier. See https://ai.google.dev/gemini-api/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-3.6-flash'}, 'quotaValue': '20'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '74187s'}]}}
+2026-10-25 15:53:32,746 [ERROR] [rfp_intelligence.api] [dacaff7c-f257-4b2c-aae3-047aa626751d] Extraction aborted due to Gemini [QUOTA_EXHAUSTED]: Gemini 429: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-3.6-flash, description: Generate content requests per day limit exceeded on Free Tier. See https://ai.google.dev/gemini-api/docs/rate-limits.\nPlease retry in 20h36m27.028075192s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://ai.google.dev/gemini-api/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per day limit exceeded on Free Tier. See https://ai.google.dev/gemini-api/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-3.6-flash'}, 'quotaValue': '20'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '74187s'}]}}
+2026-10-25 15:53:32,748 [INFO] [rfp_intelligence.api] [dacaff7c-f257-4b2c-aae3-047aa626751d] Completed POST /extract status=429 in 56049.58ms
+2026-10-25 15:53:32,969 [INFO] [rfp_intelligence.api] [9a665eaa-8879-482b-a409-539cf778eafa] Started GET /telemetry/latest
+2026-10-25 15:53:32,971 [INFO] [rfp_intelligence.api] [9a665eaa-8879-482b-a409-539cf778eafa] Completed GET /telemetry/latest status=200 in 2.0ms
+2026-10-25 15:53:44,999 [INFO] [rfp_intelligence.search.vector_store] [-] Sentence-transformers not installed; using built-in Chroma ONNX all-MiniLM-L6-v2.
+2026-10-25 15:53:45,008 [INFO] [rfp_intelligence.search.keyword_store] [-] Loaded BM25 index with 90 documents.
+2026-10-25 15:53:47,201 [INFO] [rfp_intelligence.llm.client] [-] Initialized Gemini client (model=gemini-3.1-flash, per-attempt timeout=25s)
+2026-10-25 15:53:47,318 [INFO] [rfp_intelligence.api] [02b446a3-cadf-43a1-bb69-69deb7158ec3] Started GET /health
+2026-10-25 15:53:47,321 [INFO] [rfp_intelligence.api] [02b446a3-cadf-43a1-bb69-69deb7158ec3] Completed GET /health status=200 in 3.0ms
+2026-10-25 15:53:47,554 [INFO] [rfp_intelligence.api] [e162d54b-ee7c-4670-b697-6b81263ef876] Started GET /bids
+2026-10-25 15:53:47,560 [INFO] [rfp_intelligence.api] [e162d54b-ee7c-4670-b697-6b81263ef876] Completed GET /bids status=200 in 6.19ms
+2026-10-25 15:53:47,774 [INFO] [rfp_intelligence.api] [2566002b-a9a9-478e-b09c-7d7e09063709] Started GET /bids
+2026-10-25 15:53:47,778 [INFO] [rfp_intelligence.api] [2566002b-a9a9-478e-b09c-7d7e09063709] Completed GET /bids status=200 in 4.0ms
+2026-10-25 15:53:48,014 [INFO] [rfp_intelligence.api] [67807858-5da8-40f8-a792-ac49386cdfdf] Started GET /bids
+2026-10-25 15:53:48,019 [INFO] [rfp_intelligence.api] [67807858-5da8-40f8-a792-ac49386cdfdf] Completed GET /bids status=200 in 5.0ms
+2026-10-25 15:53:48,271 [INFO] [rfp_intelligence.api] [e0d1db40-bc8f-4475-accc-ec39981468b0] Started GET /bids
+2026-10-25 15:53:48,276 [INFO] [rfp_intelligence.api] [e0d1db40-bc8f-4475-accc-ec39981468b0] Completed GET /bids status=200 in 4.91ms
+2026-10-25 15:53:48,563 [INFO] [rfp_intelligence.api] [49772c56-843c-4c5c-b932-dc46c5586aab] Started POST /extract
+2026-10-25 15:53:48,565 [INFO] [rfp_intelligence.api] [49772c56-843c-4c5c-b932-dc46c5586aab] Initiating extraction for bid='Bid1' (run_id=49772c56-843c-4c5c-b932-dc46c5586aab)
+2026-10-25 15:53:55,632 [INFO] [rfp_intelligence.llm.client] [49772c56-843c-4c5c-b932-dc46c5586aab] Calling Gemini (gemini-3.1-flash), attempt 1/2...
+2026-10-25 15:53:55,648 [INFO] [google_genai.models] [49772c56-843c-4c5c-b932-dc46c5586aab] AFC is enabled with max remote calls: 10.
+2026-10-25 15:53:56,076 [INFO] [httpx] [49772c56-843c-4c5c-b932-dc46c5586aab] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.1-flash:generateContent "HTTP/1.1 404 Not Found"
+2026-10-25 15:53:56,078 [WARNING] [rfp_intelligence.llm.client] [49772c56-843c-4c5c-b932-dc46c5586aab] Gemini attempt 1 failed in 445.61ms: [INVALID_REQUEST] Gemini invalid request or model access error: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-3.1-flash is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}} (retryable=False, quota_exhausted=False)
+2026-10-25 15:53:56,078 [ERROR] [rfp_intelligence.llm.client] [49772c56-843c-4c5c-b932-dc46c5586aab] Failing fast on Gemini INVALID_REQUEST: Gemini invalid request or model access error: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-3.1-flash is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}}
+2026-10-25 15:53:56,079 [ERROR] [rfp_intelligence.agents.extraction] [49772c56-843c-4c5c-b932-dc46c5586aab] Provider failure during extraction for Bid1 group identity: Gemini invalid request or model access error: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-3.1-flash is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}}
+2026-10-25 15:53:56,079 [ERROR] [rfp_intelligence.api] [49772c56-843c-4c5c-b932-dc46c5586aab] Extraction aborted due to Gemini [INVALID_REQUEST]: Gemini invalid request or model access error: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-3.1-flash is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}}
+2026-10-25 15:53:56,079 [INFO] [rfp_intelligence.api] [49772c56-843c-4c5c-b932-dc46c5586aab] Completed POST /extract status=502 in 7515.64ms
+2026-10-25 15:53:56,329 [INFO] [rfp_intelligence.api] [b9fa8875-2c34-427b-b978-1e6971b9814d] Started GET /telemetry/latest
+2026-10-25 15:53:56,332 [INFO] [rfp_intelligence.api] [b9fa8875-2c34-427b-b978-1e6971b9814d] Completed GET /telemetry/latest status=200 in 3.0ms
+2026-10-25 15:54:23,784 [INFO] [rfp_intelligence.search.vector_store] [-] Sentence-transformers not installed; using built-in Chroma ONNX all-MiniLM-L6-v2.
+2026-10-25 15:54:23,790 [INFO] [rfp_intelligence.search.keyword_store] [-] Loaded BM25 index with 90 documents.
+2026-10-25 15:54:25,618 [INFO] [rfp_intelligence.llm.client] [-] Initialized Gemini client (model=gemini-3.8-flash, per-attempt timeout=25s)
+2026-10-25 15:54:27,378 [INFO] [rfp_intelligence.api] [9b0b4a6d-e4bc-4b99-bd36-b66d0aae3917] Started GET /health
+2026-10-25 15:54:27,381 [INFO] [rfp_intelligence.api] [9b0b4a6d-e4bc-4b99-bd36-b66d0aae3917] Completed GET /health status=200 in 3.0ms
+2026-10-25 15:54:27,671 [INFO] [rfp_intelligence.api] [0659e5c3-be67-4ad0-87a3-45ff1949e823] Started GET /bids
+2026-10-25 15:54:27,679 [INFO] [rfp_intelligence.api] [0659e5c3-be67-4ad0-87a3-45ff1949e823] Completed GET /bids status=200 in 8.54ms
+2026-10-25 15:54:27,966 [INFO] [rfp_intelligence.api] [c74cba03-3c47-4b0c-b242-3e206d214654] Started GET /bids
+2026-10-25 15:54:27,973 [INFO] [rfp_intelligence.api] [c74cba03-3c47-4b0c-b242-3e206d214654] Completed GET /bids status=200 in 7.49ms
+2026-10-25 15:54:28,277 [INFO] [rfp_intelligence.api] [c4acdbae-a30a-4d0c-b1cc-6a755decfa0b] Started GET /bids
+2026-10-25 15:54:28,281 [INFO] [rfp_intelligence.api] [c4acdbae-a30a-4d0c-b1cc-6a755decfa0b] Completed GET /bids status=200 in 3.98ms
+2026-10-25 15:54:28,489 [INFO] [rfp_intelligence.api] [1e0e0576-766b-491a-b49f-9865f8d43c40] Started GET /bids
+2026-10-25 15:54:28,493 [INFO] [rfp_intelligence.api] [1e0e0576-766b-491a-b49f-9865f8d43c40] Completed GET /bids status=200 in 4.0ms
+2026-10-25 15:54:28,716 [INFO] [rfp_intelligence.api] [88f7cc74-0c76-4fe2-acb4-cbd9521faa0a] Started POST /extract
+2026-10-25 15:54:28,719 [INFO] [rfp_intelligence.api] [88f7cc74-0c76-4fe2-acb4-cbd9521faa0a] Initiating extraction for bid='Bid1' (run_id=88f7cc74-0c76-4fe2-acb4-cbd9521faa0a)
+2026-10-25 15:54:35,144 [INFO] [rfp_intelligence.llm.client] [88f7cc74-0c76-4fe2-acb4-cbd9521faa0a] Calling Gemini (gemini-3.8-flash), attempt 1/2...
+2026-10-25 15:54:35,160 [INFO] [google_genai.models] [88f7cc74-0c76-4fe2-acb4-cbd9521faa0a] AFC is enabled with max remote calls: 10.
+2026-10-25 15:54:59,180 [INFO] [httpx] [88f7cc74-0c76-4fe2-acb4-cbd9521faa0a] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash:generateContent "HTTP/1.1 504 Gateway Timeout"
+2026-10-25 15:54:59,181 [WARNING] [rfp_intelligence.llm.client] [88f7cc74-0c76-4fe2-acb4-cbd9521faa0a] Gemini attempt 1 failed in 24037.21ms: [DEADLINE_EXCEEDED] Gemini request timed out: 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could complete.', 'status': 'DEADLINE_EXCEEDED'}} (retryable=True, quota_exhausted=False)
+2026-10-25 15:54:59,181 [INFO] [rfp_intelligence.llm.client] [88f7cc74-0c76-4fe2-acb4-cbd9521faa0a] Retrying Gemini in 1.0s (attempt 2)...
+2026-10-25 15:55:00,182 [INFO] [rfp_intelligence.llm.client] [88f7cc74-0c76-4fe2-acb4-cbd9521faa0a] Calling Gemini (gemini-3.8-flash), attempt 2/2...
+2026-10-25 15:55:00,182 [INFO] [google_genai.models] [88f7cc74-0c76-4fe2-acb4-cbd9521faa0a] AFC is enabled with max remote calls: 10.
+2026-10-25 15:55:23,842 [INFO] [httpx] [88f7cc74-0c76-4fe2-acb4-cbd9521faa0a] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash:generateContent "HTTP/1.1 504 Gateway Timeout"
+2026-10-25 15:55:23,842 [WARNING] [rfp_intelligence.llm.client] [88f7cc74-0c76-4fe2-acb4-cbd9521faa0a] Gemini attempt 2 failed in 48697.78ms: [DEADLINE_EXCEEDED] Gemini request timed out: 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could complete.', 'status': 'DEADLINE_EXCEEDED'}} (retryable=True, quota_exhausted=False)
+2026-10-25 15:55:23,843 [ERROR] [rfp_intelligence.agents.extraction] [88f7cc74-0c76-4fe2-acb4-cbd9521faa0a] Provider failure during extraction for Bid1 group identity: Gemini request timed out: 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could complete.', 'status': 'DEADLINE_EXCEEDED'}}
+2026-10-25 15:55:23,844 [ERROR] [rfp_intelligence.api] [88f7cc74-0c76-4fe2-acb4-cbd9521faa0a] Extraction aborted due to Gemini [DEADLINE_EXCEEDED]: Gemini request timed out: 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could complete.', 'status': 'DEADLINE_EXCEEDED'}}
+2026-10-25 15:55:23,845 [INFO] [rfp_intelligence.api] [88f7cc74-0c76-4fe2-acb4-cbd9521faa0a] Completed POST /extract status=504 in 55128.57ms
+2026-10-25 15:55:24,039 [INFO] [rfp_intelligence.api] [9c85e5e2-54e7-45d9-af89-feccf6fb6bfd] Started GET /telemetry/latest
+2026-10-25 15:55:24,042 [INFO] [rfp_intelligence.api] [9c85e5e2-54e7-45d9-af89-feccf6fb6bfd] Completed GET /telemetry/latest status=200 in 2.67ms
+2026-10-25 16:11:46,460 [INFO] [rfp_intelligence.search.vector_store] [-] Sentence-transformers not installed; using built-in Chroma ONNX all-MiniLM-L6-v2.
+2026-10-25 16:11:46,479 [INFO] [rfp_intelligence.search.keyword_store] [-] Loaded BM25 index with 90 documents.
+2026-10-25 16:11:49,047 [INFO] [rfp_intelligence.llm.client] [-] Initialized Gemini client (model=gemini-3.8-flash, per-attempt timeout=25s)
+2026-10-25 16:11:49,356 [INFO] [rfp_intelligence.llm.client] [-] Initialized Groq fallback client (model=openai/gpt-oss-120b, timeout=25s)
+2026-10-25 16:11:49,369 [INFO] [rfp_intelligence.api] [-] Initiating extraction for bid='Bid1' (run_id=-, force=True)
+2026-10-25 16:11:53,780 [INFO] [rfp_intelligence.llm.client] [-] Calling Gemini (gemini-3.8-flash), attempt 1/2...
+2026-10-25 16:11:53,781 [INFO] [google_genai.models] [-] AFC is enabled with max remote calls: 10.
+2026-10-25 16:12:17,406 [INFO] [httpx] [-] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash:generateContent "HTTP/1.1 504 Gateway Timeout"
+2026-10-25 16:12:17,407 [WARNING] [rfp_intelligence.llm.client] [-] Gemini attempt 1 failed in 23627.14ms: [DEADLINE_EXCEEDED] Gemini request timed out: 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could complete.', 'status': 'DEADLINE_EXCEEDED'}} (retryable=True, quota_exhausted=False)
+2026-10-25 16:12:17,407 [WARNING] [rfp_intelligence.llm.client] [-] Executing Groq fallback (openai/gpt-oss-120b) due to: Gemini request timed out: 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could complete.', 'status': 'DEADLINE_EXCEEDED'}}
+2026-10-25 16:12:20,436 [INFO] [httpx] [-] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-10-25 16:12:20,447 [INFO] [rfp_intelligence.llm.client] [-] Groq fallback succeeded in 3040.13ms (model=openai/gpt-oss-120b)
+2026-10-25 16:12:20,448 [INFO] [rfp_intelligence.llm.client] [-] Calling Gemini (gemini-3.8-flash), attempt 1/2...
+2026-10-25 16:12:20,448 [INFO] [google_genai.models] [-] AFC is enabled with max remote calls: 10.
+2026-10-25 16:12:44,374 [INFO] [httpx] [-] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash:generateContent "HTTP/1.1 504 Gateway Timeout"
+2026-10-25 16:12:44,375 [WARNING] [rfp_intelligence.llm.client] [-] Gemini attempt 1 failed in 23927.13ms: [DEADLINE_EXCEEDED] Gemini request timed out: 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could complete.', 'status': 'DEADLINE_EXCEEDED'}} (retryable=True, quota_exhausted=False)
+2026-10-25 16:12:44,375 [WARNING] [rfp_intelligence.llm.client] [-] Executing Groq fallback (openai/gpt-oss-120b) due to: Gemini request timed out: 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could complete.', 'status': 'DEADLINE_EXCEEDED'}}
+2026-10-25 16:12:46,858 [INFO] [httpx] [-] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-10-25 16:12:46,859 [INFO] [rfp_intelligence.llm.client] [-] Groq fallback succeeded in 2482.3ms (model=openai/gpt-oss-120b)
+2026-10-25 16:12:46,859 [WARNING] [rfp_intelligence.agents.extraction] [-] Could not parse valid field dictionary for group dates_and_terms in Bid1. Output was: {
+  "Due Date": {
+    "value": "July 9, 2024 at 2:00 PM CST",
+    "sources": [
+      {
+        "file": "Addendum 2 RFP JA-207652 Student and Staff Com
+2026-10-25 16:12:46,859 [INFO] [rfp_intelligence.llm.client] [-] Calling Gemini (gemini-3.8-flash), attempt 1/2...
+2026-10-25 16:12:46,859 [INFO] [google_genai.models] [-] AFC is enabled with max remote calls: 10.
+2026-10-25 16:13:10,265 [INFO] [httpx] [-] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash:generateContent "HTTP/1.1 504 Gateway Timeout"
+2026-10-25 16:13:10,265 [WARNING] [rfp_intelligence.llm.client] [-] Gemini attempt 1 failed in 23406.31ms: [DEADLINE_EXCEEDED] Gemini request timed out: 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could complete.', 'status': 'DEADLINE_EXCEEDED'}} (retryable=True, quota_exhausted=False)
+2026-10-25 16:13:10,266 [WARNING] [rfp_intelligence.llm.client] [-] Executing Groq fallback (openai/gpt-oss-120b) due to: Gemini request timed out: 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could complete.', 'status': 'DEADLINE_EXCEEDED'}}
+2026-10-25 16:13:10,381 [INFO] [httpx] [-] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-10-25 16:13:10,382 [INFO] [groq._base_client] [-] Retrying request to /openai/v1/chat/completions in 17.000000 seconds
+2026-10-25 16:15:49,018 [INFO] [rfp_intelligence.search.vector_store] [-] Sentence-transformers not installed; using built-in Chroma ONNX all-MiniLM-L6-v2.
+2026-10-25 16:15:49,024 [INFO] [rfp_intelligence.search.keyword_store] [-] Loaded BM25 index with 90 documents.
+2026-10-25 16:15:51,589 [INFO] [rfp_intelligence.llm.client] [-] Initialized Gemini client (model=gemini-flash-lite-latest, per-attempt timeout=25s)
+2026-10-25 16:15:51,894 [INFO] [rfp_intelligence.llm.client] [-] Initialized Groq fallback client (model=qwen/qwen3.8-27b, timeout=25s)
+2026-10-25 16:15:51,906 [INFO] [rfp_intelligence.api] [-] Initiating extraction for bid='Bid1' (run_id=-, force=True)
+2026-10-25 16:15:55,851 [INFO] [rfp_intelligence.llm.client] [-] Calling Gemini (gemini-flash-lite-latest), attempt 1/2...
+2026-10-25 16:15:55,852 [INFO] [google_genai.models] [-] AFC is enabled with max remote calls: 10.
+2026-10-25 16:15:58,558 [INFO] [httpx] [-] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-lite-latest:generateContent "HTTP/1.1 200 OK"
+2026-10-25 16:15:58,559 [INFO] [rfp_intelligence.llm.client] [-] Gemini call succeeded (2707.99ms, model=gemini-flash-lite-latest)
+2026-10-25 16:15:58,560 [INFO] [rfp_intelligence.llm.client] [-] Calling Gemini (gemini-flash-lite-latest), attempt 1/2...
+2026-10-25 16:15:58,560 [INFO] [google_genai.models] [-] AFC is enabled with max remote calls: 10.
+2026-10-25 16:16:00,697 [INFO] [httpx] [-] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-lite-latest:generateContent "HTTP/1.1 200 OK"
+2026-10-25 16:16:00,698 [INFO] [rfp_intelligence.llm.client] [-] Gemini call succeeded (2138.74ms, model=gemini-flash-lite-latest)
+2026-10-25 16:16:00,699 [INFO] [rfp_intelligence.llm.client] [-] Calling Gemini (gemini-flash-lite-latest), attempt 1/2...
+2026-10-25 16:16:00,699 [INFO] [google_genai.models] [-] AFC is enabled with max remote calls: 10.
+2026-10-25 16:16:03,497 [INFO] [httpx] [-] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-lite-latest:generateContent "HTTP/1.1 200 OK"
+2026-10-25 16:16:03,498 [INFO] [rfp_intelligence.llm.client] [-] Gemini call succeeded (2799.4ms, model=gemini-flash-lite-latest)
+2026-10-25 16:16:03,498 [INFO] [rfp_intelligence.llm.client] [-] Calling Gemini (gemini-flash-lite-latest), attempt 1/2...
+2026-10-25 16:16:03,499 [INFO] [google_genai.models] [-] AFC is enabled with max remote calls: 10.
+2026-10-25 16:16:06,801 [INFO] [httpx] [-] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-lite-latest:generateContent "HTTP/1.1 200 OK"
+2026-10-25 16:16:06,803 [INFO] [rfp_intelligence.llm.client] [-] Gemini call succeeded (3304.55ms, model=gemini-flash-lite-latest)
+2026-10-25 16:16:06,804 [INFO] [rfp_intelligence.llm.client] [-] Calling Gemini (gemini-flash-lite-latest), attempt 1/2...
+2026-10-25 16:16:06,805 [INFO] [google_genai.models] [-] AFC is enabled with max remote calls: 10.
+2026-10-25 16:16:07,775 [INFO] [httpx] [-] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-lite-latest:generateContent "HTTP/1.1 200 OK"
+2026-10-25 16:16:07,776 [INFO] [rfp_intelligence.llm.client] [-] Gemini call succeeded (972.21ms, model=gemini-flash-lite-latest)
+2026-10-25 16:16:07,794 [INFO] [rfp_intelligence.api] [-] Saved extraction output to outputs\Bid1.json
+2026-10-25 16:16:07,794 [INFO] [rfp_intelligence.api] [-] Initiating extraction for bid='Bid1' (run_id=-, force=False)
+2026-10-25 16:16:07,807 [INFO] [rfp_intelligence.api] [-] Serving cached extraction for bid='Bid1' from outputs\Bid1.json
+2026-10-25 16:16:19,381 [INFO] [rfp_intelligence.search.vector_store] [-] Sentence-transformers not installed; using built-in Chroma ONNX all-MiniLM-L6-v2.
+2026-10-25 16:16:19,387 [INFO] [rfp_intelligence.search.keyword_store] [-] Loaded BM25 index with 90 documents.
+2026-10-25 16:16:23,272 [INFO] [rfp_intelligence.agents.addendum] [-] Reconciled Due Date in Bid1: 'June 27, 2024 14:00:00 CST' -> 'July 9, 2024 at 2:00 PM CST'
+2026-10-25 16:16:23,273 [INFO] [rfp_intelligence.agents.addendum] [-] Reconciled Installation in Bid1: 'Standard device delivery and deployment' -> 'White glove services, etching, and asset tagging required'
+2026-10-25 16:16:23,310 [INFO] [rfp_intelligence.search.vector_store] [-] Sentence-transformers not installed; using built-in Chroma ONNX all-MiniLM-L6-v2.
+2026-10-25 16:16:23,316 [INFO] [rfp_intelligence.search.keyword_store] [-] Loaded BM25 index with 90 documents.
+2026-10-25 16:16:27,874 [INFO] [rfp_intelligence.agents.addendum] [-] No addendum chunks found for Bid2. Skipping reconciliation.
+2026-10-25 16:16:27,935 [INFO] [rfp_intelligence.search.vector_store] [-] Sentence-transformers not installed; using built-in Chroma ONNX all-MiniLM-L6-v2.
+2026-10-25 16:16:27,941 [INFO] [rfp_intelligence.search.keyword_store] [-] Loaded BM25 index with 90 documents.
+2026-10-25 16:16:27,953 [INFO] [rfp_intelligence.agents.retrieval] [-] Target bid resolution: requested='Bid1', effective='Bid1', target_bids=['Bid1'], is_comparison=False
+2026-10-25 16:16:29,832 [INFO] [rfp_intelligence.search.vector_store] [-] Sentence-transformers not installed; using built-in Chroma ONNX all-MiniLM-L6-v2.
+2026-10-25 16:16:29,836 [INFO] [rfp_intelligence.search.keyword_store] [-] Loaded BM25 index with 90 documents.
+2026-10-25 16:16:29,836 [INFO] [rfp_intelligence.ingestion.pipeline] [-] Processing bid 'Bid1' in D:\RFP-Intelligence-Platform\data\raw\Bid1 (force=False)...
+2026-10-25 16:16:29,854 [INFO] [rfp_intelligence.ingestion.pipeline] [-] Bid 'Bid1' processed: 0 files processed, 4 skipped, 0 chunks generated.
+2026-10-25 16:16:32,210 [INFO] [rfp_intelligence.llm.client] [-] Initialized Gemini client (model=gemini-flash-lite-latest, per-attempt timeout=25s)
+2026-10-25 16:16:32,536 [INFO] [rfp_intelligence.llm.client] [-] Initialized Groq fallback client (model=qwen/qwen3.8-27b, timeout=25s)
+2026-10-25 16:16:32,791 [INFO] [rfp_intelligence.llm.client] [-] Initialized Groq fallback client (model=qwen/qwen3.8-27b, timeout=25s)
+2026-10-25 16:16:32,791 [INFO] [rfp_intelligence.llm.client] [-] Calling Gemini (gemini-flash-lite-latest), attempt 1/2...
+2026-10-25 16:16:32,791 [INFO] [rfp_intelligence.llm.client] [-] Gemini call succeeded (0.0ms, model=gemini-flash-lite-latest)
+2026-10-25 16:16:33,042 [INFO] [rfp_intelligence.llm.client] [-] Initialized Groq fallback client (model=qwen/qwen3.8-27b, timeout=25s)
+2026-10-25 16:16:33,042 [INFO] [rfp_intelligence.llm.client] [-] Calling Gemini (gemini-flash-lite-latest), attempt 1/3...
+2026-10-25 16:16:33,042 [WARNING] [rfp_intelligence.llm.client] [-] Gemini attempt 1 failed in 0.0ms: [SERVICE_UNAVAILABLE] Gemini is temporarily unavailable (503): 503 UNAVAILABLE: The model is overloaded. Please try again later. (retryable=True, quota_exhausted=False)
+2026-10-25 16:16:33,042 [WARNING] [rfp_intelligence.llm.client] [-] Executing Groq fallback (qwen/qwen3.8-27b) due to: Gemini is temporarily unavailable (503): 503 UNAVAILABLE: The model is overloaded. Please try again later.
+2026-10-25 16:16:33,239 [INFO] [httpx] [-] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-10-25 16:16:33,978 [INFO] [rfp_intelligence.llm.client] [-] Initialized Groq fallback client (model=qwen/qwen3.8-27b, timeout=25s)
+2026-10-25 16:16:33,978 [INFO] [rfp_intelligence.llm.client] [-] Calling Gemini (gemini-flash-lite-latest), attempt 1/3...
+2026-10-25 16:16:33,978 [WARNING] [rfp_intelligence.llm.client] [-] Gemini attempt 1 failed in 0.0ms: [SERVICE_UNAVAILABLE] Gemini is temporarily unavailable (503): 503 UNAVAILABLE: High demand (retryable=True, quota_exhausted=False)
+2026-10-25 16:16:33,979 [WARNING] [rfp_intelligence.llm.client] [-] Executing Groq fallback (qwen/qwen3.8-27b) due to: Gemini is temporarily unavailable (503): 503 UNAVAILABLE: High demand
+2026-10-25 16:16:34,132 [INFO] [httpx] [-] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-10-25 16:16:34,143 [INFO] [rfp_intelligence.llm.client] [-] Groq fallback succeeded in 163.99ms (model=qwen/qwen3.8-27b)
+2026-10-25 16:16:34,385 [INFO] [rfp_intelligence.llm.client] [-] Initialized Groq fallback client (model=qwen/qwen3.8-27b, timeout=25s)
+2026-10-25 16:16:34,386 [INFO] [rfp_intelligence.llm.client] [-] Calling Gemini (gemini-flash-lite-latest), attempt 1/2...
+2026-10-25 16:16:34,386 [WARNING] [rfp_intelligence.llm.client] [-] Gemini attempt 1 failed in 0.0ms: [DEADLINE_EXCEEDED] Gemini request timed out: 504 DEADLINE_EXCEEDED: timed out (retryable=True, quota_exhausted=False)
+2026-10-25 16:16:34,386 [WARNING] [rfp_intelligence.llm.client] [-] Executing Groq fallback (qwen/qwen3.8-27b) due to: Gemini request timed out: 504 DEADLINE_EXCEEDED: timed out
+2026-10-25 16:16:34,521 [INFO] [httpx] [-] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-10-25 16:16:34,521 [INFO] [rfp_intelligence.llm.client] [-] Groq fallback succeeded in 135.05ms (model=qwen/qwen3.8-27b)
+2026-10-25 16:16:34,764 [INFO] [rfp_intelligence.llm.client] [-] Initialized Groq fallback client (model=qwen/qwen3.8-27b, timeout=25s)
+2026-10-25 16:16:34,764 [INFO] [rfp_intelligence.llm.client] [-] Calling Gemini (gemini-flash-lite-latest), attempt 1/4...
+2026-10-25 16:16:34,764 [WARNING] [rfp_intelligence.llm.client] [-] Gemini attempt 1 failed in 0.0ms: [QUOTA_EXHAUSTED] Gemini 429: 429 RESOURCE_EXHAUSTED: GenerateRequestsPerDayPerProjectPerModel-FreeTier limit: 20 (retryable=False, quota_exhausted=True)
+2026-10-25 16:16:34,765 [WARNING] [rfp_intelligence.llm.client] [-] Executing Groq fallback (qwen/qwen3.8-27b) due to: Gemini 429: 429 RESOURCE_EXHAUSTED: GenerateRequestsPerDayPerProjectPerModel-FreeTier limit: 20
+2026-10-25 16:16:34,909 [INFO] [httpx] [-] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-10-25 16:16:34,910 [INFO] [rfp_intelligence.llm.client] [-] Groq fallback succeeded in 144.73ms (model=qwen/qwen3.8-27b)
+2026-10-25 16:16:35,655 [INFO] [rfp_intelligence.llm.client] [-] Initialized Gemini client (model=gemini-flash-lite-latest, per-attempt timeout=25s)
+2026-10-25 16:16:35,913 [INFO] [rfp_intelligence.llm.client] [-] Initialized Groq fallback client (model=qwen/qwen3.8-27b, timeout=25s)
+2026-10-25 16:16:36,182 [INFO] [rfp_intelligence.llm.client] [-] Initialized Groq fallback client (model=qwen/qwen3.8-27b, timeout=25s)
+2026-10-25 16:16:36,182 [INFO] [rfp_intelligence.llm.client] [-] Calling Gemini (gemini-flash-lite-latest), attempt 1/2...
+2026-10-25 16:16:36,182 [WARNING] [rfp_intelligence.llm.client] [-] Gemini attempt 1 failed in 0.0ms: [UNKNOWN] Gemini invocation failed: 500 Internal Server Error (retryable=False, quota_exhausted=False)
+2026-10-25 16:16:36,182 [WARNING] [rfp_intelligence.llm.client] [-] Executing Groq fallback (qwen/qwen3.8-27b) due to: Gemini invocation failed: 500 Internal Server Error
+2026-10-25 16:16:36,331 [INFO] [httpx] [-] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-10-25 16:16:36,333 [INFO] [rfp_intelligence.llm.client] [-] Groq fallback succeeded in 150.48ms (model=qwen/qwen3.8-27b)
+2026-10-25 16:16:37,088 [INFO] [rfp_intelligence.llm.client] [-] Initialized Gemini client (model=gemini-flash-lite-latest, per-attempt timeout=25s)
+2026-10-25 16:16:37,341 [INFO] [rfp_intelligence.llm.client] [-] Initialized Groq fallback client (model=qwen/qwen3.8-27b, timeout=25s)
+2026-10-25 16:17:57,603 [INFO] [rfp_intelligence.llm.client] [-] Initialized Groq fallback client (model=qwen/qwen3.8-27b, timeout=25s)
+2026-10-25 16:17:57,604 [INFO] [rfp_intelligence.llm.client] [-] Calling Gemini (gemini-flash-lite-latest), attempt 1/2...
+2026-10-25 16:17:57,604 [INFO] [rfp_intelligence.llm.client] [-] Gemini call succeeded (0.53ms, model=gemini-flash-lite-latest)
+2026-10-25 16:17:57,922 [INFO] [rfp_intelligence.llm.client] [-] Initialized Groq fallback client (model=qwen/qwen3.8-27b, timeout=25s)
+2026-10-25 16:17:57,923 [INFO] [rfp_intelligence.llm.client] [-] Calling Gemini (gemini-flash-lite-latest), attempt 1/3...
+2026-10-25 16:17:57,923 [WARNING] [rfp_intelligence.llm.client] [-] Gemini attempt 1 failed in 0.0ms: [SERVICE_UNAVAILABLE] Gemini is temporarily unavailable (503): 503 UNAVAILABLE: The model is overloaded. Please try again later. (retryable=True, quota_exhausted=False)
+2026-10-25 16:17:57,923 [WARNING] [rfp_intelligence.llm.client] [-] Executing Groq fallback (qwen/qwen3.8-27b) due to: Gemini is temporarily unavailable (503): 503 UNAVAILABLE: The model is overloaded. Please try again later.
+2026-10-25 16:17:58,228 [INFO] [httpx] [-] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-10-25 16:17:59,252 [INFO] [rfp_intelligence.llm.client] [-] Initialized Groq fallback client (model=qwen/qwen3.8-27b, timeout=25s)
+2026-10-25 16:17:59,253 [INFO] [rfp_intelligence.llm.client] [-] Calling Gemini (gemini-flash-lite-latest), attempt 1/3...
+2026-10-25 16:17:59,253 [WARNING] [rfp_intelligence.llm.client] [-] Gemini attempt 1 failed in 0.0ms: [SERVICE_UNAVAILABLE] Gemini is temporarily unavailable (503): 503 UNAVAILABLE: High demand (retryable=True, quota_exhausted=False)
+2026-10-25 16:17:59,253 [WARNING] [rfp_intelligence.llm.client] [-] Executing Groq fallback (qwen/qwen3.8-27b) due to: Gemini is temporarily unavailable (503): 503 UNAVAILABLE: High demand
+2026-10-25 16:17:59,407 [INFO] [httpx] [-] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-10-25 16:17:59,421 [INFO] [rfp_intelligence.llm.client] [-] Groq fallback succeeded in 168.12ms (model=qwen/qwen3.8-27b)
+2026-10-25 16:17:59,766 [INFO] [rfp_intelligence.llm.client] [-] Initialized Groq fallback client (model=qwen/qwen3.8-27b, timeout=25s)
+2026-10-25 16:17:59,767 [INFO] [rfp_intelligence.llm.client] [-] Calling Gemini (gemini-flash-lite-latest), attempt 1/2...
+2026-10-25 16:17:59,767 [WARNING] [rfp_intelligence.llm.client] [-] Gemini attempt 1 failed in 0.0ms: [DEADLINE_EXCEEDED] Gemini request timed out: 504 DEADLINE_EXCEEDED: timed out (retryable=True, quota_exhausted=False)
+2026-10-25 16:17:59,767 [WARNING] [rfp_intelligence.llm.client] [-] Executing Groq fallback (qwen/qwen3.8-27b) due to: Gemini request timed out: 504 DEADLINE_EXCEEDED: timed out
+2026-10-25 16:17:59,930 [INFO] [httpx] [-] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-10-25 16:17:59,930 [INFO] [rfp_intelligence.llm.client] [-] Groq fallback succeeded in 163.51ms (model=qwen/qwen3.8-27b)
+2026-10-25 16:18:00,249 [INFO] [rfp_intelligence.llm.client] [-] Initialized Groq fallback client (model=qwen/qwen3.8-27b, timeout=25s)
+2026-10-25 16:18:00,250 [INFO] [rfp_intelligence.llm.client] [-] Calling Gemini (gemini-flash-lite-latest), attempt 1/4...
+2026-10-25 16:18:00,250 [WARNING] [rfp_intelligence.llm.client] [-] Gemini attempt 1 failed in 0.0ms: [QUOTA_EXHAUSTED] Gemini 429: 429 RESOURCE_EXHAUSTED: GenerateRequestsPerDayPerProjectPerModel-FreeTier limit: 20 (retryable=False, quota_exhausted=True)
+2026-10-25 16:18:00,250 [WARNING] [rfp_intelligence.llm.client] [-] Executing Groq fallback (qwen/qwen3.8-27b) due to: Gemini 429: 429 RESOURCE_EXHAUSTED: GenerateRequestsPerDayPerProjectPerModel-FreeTier limit: 20
+2026-10-25 16:18:00,398 [INFO] [httpx] [-] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-10-25 16:18:00,399 [INFO] [rfp_intelligence.llm.client] [-] Groq fallback succeeded in 149.09ms (model=qwen/qwen3.8-27b)
+2026-10-25 16:18:00,407 [INFO] [rfp_intelligence.llm.client] [-] Calling Gemini (gemini-flash-lite-latest), attempt 1/2...
+2026-10-25 16:18:00,407 [WARNING] [rfp_intelligence.llm.client] [-] Gemini attempt 1 failed in 0.52ms: [DEADLINE_EXCEEDED] Gemini request timed out: 504 DEADLINE_EXCEEDED: timed out (retryable=True, quota_exhausted=False)
+2026-10-25 16:18:00,407 [WARNING] [rfp_intelligence.llm.client] [-] Executing Groq fallback (qwen/qwen3.8-27b) due to: Gemini request timed out: 504 DEADLINE_EXCEEDED: timed out
+2026-10-25 16:18:00,407 [INFO] [rfp_intelligence.llm.client] [-] Groq fallback succeeded in 0.0ms (model=qwen/qwen3.8-27b)
+2026-10-25 16:18:00,717 [INFO] [rfp_intelligence.llm.client] [-] Initialized Groq fallback client (model=qwen/qwen3.8-27b, timeout=25s)
+2026-10-25 16:18:00,718 [INFO] [rfp_intelligence.llm.client] [-] Calling Gemini (gemini-flash-lite-latest), attempt 1/2...
+2026-10-25 16:18:00,718 [WARNING] [rfp_intelligence.llm.client] [-] Gemini attempt 1 failed in 0.0ms: [UNKNOWN] Gemini invocation failed: 500 Internal Server Error (retryable=False, quota_exhausted=False)
+2026-10-25 16:18:00,718 [WARNING] [rfp_intelligence.llm.client] [-] Executing Groq fallback (qwen/qwen3.8-27b) due to: Gemini invocation failed: 500 Internal Server Error
+2026-10-25 16:18:00,871 [INFO] [httpx] [-] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-10-25 16:18:00,872 [INFO] [rfp_intelligence.llm.client] [-] Groq fallback succeeded in 153.76ms (model=qwen/qwen3.8-27b)
+2026-10-25 16:18:01,830 [INFO] [rfp_intelligence.llm.client] [-] Initialized Gemini client (model=gemini-flash-lite-latest, per-attempt timeout=25s)
+2026-10-25 16:18:02,147 [INFO] [rfp_intelligence.llm.client] [-] Initialized Groq fallback client (model=qwen/qwen3.8-27b, timeout=25s)
+2026-10-25 16:18:02,714 [INFO] [rfp_intelligence.search.vector_store] [-] Sentence-transformers not installed; using built-in Chroma ONNX all-MiniLM-L6-v2.
+2026-10-25 16:18:02,724 [INFO] [rfp_intelligence.search.keyword_store] [-] Loaded BM25 index with 90 documents.
+2026-10-25 16:18:04,677 [INFO] [rfp_intelligence.llm.client] [-] Initialized Gemini client (model=gemini-flash-lite-latest, per-attempt timeout=25s)
+2026-10-25 16:18:04,996 [INFO] [rfp_intelligence.llm.client] [-] Initialized Groq fallback client (model=qwen/qwen3.8-27b, timeout=25s)
+2026-10-25 16:18:05,013 [INFO] [rfp_intelligence.api] [-] Initiating extraction for bid='BidTest' (run_id=-, force=False)
+2026-10-25 16:18:05,033 [INFO] [rfp_intelligence.api] [-] Serving cached extraction for bid='BidTest' from C:\Users\kulde\AppData\Local\Temp\pytest-of-kulde\pytest-63\test_extraction_disk_cache0\BidTest.json
+2026-10-25 16:18:54,126 [INFO] [rfp_intelligence.llm.client] [-] Initialized Groq fallback client (model=qwen/qwen3.8-27b, timeout=25s)
+2026-10-25 16:18:54,126 [INFO] [rfp_intelligence.llm.client] [-] Calling Gemini (gemini-flash-lite-latest), attempt 1/2...
+2026-10-25 16:18:54,127 [INFO] [rfp_intelligence.llm.client] [-] Gemini call succeeded (0.0ms, model=gemini-flash-lite-latest)
+2026-10-25 16:18:54,130 [INFO] [rfp_intelligence.llm.client] [-] Calling Gemini (gemini-flash-lite-latest), attempt 1/3...
+2026-10-25 16:18:54,131 [WARNING] [rfp_intelligence.llm.client] [-] Gemini attempt 1 failed in 0.0ms: [SERVICE_UNAVAILABLE] Gemini is temporarily unavailable (503): 503 UNAVAILABLE: The model is overloaded. Please try again later. (retryable=True, quota_exhausted=False)
+2026-10-25 16:18:54,131 [INFO] [rfp_intelligence.llm.client] [-] Retrying Gemini in 0.01s (attempt 2)...
+2026-10-25 16:18:54,141 [INFO] [rfp_intelligence.llm.client] [-] Calling Gemini (gemini-flash-lite-latest), attempt 2/3...
+2026-10-25 16:18:54,141 [INFO] [rfp_intelligence.llm.client] [-] Gemini call succeeded (10.96ms, model=gemini-flash-lite-latest)
+2026-10-25 16:18:54,143 [INFO] [rfp_intelligence.llm.client] [-] Calling Gemini (gemini-flash-lite-latest), attempt 1/3...
+2026-10-25 16:18:54,143 [WARNING] [rfp_intelligence.llm.client] [-] Gemini attempt 1 failed in 0.0ms: [SERVICE_UNAVAILABLE] Gemini is temporarily unavailable (503): 503 UNAVAILABLE: High demand (retryable=True, quota_exhausted=False)
+2026-10-25 16:18:54,143 [INFO] [rfp_intelligence.llm.client] [-] Retrying Gemini in 0.01s (attempt 2)...
+2026-10-25 16:18:54,154 [INFO] [rfp_intelligence.llm.client] [-] Calling Gemini (gemini-flash-lite-latest), attempt 2/3...
+2026-10-25 16:18:54,154 [WARNING] [rfp_intelligence.llm.client] [-] Gemini attempt 2 failed in 10.85ms: [SERVICE_UNAVAILABLE] Gemini is temporarily unavailable (503): 503 UNAVAILABLE: High demand (retryable=True, quota_exhausted=False)
+2026-10-25 16:18:54,154 [INFO] [rfp_intelligence.llm.client] [-] Retrying Gemini in 0.01s (attempt 3)...
+2026-10-25 16:18:54,165 [INFO] [rfp_intelligence.llm.client] [-] Calling Gemini (gemini-flash-lite-latest), attempt 3/3...
+2026-10-25 16:18:54,165 [WARNING] [rfp_intelligence.llm.client] [-] Gemini attempt 3 failed in 21.5ms: [SERVICE_UNAVAILABLE] Gemini is temporarily unavailable (503): 503 UNAVAILABLE: High demand (retryable=True, quota_exhausted=False)
+2026-10-25 16:18:54,168 [INFO] [rfp_intelligence.llm.client] [-] Calling Gemini (gemini-flash-lite-latest), attempt 1/2...
+2026-10-25 16:18:54,168 [WARNING] [rfp_intelligence.llm.client] [-] Gemini attempt 1 failed in 0.52ms: [DEADLINE_EXCEEDED] Gemini request timed out: 504 DEADLINE_EXCEEDED: timed out (retryable=True, quota_exhausted=False)
+2026-10-25 16:18:54,168 [INFO] [rfp_intelligence.llm.client] [-] Retrying Gemini in 0.01s (attempt 2)...
+2026-10-25 16:18:54,179 [INFO] [rfp_intelligence.llm.client] [-] Calling Gemini (gemini-flash-lite-latest), attempt 2/2...
+2026-10-25 16:18:54,179 [WARNING] [rfp_intelligence.llm.client] [-] Gemini attempt 2 failed in 11.16ms: [DEADLINE_EXCEEDED] Gemini request timed out: 504 DEADLINE_EXCEEDED: timed out (retryable=True, quota_exhausted=False)
+2026-10-25 16:18:54,181 [INFO] [rfp_intelligence.llm.client] [-] Calling Gemini (gemini-flash-lite-latest), attempt 1/4...
+2026-10-25 16:18:54,181 [WARNING] [rfp_intelligence.llm.client] [-] Gemini attempt 1 failed in 0.0ms: [QUOTA_EXHAUSTED] Gemini 429: 429 RESOURCE_EXHAUSTED: GenerateRequestsPerDayPerProjectPerModel-FreeTier limit: 20 (retryable=False, quota_exhausted=True)
+2026-10-25 16:18:54,181 [ERROR] [rfp_intelligence.llm.client] [-] Failing fast on Gemini QUOTA_EXHAUSTED: Gemini 429: 429 RESOURCE_EXHAUSTED: GenerateRequestsPerDayPerProjectPerModel-FreeTier limit: 20
+2026-10-25 16:18:54,185 [INFO] [rfp_intelligence.llm.client] [-] Calling Gemini (gemini-flash-lite-latest), attempt 1/2...
+2026-10-25 16:18:54,185 [WARNING] [rfp_intelligence.llm.client] [-] Gemini attempt 1 failed in 0.0ms: [DEADLINE_EXCEEDED] Gemini request timed out: 504 DEADLINE_EXCEEDED: timed out (retryable=True, quota_exhausted=False)
+2026-10-25 16:18:54,185 [WARNING] [rfp_intelligence.llm.client] [-] Executing Groq fallback (qwen/qwen3.8-27b) due to: Gemini request timed out: 504 DEADLINE_EXCEEDED: timed out
+2026-10-25 16:18:54,185 [INFO] [rfp_intelligence.llm.client] [-] Groq fallback succeeded in 0.0ms (model=qwen/qwen3.8-27b)
+2026-10-25 16:18:54,187 [INFO] [rfp_intelligence.llm.client] [-] Calling Gemini (gemini-flash-lite-latest), attempt 1/2...
+2026-10-25 16:18:54,187 [WARNING] [rfp_intelligence.llm.client] [-] Gemini attempt 1 failed in 0.0ms: [UNKNOWN] Gemini invocation failed: 500 Internal Server Error (retryable=False, quota_exhausted=False)
+2026-10-25 16:18:54,187 [ERROR] [rfp_intelligence.llm.client] [-] Failing fast on Gemini UNKNOWN: Gemini invocation failed: 500 Internal Server Error
+2026-10-25 16:18:54,965 [INFO] [rfp_intelligence.llm.client] [-] Initialized Gemini client (model=gemini-flash-lite-latest, per-attempt timeout=25s)
+2026-10-25 16:18:55,226 [INFO] [rfp_intelligence.llm.client] [-] Initialized Groq fallback client (model=qwen/qwen3.8-27b, timeout=25s)
+2026-10-25 16:18:55,732 [INFO] [rfp_intelligence.search.vector_store] [-] Sentence-transformers not installed; using built-in Chroma ONNX all-MiniLM-L6-v2.
+2026-10-25 16:18:55,738 [INFO] [rfp_intelligence.search.keyword_store] [-] Loaded BM25 index with 90 documents.
+2026-10-25 16:18:57,220 [INFO] [rfp_intelligence.llm.client] [-] Initialized Gemini client (model=gemini-flash-lite-latest, per-attempt timeout=25s)
+2026-10-25 16:18:57,483 [INFO] [rfp_intelligence.llm.client] [-] Initialized Groq fallback client (model=qwen/qwen3.8-27b, timeout=25s)
+2026-10-25 16:18:57,495 [INFO] [rfp_intelligence.api] [-] Initiating extraction for bid='BidTest' (run_id=-, force=False)
+2026-10-25 16:18:57,501 [INFO] [rfp_intelligence.api] [-] Serving cached extraction for bid='BidTest' from C:\Users\kulde\AppData\Local\Temp\pytest-of-kulde\pytest-64\test_extraction_disk_cache0\BidTest.json
+2026-10-25 16:19:17,529 [INFO] [rfp_intelligence.search.vector_store] [-] Sentence-transformers not installed; using built-in Chroma ONNX all-MiniLM-L6-v2.
+2026-10-25 16:19:17,536 [INFO] [rfp_intelligence.search.keyword_store] [-] Loaded BM25 index with 90 documents.
+2026-10-25 16:19:20,464 [INFO] [rfp_intelligence.llm.client] [-] Initialized Gemini client (model=gemini-flash-lite-latest, per-attempt timeout=25s)
+2026-10-25 16:19:20,786 [INFO] [rfp_intelligence.llm.client] [-] Initialized Groq fallback client (model=qwen/qwen3.8-27b, timeout=25s)
+2026-10-25 16:19:21,590 [INFO] [rfp_intelligence.search.vector_store] [-] Sentence-transformers not installed; using built-in Chroma ONNX all-MiniLM-L6-v2.
+2026-10-25 16:19:21,596 [INFO] [rfp_intelligence.search.keyword_store] [-] Loaded BM25 index with 90 documents.
+2026-10-25 16:19:26,695 [INFO] [rfp_intelligence.agents.addendum] [-] Reconciled Due Date in Bid1: 'June 27, 2024 14:00:00 CST' -> 'July 9, 2024 at 2:00 PM CST'
+2026-10-25 16:19:26,695 [INFO] [rfp_intelligence.agents.addendum] [-] Reconciled Installation in Bid1: 'Standard device delivery and deployment' -> 'White glove services, etching, and asset tagging required'
+2026-10-25 16:19:26,733 [INFO] [rfp_intelligence.search.vector_store] [-] Sentence-transformers not installed; using built-in Chroma ONNX all-MiniLM-L6-v2.
+2026-10-25 16:19:26,739 [INFO] [rfp_intelligence.search.keyword_store] [-] Loaded BM25 index with 90 documents.
+2026-10-25 16:19:31,247 [INFO] [rfp_intelligence.agents.addendum] [-] No addendum chunks found for Bid2. Skipping reconciliation.
+2026-10-25 16:19:31,306 [INFO] [rfp_intelligence.search.vector_store] [-] Sentence-transformers not installed; using built-in Chroma ONNX all-MiniLM-L6-v2.
+2026-10-25 16:19:31,313 [INFO] [rfp_intelligence.search.keyword_store] [-] Loaded BM25 index with 90 documents.
+2026-10-25 16:19:31,324 [INFO] [rfp_intelligence.agents.retrieval] [-] Target bid resolution: requested='Bid1', effective='Bid1', target_bids=['Bid1'], is_comparison=False
+2026-10-25 16:19:32,366 [INFO] [rfp_intelligence.search.vector_store] [-] Sentence-transformers not installed; using built-in Chroma ONNX all-MiniLM-L6-v2.
+2026-10-25 16:19:32,371 [INFO] [rfp_intelligence.search.keyword_store] [-] Loaded BM25 index with 90 documents.
+2026-10-25 16:19:32,371 [INFO] [rfp_intelligence.ingestion.pipeline] [-] Processing bid 'Bid1' in D:\RFP-Intelligence-Platform\data\raw\Bid1 (force=False)...
+2026-10-25 16:19:32,390 [INFO] [rfp_intelligence.ingestion.pipeline] [-] Bid 'Bid1' processed: 0 files processed, 4 skipped, 0 chunks generated.
+2026-10-25 16:19:35,938 [INFO] [rfp_intelligence.api] [399b1fdf-01ce-4cd9-8b32-bc6239e21e34] Started POST /upload
+2026-10-25 16:19:35,941 [INFO] [rfp_intelligence.api] [399b1fdf-01ce-4cd9-8b32-bc6239e21e34] Processing upload for file='Bid3_Test.zip', bid_id='None', overwrite=False
+2026-10-25 16:19:35,944 [INFO] [rfp_intelligence.api] [399b1fdf-01ce-4cd9-8b32-bc6239e21e34] Successfully extracted 1 files into C:\Users\kulde\AppData\Local\Temp\pytest-of-kulde\pytest-65\test_canonical_bid_id_derivati0\raw\Bid3_Test
+2026-10-25 16:19:35,944 [INFO] [rfp_intelligence.api] [399b1fdf-01ce-4cd9-8b32-bc6239e21e34] Completed POST /upload status=200 in 6.17ms
+2026-10-25 16:19:35,945 [INFO] [httpx] [-] HTTP Request: POST http://testserver/upload "HTTP/1.1 200 OK"
+2026-10-25 16:19:35,953 [INFO] [rfp_intelligence.api] [05ab0b9a-0563-4fc3-8682-ffd7fdedff06] Started POST /upload
+2026-10-25 16:19:35,954 [INFO] [rfp_intelligence.api] [05ab0b9a-0563-4fc3-8682-ffd7fdedff06] Processing upload for file='archive.zip', bid_id='Custom_Bid_99', overwrite=False
+2026-10-25 16:19:35,957 [INFO] [rfp_intelligence.api] [05ab0b9a-0563-4fc3-8682-ffd7fdedff06] Successfully extracted 1 files into C:\Users\kulde\AppData\Local\Temp\pytest-of-kulde\pytest-65\test_canonical_bid_id_explicit0\raw\Custom_Bid_99
+2026-10-25 16:19:35,957 [INFO] [rfp_intelligence.api] [05ab0b9a-0563-4fc3-8682-ffd7fdedff06] Completed POST /upload status=200 in 4.5ms
+2026-10-25 16:19:35,958 [INFO] [httpx] [-] HTTP Request: POST http://testserver/upload "HTTP/1.1 200 OK"
+2026-10-25 16:19:36,000 [INFO] [rfp_intelligence.api] [9599560b-c160-4573-b089-510700f7b981] Started POST /extract
+2026-10-25 16:19:36,002 [INFO] [rfp_intelligence.api] [9599560b-c160-4573-b089-510700f7b981] Initiating extraction for bid='Bid_Pending' (run_id=9599560b-c160-4573-b089-510700f7b981, force=False)
+2026-10-25 16:19:36,004 [INFO] [rfp_intelligence.api] [9599560b-c160-4573-b089-510700f7b981] Completed POST /extract status=400 in 4.29ms
+2026-10-25 16:19:36,005 [INFO] [httpx] [-] HTTP Request: POST http://testserver/extract "HTTP/1.1 400 Bad Request"
+2026-10-25 16:19:36,007 [INFO] [rfp_intelligence.api] [a1f2a5a3-94fd-49e0-824c-34ae1ead2c18] Started GET /search
+2026-10-25 16:19:36,014 [INFO] [rfp_intelligence.api] [a1f2a5a3-94fd-49e0-824c-34ae1ead2c18] Completed GET /search status=400 in 7.0ms
+2026-10-25 16:19:36,015 [INFO] [httpx] [-] HTTP Request: GET http://testserver/search?q=warranty+terms&bid_id=Bid_Pending "HTTP/1.1 400 Bad Request"
+2026-10-25 16:19:36,017 [INFO] [rfp_intelligence.api] [6dd7ada7-f97a-43e7-b23e-bf421d1f1d9c] Started POST /ask
+2026-10-25 16:19:36,019 [INFO] [rfp_intelligence.api] [6dd7ada7-f97a-43e7-b23e-bf421d1f1d9c] Initiating Q&A for question='What is due date?' target_bid='Bid_Pending' (run_id=6dd7ada7-f97a-43e7-b23e-bf421d1f1d9c)
+2026-10-25 16:19:36,021 [INFO] [rfp_intelligence.api] [6dd7ada7-f97a-43e7-b23e-bf421d1f1d9c] Completed POST /ask status=400 in 4.0ms
+2026-10-25 16:19:36,022 [INFO] [httpx] [-] HTTP Request: POST http://testserver/ask "HTTP/1.1 400 Bad Request"
+2026-10-25 16:19:36,026 [INFO] [rfp_intelligence.api] [569cca31-600e-4215-8bed-b9c3cbddfb29] Started GET /bids
+2026-10-25 16:19:36,031 [INFO] [rfp_intelligence.api] [569cca31-600e-4215-8bed-b9c3cbddfb29] Completed GET /bids status=200 in 5.52ms
+2026-10-25 16:19:36,032 [INFO] [httpx] [-] HTTP Request: GET http://testserver/bids "HTTP/1.1 200 OK"
+2026-10-25 16:19:36,299 [INFO] [rfp_intelligence.api] [dec8e325-ec97-4421-ab1d-619d8c2a8822] Started GET /bids
+2026-10-25 16:19:36,304 [INFO] [rfp_intelligence.api] [dec8e325-ec97-4421-ab1d-619d8c2a8822] Completed GET /bids status=200 in 4.99ms
+2026-10-25 16:19:36,305 [INFO] [httpx] [-] HTTP Request: GET http://127.0.0.1:8000/bids "HTTP/1.1 200 OK"
+2026-10-25 16:19:36,321 [INFO] [rfp_intelligence.search.vector_store] [-] Sentence-transformers not installed; using built-in Chroma ONNX all-MiniLM-L6-v2.
+2026-10-25 16:19:36,326 [INFO] [rfp_intelligence.search.keyword_store] [-] Loaded BM25 index with 90 documents.
+2026-10-25 16:19:36,622 [INFO] [rfp_intelligence.search.vector_store] [-] Upserted 2 chunks into ChromaDB.
+2026-10-25 16:19:36,643 [INFO] [rfp_intelligence.search.keyword_store] [-] BM25 index updated with 2 chunks (total: 92).
+2026-10-25 16:19:36,644 [INFO] [rfp_intelligence.search.hybrid_retriever] [-] HybridRetriever successfully indexed 2 chunks.
+2026-10-25 16:19:36,962 [INFO] [rfp_intelligence.agents.retrieval] [-] Target bid resolution: requested='Bid1', effective='Bid1', target_bids=['Bid1'], is_comparison=False
+2026-10-25 16:19:38,003 [INFO] [rfp_intelligence.agents.retrieval] [-] Target bid resolution: requested='All', effective='None', target_bids=['Bid1', 'Bid2', 'Bid3_Test'], is_comparison=True
+2026-10-25 16:19:39,835 [INFO] [rfp_intelligence.api] [54322bb7-ee0f-4ba7-9574-d226058f6676] Started GET /health
+2026-10-25 16:19:39,838 [INFO] [rfp_intelligence.api] [54322bb7-ee0f-4ba7-9574-d226058f6676] Completed GET /health status=200 in 2.78ms
+2026-10-25 16:19:39,838 [INFO] [httpx] [-] HTTP Request: GET http://127.0.0.1:8000/health "HTTP/1.1 200 OK"
+2026-10-25 16:19:40,088 [INFO] [rfp_intelligence.api] [05edbbfe-569e-47bb-87ee-188f5f857f40] Started GET /bids
+2026-10-25 16:19:40,091 [INFO] [rfp_intelligence.api] [05edbbfe-569e-47bb-87ee-188f5f857f40] Completed GET /bids status=200 in 3.25ms
+2026-10-25 16:19:40,093 [INFO] [httpx] [-] HTTP Request: GET http://127.0.0.1:8000/bids "HTTP/1.1 200 OK"
+2026-10-25 16:19:40,352 [INFO] [rfp_intelligence.api] [4dc54616-a22c-44eb-bc70-db98c464cbe8] Started GET /bids
+2026-10-25 16:19:40,357 [INFO] [rfp_intelligence.api] [4dc54616-a22c-44eb-bc70-db98c464cbe8] Completed GET /bids status=200 in 4.66ms
+2026-10-25 16:19:40,357 [INFO] [httpx] [-] HTTP Request: GET http://127.0.0.1:8000/bids "HTTP/1.1 200 OK"
+2026-10-25 16:19:40,665 [INFO] [rfp_intelligence.api] [8e556953-7fe3-4dab-a492-bbacabd18ba1] Started GET /bids
+2026-10-25 16:19:40,669 [INFO] [rfp_intelligence.api] [8e556953-7fe3-4dab-a492-bbacabd18ba1] Completed GET /bids status=200 in 3.61ms
+2026-10-25 16:19:40,670 [INFO] [httpx] [-] HTTP Request: GET http://127.0.0.1:8000/bids "HTTP/1.1 200 OK"
+2026-10-25 16:19:40,964 [INFO] [rfp_intelligence.api] [35978de2-538d-4d80-8e18-1f13e5e99b96] Started GET /bids
+2026-10-25 16:19:40,967 [INFO] [rfp_intelligence.api] [35978de2-538d-4d80-8e18-1f13e5e99b96] Completed GET /bids status=200 in 3.3ms
+2026-10-25 16:19:40,969 [INFO] [httpx] [-] HTTP Request: GET http://127.0.0.1:8000/bids "HTTP/1.1 200 OK"
+2026-10-25 16:19:41,323 [INFO] [rfp_intelligence.api] [68f1acbf-75bb-4298-a68d-f3cbdc53f4cf] Started GET /telemetry/latest
+2026-10-25 16:19:41,324 [INFO] [rfp_intelligence.api] [68f1acbf-75bb-4298-a68d-f3cbdc53f4cf] Completed GET /telemetry/latest status=200 in 3.17ms
+2026-10-25 16:19:41,324 [INFO] [httpx] [-] HTTP Request: GET http://127.0.0.1:8000/telemetry/latest?limit=10 "HTTP/1.1 200 OK"
+2026-10-25 16:19:41,579 [INFO] [rfp_intelligence.api] [6cff75cf-4209-43b9-a8a9-a4ed5e34ff03] Started GET /bids
+2026-10-25 16:19:41,583 [INFO] [rfp_intelligence.api] [6cff75cf-4209-43b9-a8a9-a4ed5e34ff03] Completed GET /bids status=200 in 4.02ms
+2026-10-25 16:19:41,584 [INFO] [httpx] [-] HTTP Request: GET http://127.0.0.1:8000/bids "HTTP/1.1 200 OK"
+2026-10-25 16:19:43,245 [WARNING] [rfp_intelligence.ingestion.parser] [-] JA-207652 Student and Staff Computing Devices FINAL.pdf physical p.54: Low text detected (4 chars, 0 images, 262 vector drawings). Attempting OCR fallback...
+2026-10-25 16:19:45,666 [INFO] [rfp_intelligence.ingestion.parser] [-] JA-207652 Student and Staff Computing Devices FINAL.pdf physical p.54: OCR recovered 5552 characters.
+2026-10-25 16:19:47,525 [WARNING] [rfp_intelligence.ingestion.parser] [-] JA-207652 Student and Staff Computing Devices FINAL.pdf physical p.55: Low text detected (0 chars, 0 images, 199 vector drawings). Attempting OCR fallback...
+2026-10-25 16:19:50,928 [INFO] [rfp_intelligence.ingestion.parser] [-] JA-207652 Student and Staff Computing Devices FINAL.pdf physical p.55: OCR recovered 8144 characters.
+2026-10-25 16:19:52,294 [WARNING] [rfp_intelligence.ingestion.parser] [-] JA-207652 Student and Staff Computing Devices FINAL.pdf physical p.56: Low text detected (0 chars, 0 images, 185 vector drawings). Attempting OCR fallback...
+2026-10-25 16:19:54,921 [INFO] [rfp_intelligence.ingestion.parser] [-] JA-207652 Student and Staff Computing Devices FINAL.pdf physical p.56: OCR recovered 6113 characters.
+2026-10-25 16:19:56,535 [WARNING] [rfp_intelligence.ingestion.parser] [-] JA-207652 Student and Staff Computing Devices FINAL.pdf physical p.57: Low text detected (0 chars, 0 images, 198 vector drawings). Attempting OCR fallback...
+2026-10-25 16:19:59,543 [INFO] [rfp_intelligence.ingestion.parser] [-] JA-207652 Student and Staff Computing Devices FINAL.pdf physical p.57: OCR recovered 6770 characters.
+2026-10-25 16:20:01,010 [WARNING] [rfp_intelligence.ingestion.parser] [-] JA-207652 Student and Staff Computing Devices FINAL.pdf physical p.58: Low text detected (0 chars, 0 images, 216 vector drawings). Attempting OCR fallback...
+2026-10-25 16:20:03,687 [INFO] [rfp_intelligence.ingestion.parser] [-] JA-207652 Student and Staff Computing Devices FINAL.pdf physical p.58: OCR recovered 6134 characters.
+2026-10-25 16:20:04,192 [WARNING] [rfp_intelligence.ingestion.parser] [-] JA-207652 Student and Staff Computing Devices FINAL.pdf physical p.59: Low text detected (0 chars, 0 images, 51 vector drawings). Attempting OCR fallback...
+2026-10-25 16:20:05,411 [INFO] [rfp_intelligence.ingestion.parser] [-] JA-207652 Student and Staff Computing Devices FINAL.pdf physical p.59: OCR recovered 2317 characters.
+2026-10-25 16:20:07,092 [WARNING] [rfp_intelligence.ingestion.parser] [-] JA-207652 Student and Staff Computing Devices FINAL.pdf physical p.54: Low text detected (4 chars, 0 images, 262 vector drawings). Attempting OCR fallback...
+2026-10-25 16:20:09,605 [INFO] [rfp_intelligence.ingestion.parser] [-] JA-207652 Student and Staff Computing Devices FINAL.pdf physical p.54: OCR recovered 5552 characters.
+2026-10-25 16:20:11,556 [WARNING] [rfp_intelligence.ingestion.parser] [-] JA-207652 Student and Staff Computing Devices FINAL.pdf physical p.55: Low text detected (0 chars, 0 images, 199 vector drawings). Attempting OCR fallback...
+2026-10-25 16:20:14,962 [INFO] [rfp_intelligence.ingestion.parser] [-] JA-207652 Student and Staff Computing Devices FINAL.pdf physical p.55: OCR recovered 8144 characters.
+2026-10-25 16:20:16,514 [WARNING] [rfp_intelligence.ingestion.parser] [-] JA-207652 Student and Staff Computing Devices FINAL.pdf physical p.56: Low text detected (0 chars, 0 images, 185 vector drawings). Attempting OCR fallback...
+2026-10-25 16:20:19,209 [INFO] [rfp_intelligence.ingestion.parser] [-] JA-207652 Student and Staff Computing Devices FINAL.pdf physical p.56: OCR recovered 6113 characters.
+2026-10-25 16:20:20,805 [WARNING] [rfp_intelligence.ingestion.parser] [-] JA-207652 Student and Staff Computing Devices FINAL.pdf physical p.57: Low text detected (0 chars, 0 images, 198 vector drawings). Attempting OCR fallback...
+2026-10-25 16:20:23,790 [INFO] [rfp_intelligence.ingestion.parser] [-] JA-207652 Student and Staff Computing Devices FINAL.pdf physical p.57: OCR recovered 6770 characters.
+2026-10-25 16:20:25,190 [WARNING] [rfp_intelligence.ingestion.parser] [-] JA-207652 Student and Staff Computing Devices FINAL.pdf physical p.58: Low text detected (0 chars, 0 images, 216 vector drawings). Attempting OCR fallback...
+2026-10-25 16:20:27,947 [INFO] [rfp_intelligence.ingestion.parser] [-] JA-207652 Student and Staff Computing Devices FINAL.pdf physical p.58: OCR recovered 6134 characters.
+2026-10-25 16:20:28,571 [WARNING] [rfp_intelligence.ingestion.parser] [-] JA-207652 Student and Staff Computing Devices FINAL.pdf physical p.59: Low text detected (0 chars, 0 images, 51 vector drawings). Attempting OCR fallback...
+2026-10-25 16:20:29,845 [INFO] [rfp_intelligence.ingestion.parser] [-] JA-207652 Student and Staff Computing Devices FINAL.pdf physical p.59: OCR recovered 2317 characters.
+2026-10-25 16:20:29,955 [WARNING] [rfp_intelligence.ingestion.parser] [-] Skipping empty or missing PDF file: empty.pdf
+2026-10-25 16:20:29,958 [ERROR] [rfp_intelligence.ingestion.parser] [-] Failed to open PDF corrupt.pdf: Failed to open file 'C:\\Users\\kulde\\AppData\\Local\\Temp\\pytest-of-kulde\\pytest-65\\test_empty_and_corrupt_pdf_han0\\corrupt.pdf'.. Skipping corrupt file.
+2026-10-25 16:23:22,881 [INFO] [rfp_intelligence.search.vector_store] [-] Sentence-transformers not installed; using built-in Chroma ONNX all-MiniLM-L6-v2.
+2026-10-25 16:23:22,889 [INFO] [rfp_intelligence.search.keyword_store] [-] Loaded BM25 index with 92 documents.
+2026-10-25 16:23:25,350 [INFO] [rfp_intelligence.llm.client] [-] Initialized Gemini client (model=gemini-flash-lite-latest, per-attempt timeout=25s)
+2026-10-25 16:23:25,842 [INFO] [rfp_intelligence.llm.client] [-] Initialized Groq fallback client (model=qwen/qwen3.8-27b, timeout=25s)
+2026-10-25 16:23:26,040 [INFO] [rfp_intelligence.api] [08aa3bb9-46aa-4599-b0cf-ccb25a48fe0c] Started GET /health
+2026-10-25 16:23:26,043 [INFO] [rfp_intelligence.api] [08aa3bb9-46aa-4599-b0cf-ccb25a48fe0c] Completed GET /health status=200 in 4.83ms
+2026-10-25 16:23:26,317 [INFO] [rfp_intelligence.api] [e64b2c3b-0bfb-4241-98d4-894712375ce4] Started GET /bids
+2026-10-25 16:23:26,322 [INFO] [rfp_intelligence.api] [e64b2c3b-0bfb-4241-98d4-894712375ce4] Completed GET /bids status=200 in 4.98ms
+2026-10-25 16:23:26,610 [INFO] [rfp_intelligence.api] [3296d4d6-06be-4f3c-950d-0395905edddf] Started GET /bids
+2026-10-25 16:23:26,614 [INFO] [rfp_intelligence.api] [3296d4d6-06be-4f3c-950d-0395905edddf] Completed GET /bids status=200 in 3.76ms
+2026-10-25 16:23:26,912 [INFO] [rfp_intelligence.api] [dbe211d4-e2d1-4efc-ad4e-60166ad63141] Started GET /bids
+2026-10-25 16:23:26,920 [INFO] [rfp_intelligence.api] [dbe211d4-e2d1-4efc-ad4e-60166ad63141] Completed GET /bids status=200 in 8.0ms
+2026-10-25 16:23:27,271 [INFO] [rfp_intelligence.api] [72566d55-9ce5-48d0-9aa4-2a1edf3f7116] Started GET /bids
+2026-10-25 16:23:27,281 [INFO] [rfp_intelligence.api] [72566d55-9ce5-48d0-9aa4-2a1edf3f7116] Completed GET /bids status=200 in 9.1ms
+2026-10-25 16:23:28,768 [INFO] [rfp_intelligence.api] [676fa1f1-9b87-4c59-aaea-56cfc6e80416] Started GET /telemetry/latest
+2026-10-25 16:23:28,778 [INFO] [rfp_intelligence.api] [676fa1f1-9b87-4c59-aaea-56cfc6e80416] Completed GET /telemetry/latest status=200 in 10.01ms
+2026-10-25 16:23:50,495 [INFO] [rfp_intelligence.api] [8407524c-635f-45f6-843f-9fae847c12da] Started GET /health
+2026-10-25 16:23:50,497 [INFO] [rfp_intelligence.api] [8407524c-635f-45f6-843f-9fae847c12da] Completed GET /health status=200 in 1.98ms
+2026-10-25 16:23:50,756 [INFO] [rfp_intelligence.api] [4b9e4978-5cc0-455d-bf3a-39c58e59afe7] Started GET /bids
+2026-10-25 16:23:50,764 [INFO] [rfp_intelligence.api] [4b9e4978-5cc0-455d-bf3a-39c58e59afe7] Completed GET /bids status=200 in 8.0ms
+2026-10-25 16:23:51,101 [INFO] [rfp_intelligence.api] [c40631de-57bd-4174-82b5-1507654ff58e] Started GET /bids
+2026-10-25 16:23:51,105 [INFO] [rfp_intelligence.api] [c40631de-57bd-4174-82b5-1507654ff58e] Completed GET /bids status=200 in 4.78ms
+2026-10-25 16:23:51,413 [INFO] [rfp_intelligence.api] [2473fd24-c757-4746-a2d9-6648b077ed1d] Started GET /bids
+2026-10-25 16:23:51,418 [INFO] [rfp_intelligence.api] [2473fd24-c757-4746-a2d9-6648b077ed1d] Completed GET /bids status=200 in 4.33ms
+2026-10-25 16:23:51,758 [INFO] [rfp_intelligence.api] [9eadf4bc-4703-4082-82aa-60f94b36f4ce] Started GET /bids
+2026-10-25 16:23:51,767 [INFO] [rfp_intelligence.api] [9eadf4bc-4703-4082-82aa-60f94b36f4ce] Completed GET /bids status=200 in 9.02ms
+2026-10-25 16:23:52,169 [INFO] [rfp_intelligence.api] [1d6555d2-9c80-4a1f-8f28-e300dca1d901] Started GET /telemetry/latest
+2026-10-25 16:23:52,172 [INFO] [rfp_intelligence.api] [1d6555d2-9c80-4a1f-8f28-e300dca1d901] Completed GET /telemetry/latest status=200 in 3.17ms
+2026-10-25 16:23:54,139 [INFO] [rfp_intelligence.api] [6faf6042-2b2a-47f1-bebd-fbcdefc22297] Started GET /health
+2026-10-25 16:23:54,141 [INFO] [rfp_intelligence.api] [6faf6042-2b2a-47f1-bebd-fbcdefc22297] Completed GET /health status=200 in 2.0ms
+2026-10-25 16:23:54,401 [INFO] [rfp_intelligence.api] [51048e82-bff6-4136-802c-11575071b3bf] Started GET /bids
+2026-10-25 16:23:54,406 [INFO] [rfp_intelligence.api] [51048e82-bff6-4136-802c-11575071b3bf] Completed GET /bids status=200 in 5.0ms
+2026-10-25 16:23:54,620 [INFO] [rfp_intelligence.api] [619e0519-3e7f-42d2-a67f-f5f541241e80] Started GET /bids
+2026-10-25 16:23:54,625 [INFO] [rfp_intelligence.api] [619e0519-3e7f-42d2-a67f-f5f541241e80] Completed GET /bids status=200 in 4.46ms
+2026-10-25 16:23:54,815 [INFO] [rfp_intelligence.api] [17465d02-6a08-4a80-99f2-27a69e39223a] Started GET /bids
+2026-10-25 16:23:54,819 [INFO] [rfp_intelligence.api] [17465d02-6a08-4a80-99f2-27a69e39223a] Completed GET /bids status=200 in 4.0ms
+2026-10-25 16:23:55,027 [INFO] [rfp_intelligence.api] [f3b3edc7-0901-4a58-a81b-9b0467ced051] Started GET /bids
+2026-10-25 16:23:55,032 [INFO] [rfp_intelligence.api] [f3b3edc7-0901-4a58-a81b-9b0467ced051] Completed GET /bids status=200 in 5.06ms
+2026-10-25 16:23:55,260 [INFO] [rfp_intelligence.api] [4dfb7733-166c-44f3-9b0c-69db60a7d898] Started GET /telemetry/latest
+2026-10-25 16:23:55,262 [INFO] [rfp_intelligence.api] [4dfb7733-166c-44f3-9b0c-69db60a7d898] Completed GET /telemetry/latest status=200 in 2.0ms
+2026-10-25 16:24:24,652 [INFO] [rfp_intelligence.api] [a99567da-154e-48df-aea3-8411e2780fc8] Started GET /health
+2026-10-25 16:24:24,654 [INFO] [rfp_intelligence.api] [a99567da-154e-48df-aea3-8411e2780fc8] Completed GET /health status=200 in 2.0ms
+2026-10-25 16:24:24,882 [INFO] [rfp_intelligence.api] [931957ad-2425-44e7-8d80-3e15b69e1122] Started GET /bids
+2026-10-25 16:24:24,886 [INFO] [rfp_intelligence.api] [931957ad-2425-44e7-8d80-3e15b69e1122] Completed GET /bids status=200 in 4.0ms
+2026-10-25 16:24:25,229 [INFO] [rfp_intelligence.api] [94a7f3c5-9477-4c23-a8a6-8a9879f007e2] Started GET /bids
+2026-10-25 16:24:25,235 [INFO] [rfp_intelligence.api] [94a7f3c5-9477-4c23-a8a6-8a9879f007e2] Completed GET /bids status=200 in 6.0ms
+2026-10-25 16:24:25,477 [INFO] [rfp_intelligence.api] [22568cd2-4cee-4f43-b933-1b22ee5f7b6e] Started GET /health
+2026-10-25 16:24:25,480 [INFO] [rfp_intelligence.api] [22568cd2-4cee-4f43-b933-1b22ee5f7b6e] Completed GET /health status=200 in 3.0ms
+2026-10-25 16:24:25,669 [INFO] [rfp_intelligence.api] [54203eb9-60ad-4f16-93c9-f14439664536] Started GET /bids
+2026-10-25 16:24:25,682 [INFO] [rfp_intelligence.api] [54203eb9-60ad-4f16-93c9-f14439664536] Completed GET /bids status=200 in 12.35ms
+2026-10-25 16:24:25,867 [INFO] [rfp_intelligence.api] [876b0aea-55fc-497f-b6ce-cd0658e3569a] Started GET /bids
+2026-10-25 16:24:25,876 [INFO] [rfp_intelligence.api] [876b0aea-55fc-497f-b6ce-cd0658e3569a] Completed GET /bids status=200 in 8.58ms
+2026-10-25 16:24:26,203 [INFO] [rfp_intelligence.api] [cbef5762-d39d-4ece-a7f6-efa991b5e821] Started GET /bids
+2026-10-25 16:24:26,209 [INFO] [rfp_intelligence.api] [cbef5762-d39d-4ece-a7f6-efa991b5e821] Completed GET /bids status=200 in 6.11ms
+2026-10-25 16:24:26,449 [INFO] [rfp_intelligence.api] [c47e99fc-13d6-4bc7-9eab-78fd8ca361f3] Started GET /bids
+2026-10-25 16:24:26,454 [INFO] [rfp_intelligence.api] [c47e99fc-13d6-4bc7-9eab-78fd8ca361f3] Completed GET /bids status=200 in 4.47ms
+2026-10-25 16:24:26,720 [INFO] [rfp_intelligence.api] [ff3429b4-16e5-47ff-b892-9f1c3c48c767] Started GET /bids
+2026-10-25 16:24:26,724 [INFO] [rfp_intelligence.api] [ff3429b4-16e5-47ff-b892-9f1c3c48c767] Completed GET /bids status=200 in 4.22ms
+2026-10-25 16:24:27,065 [INFO] [rfp_intelligence.api] [d886dd64-8cab-4a08-9e41-805d6cfbda5f] Started GET /telemetry/latest
+2026-10-25 16:24:27,067 [INFO] [rfp_intelligence.api] [d886dd64-8cab-4a08-9e41-805d6cfbda5f] Completed GET /telemetry/latest status=200 in 2.14ms
+2026-10-25 16:24:30,653 [INFO] [rfp_intelligence.api] [56ff5fe3-78f8-4d08-a60b-f59c7e972b20] Started GET /health
+2026-10-25 16:24:30,654 [INFO] [rfp_intelligence.api] [56ff5fe3-78f8-4d08-a60b-f59c7e972b20] Completed GET /health status=200 in 1.0ms
+2026-10-25 16:24:30,900 [INFO] [rfp_intelligence.api] [35b089e7-bd50-4b9a-9f64-a5ac6522bdac] Started GET /bids
+2026-10-25 16:24:30,905 [INFO] [rfp_intelligence.api] [35b089e7-bd50-4b9a-9f64-a5ac6522bdac] Completed GET /bids status=200 in 5.02ms
+2026-10-25 16:24:31,173 [INFO] [rfp_intelligence.api] [e4559bf9-a75b-4a53-9a12-f23738563bd5] Started GET /bids
+2026-10-25 16:24:31,176 [INFO] [rfp_intelligence.api] [e4559bf9-a75b-4a53-9a12-f23738563bd5] Completed GET /bids status=200 in 3.01ms
+2026-10-25 16:24:31,440 [INFO] [rfp_intelligence.api] [97634a55-8188-4046-90b1-3d2c1ce04b9c] Started GET /bids
+2026-10-25 16:24:31,443 [INFO] [rfp_intelligence.api] [97634a55-8188-4046-90b1-3d2c1ce04b9c] Completed GET /bids status=200 in 2.98ms
+2026-10-25 16:24:31,742 [INFO] [rfp_intelligence.api] [7e01982f-eb57-46cb-9a1c-113952461e31] Started GET /bids
+2026-10-25 16:24:31,746 [INFO] [rfp_intelligence.api] [7e01982f-eb57-46cb-9a1c-113952461e31] Completed GET /bids status=200 in 4.0ms
+2026-10-25 16:24:32,048 [INFO] [rfp_intelligence.api] [49c853b2-7ef8-481d-b02a-05d27a933d24] Started POST /extract
+2026-10-25 16:24:32,050 [INFO] [rfp_intelligence.api] [49c853b2-7ef8-481d-b02a-05d27a933d24] Initiating extraction for bid='Bid2' (run_id=49c853b2-7ef8-481d-b02a-05d27a933d24, force=False)
+2026-10-25 16:24:36,543 [INFO] [rfp_intelligence.llm.client] [49c853b2-7ef8-481d-b02a-05d27a933d24] Calling Gemini (gemini-flash-lite-latest), attempt 1/2...
+2026-10-25 16:24:36,554 [INFO] [google_genai.models] [49c853b2-7ef8-481d-b02a-05d27a933d24] AFC is enabled with max remote calls: 10.
+2026-10-25 16:24:39,027 [INFO] [httpx] [49c853b2-7ef8-481d-b02a-05d27a933d24] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-lite-latest:generateContent "HTTP/1.1 200 OK"
+2026-10-25 16:24:39,035 [INFO] [rfp_intelligence.llm.client] [49c853b2-7ef8-481d-b02a-05d27a933d24] Gemini call succeeded (2492.04ms, model=gemini-flash-lite-latest)
+2026-10-25 16:24:39,035 [INFO] [rfp_intelligence.llm.client] [49c853b2-7ef8-481d-b02a-05d27a933d24] Calling Gemini (gemini-flash-lite-latest), attempt 1/2...
+2026-10-25 16:24:39,035 [INFO] [google_genai.models] [49c853b2-7ef8-481d-b02a-05d27a933d24] AFC is enabled with max remote calls: 10.
+2026-10-25 16:24:40,951 [INFO] [httpx] [49c853b2-7ef8-481d-b02a-05d27a933d24] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-lite-latest:generateContent "HTTP/1.1 200 OK"
+2026-10-25 16:24:40,952 [INFO] [rfp_intelligence.llm.client] [49c853b2-7ef8-481d-b02a-05d27a933d24] Gemini call succeeded (1916.36ms, model=gemini-flash-lite-latest)
+2026-10-25 16:24:40,953 [INFO] [rfp_intelligence.llm.client] [49c853b2-7ef8-481d-b02a-05d27a933d24] Calling Gemini (gemini-flash-lite-latest), attempt 1/2...
+2026-10-25 16:24:40,953 [INFO] [google_genai.models] [49c853b2-7ef8-481d-b02a-05d27a933d24] AFC is enabled with max remote calls: 10.
+2026-10-25 16:24:43,685 [INFO] [httpx] [49c853b2-7ef8-481d-b02a-05d27a933d24] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-lite-latest:generateContent "HTTP/1.1 200 OK"
+2026-10-25 16:24:43,688 [INFO] [rfp_intelligence.llm.client] [49c853b2-7ef8-481d-b02a-05d27a933d24] Gemini call succeeded (2735.76ms, model=gemini-flash-lite-latest)
+2026-10-25 16:24:43,688 [INFO] [rfp_intelligence.llm.client] [49c853b2-7ef8-481d-b02a-05d27a933d24] Calling Gemini (gemini-flash-lite-latest), attempt 1/2...
+2026-10-25 16:24:43,688 [INFO] [google_genai.models] [49c853b2-7ef8-481d-b02a-05d27a933d24] AFC is enabled with max remote calls: 10.
+2026-10-25 16:24:46,664 [INFO] [httpx] [49c853b2-7ef8-481d-b02a-05d27a933d24] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-lite-latest:generateContent "HTTP/1.1 200 OK"
+2026-10-25 16:24:46,665 [INFO] [rfp_intelligence.llm.client] [49c853b2-7ef8-481d-b02a-05d27a933d24] Gemini call succeeded (2976.64ms, model=gemini-flash-lite-latest)
+2026-10-25 16:24:46,666 [INFO] [rfp_intelligence.agents.addendum] [49c853b2-7ef8-481d-b02a-05d27a933d24] No addendum chunks found for Bid2. Skipping reconciliation.
+2026-10-25 16:24:46,682 [INFO] [rfp_intelligence.api] [49c853b2-7ef8-481d-b02a-05d27a933d24] Saved extraction output to outputs\Bid2.json
+2026-10-25 16:24:46,685 [INFO] [rfp_intelligence.api] [49c853b2-7ef8-481d-b02a-05d27a933d24] Completed POST /extract status=200 in 14637.0ms
+2026-10-25 16:24:46,915 [INFO] [rfp_intelligence.api] [62ff6320-f987-4b91-94d5-9d75b657b4b8] Started GET /telemetry/latest
+2026-10-25 16:24:46,917 [INFO] [rfp_intelligence.api] [62ff6320-f987-4b91-94d5-9d75b657b4b8] Completed GET /telemetry/latest status=200 in 2.0ms
+2026-10-25 16:25:06,879 [INFO] [rfp_intelligence.api] [4cdc2e5e-16ee-448f-bfb7-655780dda1d3] Started GET /health
+2026-10-25 16:25:06,880 [INFO] [rfp_intelligence.api] [4cdc2e5e-16ee-448f-bfb7-655780dda1d3] Completed GET /health status=200 in 1.28ms
+2026-10-25 16:25:07,178 [INFO] [rfp_intelligence.api] [bd5e14cc-ebb5-49c2-a102-b34c58acd7ec] Started GET /bids
+2026-10-25 16:25:07,185 [INFO] [rfp_intelligence.api] [bd5e14cc-ebb5-49c2-a102-b34c58acd7ec] Completed GET /bids status=200 in 7.01ms
+2026-10-25 16:25:07,475 [INFO] [rfp_intelligence.api] [39f5a442-8fbd-4d49-9240-c53eedab528d] Started GET /bids
+2026-10-25 16:25:07,482 [INFO] [rfp_intelligence.api] [39f5a442-8fbd-4d49-9240-c53eedab528d] Completed GET /bids status=200 in 7.35ms
+2026-10-25 16:25:07,770 [INFO] [rfp_intelligence.api] [14e57ced-fe70-408a-b1fa-394d9116a737] Started GET /bids
+2026-10-25 16:25:07,775 [INFO] [rfp_intelligence.api] [14e57ced-fe70-408a-b1fa-394d9116a737] Completed GET /bids status=200 in 5.0ms
+2026-10-25 16:25:08,092 [INFO] [rfp_intelligence.api] [8081618b-1512-426f-824b-442ed92920b1] Started GET /bids
+2026-10-25 16:25:08,096 [INFO] [rfp_intelligence.api] [8081618b-1512-426f-824b-442ed92920b1] Completed GET /bids status=200 in 4.18ms
+2026-10-25 16:25:08,437 [INFO] [rfp_intelligence.api] [7051d429-1cda-42e2-b828-4567d8e98924] Started POST /compliance/go-no-go
+2026-10-25 16:25:08,454 [INFO] [rfp_intelligence.api] [7051d429-1cda-42e2-b828-4567d8e98924] Completed POST /compliance/go-no-go status=200 in 16.24ms
+2026-10-25 16:25:08,760 [INFO] [rfp_intelligence.api] [1e58d0d9-c974-4f1a-94d2-68760fd31a4b] Started GET /telemetry/latest
+2026-10-25 16:25:08,764 [INFO] [rfp_intelligence.api] [1e58d0d9-c974-4f1a-94d2-68760fd31a4b] Completed GET /telemetry/latest status=200 in 3.38ms
+2026-10-25 16:25:17,105 [INFO] [rfp_intelligence.api] [7843e1f3-355d-4620-a5c2-73b260e43cfc] Started GET /health
+2026-10-25 16:25:17,106 [INFO] [rfp_intelligence.api] [7843e1f3-355d-4620-a5c2-73b260e43cfc] Completed GET /health status=200 in 1.04ms
+2026-10-25 16:25:17,357 [INFO] [rfp_intelligence.api] [bc027dd5-737f-4447-aa65-468f25d8be5b] Started GET /bids
+2026-10-25 16:25:17,363 [INFO] [rfp_intelligence.api] [bc027dd5-737f-4447-aa65-468f25d8be5b] Completed GET /bids status=200 in 6.0ms
+2026-10-25 16:25:17,704 [INFO] [rfp_intelligence.api] [6f11d820-77d2-4259-9e58-96aa9550bc52] Started GET /bids
+2026-10-25 16:25:17,712 [INFO] [rfp_intelligence.api] [6f11d820-77d2-4259-9e58-96aa9550bc52] Completed GET /bids status=200 in 8.01ms
+2026-10-25 16:25:17,947 [INFO] [rfp_intelligence.api] [572ee735-b5f2-4292-a0ad-f2cf7ff5e0e3] Started GET /health
+2026-10-25 16:25:17,949 [INFO] [rfp_intelligence.api] [572ee735-b5f2-4292-a0ad-f2cf7ff5e0e3] Completed GET /health status=200 in 2.0ms
+2026-10-25 16:25:18,097 [INFO] [rfp_intelligence.api] [9295577a-413c-4292-839d-47d5542f45ec] Started GET /bids
+2026-10-25 16:25:18,101 [INFO] [rfp_intelligence.api] [9295577a-413c-4292-839d-47d5542f45ec] Completed GET /bids status=200 in 4.18ms
+2026-10-25 16:25:18,300 [INFO] [rfp_intelligence.api] [527c38d7-89e2-43cd-8d2c-0aa0962d180a] Started GET /bids
+2026-10-25 16:25:18,308 [INFO] [rfp_intelligence.api] [527c38d7-89e2-43cd-8d2c-0aa0962d180a] Completed GET /bids status=200 in 8.76ms
+2026-10-25 16:25:18,608 [INFO] [rfp_intelligence.api] [60938a48-bacf-48fd-b080-2b947811117c] Started GET /bids
+2026-10-25 16:25:18,615 [INFO] [rfp_intelligence.api] [60938a48-bacf-48fd-b080-2b947811117c] Completed GET /bids status=200 in 6.74ms
+2026-10-25 16:25:18,903 [INFO] [rfp_intelligence.api] [3d908c32-b4b6-4771-9d89-1a6aca51ed5d] Started GET /bids
+2026-10-25 16:25:18,907 [INFO] [rfp_intelligence.api] [3d908c32-b4b6-4771-9d89-1a6aca51ed5d] Completed GET /bids status=200 in 4.0ms
+2026-10-25 16:25:19,208 [INFO] [rfp_intelligence.api] [2bc4c8eb-4cbe-4eb3-b9ff-7828e582948f] Started GET /bids
+2026-10-25 16:25:19,216 [INFO] [rfp_intelligence.api] [2bc4c8eb-4cbe-4eb3-b9ff-7828e582948f] Completed GET /bids status=200 in 8.52ms
+2026-10-25 16:25:19,524 [INFO] [rfp_intelligence.api] [26e51489-b706-42cf-b5cd-4112359676ca] Started POST /compliance/go-no-go
+2026-10-25 16:25:19,529 [INFO] [rfp_intelligence.api] [26e51489-b706-42cf-b5cd-4112359676ca] Completed POST /compliance/go-no-go status=200 in 4.94ms
+2026-10-25 16:25:19,856 [INFO] [rfp_intelligence.api] [7d456fd3-2425-45e2-91d8-a225581daaff] Started GET /telemetry/latest
+2026-10-25 16:25:19,858 [INFO] [rfp_intelligence.api] [7d456fd3-2425-45e2-91d8-a225581daaff] Completed GET /telemetry/latest status=200 in 2.0ms
+2026-10-25 16:25:26,592 [INFO] [rfp_intelligence.api] [a7828b6c-3d6f-4b4e-add3-fef69c58598b] Started GET /health
+2026-10-25 16:25:26,592 [INFO] [rfp_intelligence.api] [a7828b6c-3d6f-4b4e-add3-fef69c58598b] Completed GET /health status=200 in 0.0ms
+2026-10-25 16:25:26,890 [INFO] [rfp_intelligence.api] [ada4692d-684f-4f1d-a050-2219033dfb40] Started GET /bids
+2026-10-25 16:25:26,895 [INFO] [rfp_intelligence.api] [ada4692d-684f-4f1d-a050-2219033dfb40] Completed GET /bids status=200 in 5.0ms
+2026-10-25 16:25:27,121 [INFO] [rfp_intelligence.api] [7e3e717e-db37-4e75-9c0d-a39437d56e63] Started GET /bids
+2026-10-25 16:25:27,126 [INFO] [rfp_intelligence.api] [7e3e717e-db37-4e75-9c0d-a39437d56e63] Completed GET /bids status=200 in 4.12ms
+2026-10-25 16:25:27,322 [INFO] [rfp_intelligence.api] [06112978-6426-4cee-9524-b444eff0e3bd] Started GET /bids
+2026-10-25 16:25:27,327 [INFO] [rfp_intelligence.api] [06112978-6426-4cee-9524-b444eff0e3bd] Completed GET /bids status=200 in 4.52ms
+2026-10-25 16:25:27,533 [INFO] [rfp_intelligence.api] [77b5d902-dfbb-4086-942b-d92402fe8e52] Started GET /bids
+2026-10-25 16:25:27,537 [INFO] [rfp_intelligence.api] [77b5d902-dfbb-4086-942b-d92402fe8e52] Completed GET /bids status=200 in 4.0ms
+2026-10-25 16:25:27,771 [INFO] [rfp_intelligence.api] [feb17462-aa31-4996-9706-c4043492d634] Started GET /telemetry/latest
+2026-10-25 16:25:27,773 [INFO] [rfp_intelligence.api] [feb17462-aa31-4996-9706-c4043492d634] Completed GET /telemetry/latest status=200 in 2.0ms

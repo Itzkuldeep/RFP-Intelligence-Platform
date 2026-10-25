@@ -1,0 +1,317 @@
+{
+  "bid_id": "Bid4_Test",
+  "fields": {
+    "Bid Number": {
+      "value": "SYN-MLPHL-26-0088",
+      "sources": [
+        {"file": "SYN-MLPHL-26-0088_Request_for_Quotation.pdf", "page": 1, "quote": "Solicitation No. SYN-MLPHL-26-0088 Laboratory Analysis Workstations and Clinical Review Displays"},
+        {"file": "SYN-MLPHL-26-0088_Procurement_Notice.html", "page": null, "quote": "Solicitation No. SYN-MLPHL-26-0088 Type Request for Quotation"}
+      ],
+      "confidence": 1.0, "notes": "",
+      "evidence_ids": ["B4-E01", "B4-E02"],
+      "match_terms": [["SYN-MLPHL-26-0088"]]
+    },
+    "Title": {
+      "value": "Laboratory Analysis Workstations and Clinical Review Displays",
+      "sources": [
+        {"file": "SYN-MLPHL-26-0088_Request_for_Quotation.pdf", "page": 1, "quote": "Solicitation No. SYN-MLPHL-26-0088 Laboratory Analysis Workstations and Clinical Review Displays"}
+      ],
+      "confidence": 1.0, "notes": "",
+      "evidence_ids": ["B4-E01"],
+      "match_terms": [["Laboratory Analysis Workstations"], ["Clinical Review Displays"]]
+    },
+    "Due Date": {
+      "value": "December 3, 2026, 11:00 AM Central Time (CT)",
+      "sources": [
+        {"file": "SYN-MLPHL-26-0088_Request_for_Quotation.pdf", "page": 1, "quote": "Quote Due: December 3, 2026, 11:00 AM Central Time (CT)"},
+        {"file": "SYN-MLPHL-26-0088_Addendum_No_1.pdf", "page": 1, "quote": "A1. No. The quote due date of December 3, 2026, 11:00 AM Central Time (CT) remains unchanged."}
+      ],
+      "confidence": 1.0, "notes": "Trap: Addendum No. 1 mentions the due date only to confirm it is unchanged; no addendum change should be recorded.",
+      "evidence_ids": ["B4-E03", "B4-E06"],
+      "match_terms": [["December 3, 2026", "12/03/2026", "12/3/2026", "2026-12-03", "Dec 3, 2026", "Dec. 3, 2026"], ["11:00 AM", "11:00 a.m.", "11 AM"]]
+    },
+    "Bid Submission Type": {
+      "value": "Email only to quotes@mlphl.example.org (one PDF, max 25 MB, required subject line); hand, mail, fax and portal submissions are rejected",
+      "sources": [
+        {"file": "SYN-MLPHL-26-0088_Request_for_Quotation.pdf", "page": 2, "quote": "Quotes shall be submitted by email only to quotes@mlphl.example.org."},
+        {"file": "SYN-MLPHL-26-0088_Request_for_Quotation.pdf", "page": 2, "quote": "Quotes delivered by hand, mail, fax, or any web portal will be rejected."}
+      ],
+      "confidence": 1.0, "notes": "",
+      "evidence_ids": ["B4-E07", "B4-E08"],
+      "match_terms": [["quotes@mlphl.example.org"], ["email", "e-mail"]]
+    },
+    "Term of Bid": {
+      "value": "Fixed-price agreement with an initial term of 24 months from award and one optional 12-month extension",
+      "sources": [
+        {"file": "SYN-MLPHL-26-0088_Request_for_Quotation.pdf", "page": 5, "quote": "The award will result in a fixed-price agreement with an initial term of twenty-four (24) months from the award date, with one (1) optional twelve (12) month extension at the District's discretion."}
+      ],
+      "confidence": 1.0, "notes": "",
+      "evidence_ids": ["B4-E09"],
+      "match_terms": [["24", "twenty-four"], ["12", "twelve"]]
+    },
+    "Pre Bid Meeting": {
+      "value": null,
+      "sources": [],
+      "confidence": 0.0,
+      "notes": "Not found in documents. No Bid4_Test document schedules or mentions a pre-bid / pre-quote meeting or site visit. The November 16, 2026 questions deadline is not a meeting.",
+      "evidence_ids": [],
+      "match_terms": []
+    },
+    "Installation": {
+      "value": "Not required; District laboratory IT staff will install and image all equipment (vendor removes packaging at delivery)",
+      "sources": [
+        {"file": "SYN-MLPHL-26-0088_Request_for_Quotation.pdf", "page": 4, "quote": "Vendor installation is NOT required. District laboratory IT staff will install and image all equipment."}
+      ],
+      "confidence": 1.0, "notes": "Explicitly not required (a stated value, not missing).",
+      "evidence_ids": ["B4-E10"],
+      "match_terms": [["not required", "no installation", "not be required"]]
+    },
+    "Bid Bond Requirement": {
+      "value": "Required: bid security of 5% of the total quoted price (bid bond or certified check); scanned copy with the emailed quote, original delivered by the due date",
+      "sources": [
+        {"file": "SYN-MLPHL-26-0088_Request_for_Quotation.pdf", "page": 2, "quote": "Each quote must be accompanied by bid security equal to five percent (5%) of the total quoted price, in the form of a bid bond from a surety licensed in the State of Exland (fictional) or a certified check."}
+      ],
+      "confidence": 1.0, "notes": "Addendum No. 1 Q3 reaffirms without change.",
+      "evidence_ids": ["B4-E11"],
+      "match_terms": [["5%", "five percent", "5 percent"]]
+    },
+    "Delivery Date": {
+      "value": "No later than 30 calendar days after receipt of the purchase order; FOB destination, inside delivery to Receiving Dock 3, Building C, 1200 Fennimore Road",
+      "sources": [
+        {"file": "SYN-MLPHL-26-0088_Request_for_Quotation.pdf", "page": 4, "quote": "no later than thirty (30) calendar days after receipt of the District's purchase order."},
+        {"file": "SYN-MLPHL-26-0088_Request_for_Quotation.pdf", "page": 4, "quote": "Delivery shall be FOB destination, inside delivery to Receiving Dock 3, Building C, 1200 Fennimore Road, Meridian Lakes, EX 00088"}
+      ],
+      "confidence": 1.0, "notes": "",
+      "evidence_ids": ["B4-E12", "B4-E13"],
+      "match_terms": [["30", "thirty"], ["purchase order", "ARO", "PO"]]
+    },
+    "Payment Terms": {
+      "value": "Net 45 days after receipt of a proper invoice for accepted equipment; invoices must reference the PO number and CLINs and be emailed to accountspayable@mlphl.example.org; partial shipments may be invoiced once accepted",
+      "sources": [
+        {"file": "SYN-MLPHL-26-0088_Request_for_Quotation.pdf", "page": 5, "quote": "Payment terms are Net 45 days after the District's receipt of a proper invoice for accepted equipment."},
+        {"file": "SYN-MLPHL-26-0088_Request_for_Quotation.pdf", "page": 5, "quote": "Invoices must reference the District purchase order number and each CLIN delivered, and must be emailed to accountspayable@mlphl.example.org."}
+      ],
+      "confidence": 1.0, "notes": "",
+      "evidence_ids": ["B4-E14", "B4-E15"],
+      "match_terms": [["Net 45", "net forty-five", "45 days"]]
+    },
+    "Any Additional Documentation Required": {
+      "value": "Mandatory: completed Pricing Schedule (Att. 2), Form A notarized Non-Collusion Affidavit, Form B Drug-Free Workplace Certification, Form C Debarment and Suspension Certification, Manufacturer's Certificate of Authorization, bid security. Optional: Form D Voluntary Small Business Self-Identification",
+      "sources": [
+        {"file": "SYN-MLPHL-26-0088_Request_for_Quotation.pdf", "page": 5, "quote": "(2) Form A Non-Collusion Affidavit, notarized (Attachment 3) - mandatory;"},
+        {"file": "SYN-MLPHL-26-0088_Request_for_Quotation.pdf", "page": 5, "quote": "(3) Form B Drug-Free Workplace Certification (Attachment 3) - mandatory;"},
+        {"file": "SYN-MLPHL-26-0088_Request_for_Quotation.pdf", "page": 5, "quote": "(4) Form C Debarment and Suspension Certification (Attachment 3) - mandatory;"},
+        {"file": "SYN-MLPHL-26-0088_Request_for_Quotation.pdf", "page": 5, "quote": "(7) Form D Voluntary Small Business Self-Identification (Attachment 3) - optional; completing Form D has no effect on evaluation."},
+        {"file": "SYN-MLPHL-26-0088_Attachment_3_Vendor_Affidavits.pdf", "page": 2, "quote": "FORM D - VOLUNTARY SMALL BUSINESS SELF-IDENTIFICATION (OPTIONAL)"}
+      ],
+      "confidence": 1.0, "notes": "Trap: Form D is optional; Forms A-C are mandatory.",
+      "evidence_ids": ["B4-E16", "B4-E17", "B4-E18", "B4-E19", "B4-E20"],
+      "match_terms": [["Non-Collusion"], ["Drug-Free"], ["Debarment"]]
+    },
+    "MFG for Registration": {
+      "value": "Orvane Systems (fictional): non-manufacturer vendors must be an Orvane Systems Authorized Healthcare Reseller and include a Manufacturer's Certificate of Authorization (MCA) with the quote",
+      "sources": [
+        {"file": "SYN-MLPHL-26-0088_Request_for_Quotation.pdf", "page": 3, "quote": "A vendor that is not the manufacturer must be an Orvane Systems Authorized Healthcare Reseller and must include a Manufacturer's Certificate of Authorization (MCA), issued by Orvane Systems, with its quote."}
+      ],
+      "confidence": 1.0, "notes": "",
+      "evidence_ids": ["B4-E22"],
+      "match_terms": [["Orvane"], ["Authorized Healthcare Reseller", "Certificate of Authorization", "MCA"]]
+    },
+    "Contract or Cooperative to use": {
+      "value": "Lakes Region Cooperative Purchasing Alliance (LRCPA) contract LRCPA-IT-2025-019 (fictional); quotes only from active LRCPA awardees at or below contract pricing",
+      "sources": [
+        {"file": "SYN-MLPHL-26-0088_Request_for_Quotation.pdf", "page": 1, "quote": "Quotes are solicited only from vendors holding an active award under the fictional Lakes Region Cooperative Purchasing Alliance (LRCPA) contract LRCPA-IT-2025-019"},
+        {"file": "SYN-MLPHL-26-0088_Procurement_Notice.html", "page": null, "quote": "Purchasing vehicle LRCPA contract LRCPA-IT-2025-019 (fictional cooperative)"}
+      ],
+      "confidence": 1.0, "notes": "",
+      "evidence_ids": ["B4-E23", "B4-E24"],
+      "match_terms": [["LRCPA-IT-2025-019"]]
+    },
+    "Model_no": {
+      "value": "Orvane LabStation T7 (CLIN 0001); Orvane ClearView 27M (CLIN 0002); Orvane PowerGuard 1000 (optional CLIN 0003)",
+      "sources": [
+        {"file": "SYN-MLPHL-26-0088_Request_for_Quotation.pdf", "page": 3, "quote": "CLIN 0001 - Laboratory Analysis Workstation, Orvane LabStation T7 (fictional manufacturer Orvane Systems). Quantity: 24 each. Required."},
+        {"file": "SYN-MLPHL-26-0088_Request_for_Quotation.pdf", "page": 3, "quote": "CLIN 0002 - Clinical Review Display, 27-inch 4K, Orvane ClearView 27M. Quantity: 48 each (two per workstation). Required."}
+      ],
+      "confidence": 1.0, "notes": "Trap: ClearView 27M (acceptable) vs ClearView 27S (not acceptable).",
+      "evidence_ids": ["B4-E25", "B4-E26"],
+      "match_terms": [["LabStation T7"], ["ClearView 27M"]]
+    },
+    "Part_no": {
+      "value": "OLS-T7-64-W11 (workstation; revised by Addendum No. 2 from OLS-T7-32-W11); OCV-27M-4K (display); OPG-1000-UD (optional UPS)",
+      "sources": [
+        {"file": "SYN-MLPHL-26-0088_Addendum_No_2.pdf", "page": 1, "quote": "The memory requirement is revised to 64 GB DDR5 ECC (2 x 32 GB), and the corresponding Manufacturer Part Number is revised to OLS-T7-64-W11."},
+        {"file": "SYN-MLPHL-26-0088_Attachment_1_Workstation_Spec_Sheet.pdf", "page": 2, "quote": "Manufacturer Part Number: OCV-27M-4K"},
+        {"file": "SYN-MLPHL-26-0088_Attachment_1_Workstation_Spec_Sheet.pdf", "page": 3, "quote": "Manufacturer Part Number: OPG-1000-UD"}
+      ],
+      "confidence": 1.0, "notes": "Secondary-document-only field: part numbers never appear in the base RFQ.",
+      "secondary_document_only": true,
+      "evidence_ids": ["B4-E34", "B4-E30", "B4-E31"],
+      "match_terms": [["OLS-T7-64-W11"], ["OCV-27M-4K"]]
+    },
+    "Product": {
+      "value": "CLIN 0001: 30 Orvane LabStation T7 laboratory analysis workstations (revised from 24 by Addendum No. 2); CLIN 0002: 60 Orvane ClearView 27M clinical review displays (revised from 48); CLIN 0003 (optional): 24 Orvane PowerGuard 1000 under-desk UPS",
+      "sources": [
+        {"file": "SYN-MLPHL-26-0088_Addendum_No_2.pdf", "page": 1, "quote": "The quantity for CLIN 0001 is revised to 30 each."},
+        {"file": "SYN-MLPHL-26-0088_Addendum_No_2.pdf", "page": 1, "quote": "the quantity for CLIN 0002 is revised from 48 each to 60 each."},
+        {"file": "SYN-MLPHL-26-0088_Request_for_Quotation.pdf", "page": 3, "quote": "CLIN 0003 - Under-Desk Uninterruptible Power Supply, Orvane PowerGuard 1000. Quantity: 24 each. OPTIONAL - vendors may choose not to quote CLIN 0003 without penalty"}
+      ],
+      "confidence": 1.0, "notes": "Quantities revised by Addendum No. 2.",
+      "evidence_ids": ["B4-E32", "B4-E33", "B4-E27"],
+      "match_terms": [["30"], ["60"], ["workstation"], ["display"]]
+    },
+    "contact_info": {
+      "value": "Priya Castellanos (fictional), Contract Specialist, Procurement & Contracts Unit, 1200 Fennimore Road, Building C, Meridian Lakes, EX 00088; (555) 010-8826; priya.castellanos@mlphl.example.org",
+      "sources": [
+        {"file": "SYN-MLPHL-26-0088_Request_for_Quotation.pdf", "page": 2, "quote": "Priya Castellanos (fictional), Contract Specialist, Procurement & Contracts Unit, 1200 Fennimore Road, Building C, Meridian Lakes, EX 00088. Telephone (555) 010-8826. Email priya.castellanos@mlphl.example.org."},
+        {"file": "SYN-MLPHL-26-0088_Procurement_Notice.html", "page": null, "quote": "Priya Castellanos (fictional), Contract Specialist, (555) 010-8826, priya.castellanos@mlphl.example.org"}
+      ],
+      "confidence": 1.0, "notes": "",
+      "evidence_ids": ["B4-E36", "B4-E37"],
+      "match_terms": [["Priya Castellanos"], ["priya.castellanos@mlphl.example.org", "010-8826"]]
+    },
+    "company_name": {
+      "value": "Meridian Lakes Public Health Laboratory District (fictional)",
+      "sources": [
+        {"file": "SYN-MLPHL-26-0088_Request_for_Quotation.pdf", "page": 1, "quote": "The Meridian Lakes Public Health Laboratory District (\"the District\") requests quotations"}
+      ],
+      "confidence": 1.0, "notes": "",
+      "evidence_ids": ["B4-E38"],
+      "match_terms": [["Meridian Lakes Public Health Laboratory District"]]
+    },
+    "Bid Summary": {
+      "value": "RFQ for laboratory analysis workstations, 4K clinical review displays and optional under-desk UPS units for molecular diagnostics and microbiology laboratories, open only to LRCPA contract holders",
+      "sources": [
+        {"file": "SYN-MLPHL-26-0088_Request_for_Quotation.pdf", "page": 1, "quote": "The Meridian Lakes Public Health Laboratory District (\"the District\") requests quotations for high-performance analysis workstations, clinical review displays, and optional under-desk uninterruptible power supplies for its molecular diagnostics and microbiology laboratories."}
+      ],
+      "confidence": 1.0, "notes": "",
+      "evidence_ids": ["B4-E38"],
+      "match_terms": [["workstation"], ["display"]]
+    },
+    "Product Specification": {
+      "value": "LabStation T7: x86-64 >= 12 cores >= 2.4 GHz; 64 GB DDR5 ECC (revised from 32 GB by Addendum No. 2); 1 TB TCG Opal self-encrypting NVMe + 2 TB NVMe; 8 GB discrete GPU; 2 x 2.5GbE; Windows 11 Enterprise; 290 x 95 x 300 mm; <= 5.2 kg; <= 28 dBA; 500 W 80 PLUS Platinum. ClearView 27M: 27 in (686 mm), 3840 x 2160, 350 cd/m2, DICOM Part 14",
+      "sources": [
+        {"file": "SYN-MLPHL-26-0088_Addendum_No_2.pdf", "page": 1, "quote": "The memory requirement is revised to 64 GB DDR5 ECC (2 x 32 GB), and the corresponding Manufacturer Part Number is revised to OLS-T7-64-W11."},
+        {"file": "SYN-MLPHL-26-0088_Attachment_1_Workstation_Spec_Sheet.pdf", "page": 1, "quote": "Processor: x86-64, minimum 12 physical cores, base frequency at least 2.4 GHz"},
+        {"file": "SYN-MLPHL-26-0088_Attachment_1_Workstation_Spec_Sheet.pdf", "page": 2, "quote": "Resolution: 3840 x 2160"}
+      ],
+      "confidence": 1.0, "notes": "Memory revised by Addendum No. 2.",
+      "evidence_ids": ["B4-E34", "B4-E39", "B4-E40"],
+      "match_terms": [["64 GB", "64GB"], ["3840 x 2160", "3840x2160", "4K"]]
+    }
+  },
+  "addendum_changes": [
+    {
+      "field_name": "Product",
+      "original_value": "CLIN 0001: 24 workstations; CLIN 0002: 48 displays",
+      "new_value": "CLIN 0001: 30 workstations; CLIN 0002: 60 displays",
+      "source_file": "SYN-MLPHL-26-0088_Addendum_No_2.pdf",
+      "source_page": 1,
+      "reason": "Addendum No. 2 Changes 1-2 revise CLIN 0001 and CLIN 0002 quantities.",
+      "quote": "The quantity for CLIN 0001 is revised to 30 each.",
+      "accepted_field_names": ["Product", "Bid Summary", "Model_no", "Product Specification"],
+      "original_value_terms": [["24"]],
+      "new_value_terms": [["30"]],
+      "original_evidence_ids": ["B4-E25", "B4-E26", "B4-E35"],
+      "new_evidence_ids": ["B4-E32", "B4-E33"]
+    },
+    {
+      "field_name": "Product Specification",
+      "original_value": "Memory: 32 GB DDR5 ECC (2 x 16 GB)",
+      "new_value": "Memory: 64 GB DDR5 ECC (2 x 32 GB)",
+      "source_file": "SYN-MLPHL-26-0088_Addendum_No_2.pdf",
+      "source_page": 1,
+      "reason": "Addendum No. 2 Change 3 revises the CLIN 0001 memory requirement.",
+      "quote": "The memory requirement is revised to 64 GB DDR5 ECC (2 x 32 GB), and the corresponding Manufacturer Part Number is revised to OLS-T7-64-W11.",
+      "accepted_field_names": ["Product Specification"],
+      "original_value_terms": [["32 GB", "32GB"]],
+      "new_value_terms": [["64 GB", "64GB"]],
+      "original_evidence_ids": ["B4-E29"],
+      "new_evidence_ids": ["B4-E34"]
+    },
+    {
+      "field_name": "Part_no",
+      "original_value": "OLS-T7-32-W11",
+      "new_value": "OLS-T7-64-W11",
+      "source_file": "SYN-MLPHL-26-0088_Addendum_No_2.pdf",
+      "source_page": 1,
+      "reason": "Addendum No. 2 Change 3 revises the CLIN 0001 manufacturer part number.",
+      "quote": "The memory requirement is revised to 64 GB DDR5 ECC (2 x 32 GB), and the corresponding Manufacturer Part Number is revised to OLS-T7-64-W11.",
+      "accepted_field_names": ["Part_no", "Model_no"],
+      "original_value_terms": [["OLS-T7-32-W11"]],
+      "new_value_terms": [["OLS-T7-64-W11"]],
+      "original_evidence_ids": ["B4-E28"],
+      "new_evidence_ids": ["B4-E34"]
+    }
+  ],
+  "validation": {"passed": 20, "failed": 0, "not_found": 1},
+  "fixture_metadata": {
+    "synthetic": true,
+    "notice": "SYNTHETIC EVALUATION FIXTURE. Fictional agency, people, products and contacts. Not an actual solicitation.",
+    "solicitation_number": "SYN-MLPHL-26-0088",
+    "source_folder": "data/tests/fixtures/additional_bids/Bid4_Test",
+    "documents": [
+      {"file": "SYN-MLPHL-26-0088_Request_for_Quotation.pdf", "format": "pdf", "pages": 5, "expected_doc_type": "rfp", "expected_addendum_number": null},
+      {"file": "SYN-MLPHL-26-0088_Attachment_1_Workstation_Spec_Sheet.pdf", "format": "pdf", "pages": 3, "expected_doc_type": "specs", "expected_addendum_number": null},
+      {"file": "SYN-MLPHL-26-0088_Attachment_2_Pricing_Schedule.pdf", "format": "pdf", "pages": 2, "expected_doc_type": "rfp", "expected_addendum_number": null,
+       "doc_type_note": "The parser has no 'pricing' type; content-based classification ('Solicitation No.') yields 'rfp'."},
+      {"file": "SYN-MLPHL-26-0088_Attachment_3_Vendor_Affidavits.pdf", "format": "pdf", "pages": 2, "expected_doc_type": "affidavit", "expected_addendum_number": null},
+      {"file": "SYN-MLPHL-26-0088_Addendum_No_1.pdf", "format": "pdf", "pages": 1, "expected_doc_type": "addendum", "expected_addendum_number": 1},
+      {"file": "SYN-MLPHL-26-0088_Addendum_No_2.pdf", "format": "pdf", "pages": 2, "expected_doc_type": "addendum", "expected_addendum_number": 2},
+      {"file": "SYN-MLPHL-26-0088_Procurement_Notice.html", "format": "html", "pages": null, "expected_doc_type": "bid_page", "expected_addendum_number": null,
+       "sections": ["Procurement Notice: SYN-MLPHL-26-0088", "Solicitation Summary", "Schedule", "How to Respond", "Buyer Contact", "Notice History"]}
+    ],
+    "null_fields": ["Pre Bid Meeting"],
+    "unchanged_by_addendum": ["Due Date", "Bid Bond Requirement"],
+    "derivation": "Values and quotes were authored by hand from generate_fixtures.py text and verified against DocumentParser output by tests/test_additional_bid_fixtures.py. No LLM output was used."
+  },
+  "evidence": {
+    "B4-E01": {"file": "SYN-MLPHL-26-0088_Request_for_Quotation.pdf", "page": 1, "section": null, "quote": "Solicitation No. SYN-MLPHL-26-0088 Laboratory Analysis Workstations and Clinical Review Displays"},
+    "B4-E02": {"file": "SYN-MLPHL-26-0088_Procurement_Notice.html", "page": null, "section": "Solicitation Summary", "quote": "Solicitation No. SYN-MLPHL-26-0088 Type Request for Quotation"},
+    "B4-E03": {"file": "SYN-MLPHL-26-0088_Request_for_Quotation.pdf", "page": 1, "section": null, "quote": "Quote Due: December 3, 2026, 11:00 AM Central Time (CT)"},
+    "B4-E04": {"file": "SYN-MLPHL-26-0088_Request_for_Quotation.pdf", "page": 2, "section": null, "quote": "Quotes must be received in the District's mailbox by December 3, 2026, 11:00 AM Central Time (CT)."},
+    "B4-E05": {"file": "SYN-MLPHL-26-0088_Procurement_Notice.html", "page": null, "section": "Schedule", "quote": "Quotes due: December 3, 2026, 11:00 AM CT"},
+    "B4-E06": {"file": "SYN-MLPHL-26-0088_Addendum_No_1.pdf", "page": 1, "section": null, "quote": "A1. No. The quote due date of December 3, 2026, 11:00 AM Central Time (CT) remains unchanged."},
+    "B4-E07": {"file": "SYN-MLPHL-26-0088_Request_for_Quotation.pdf", "page": 2, "section": null, "quote": "Quotes shall be submitted by email only to quotes@mlphl.example.org."},
+    "B4-E08": {"file": "SYN-MLPHL-26-0088_Request_for_Quotation.pdf", "page": 2, "section": null, "quote": "Quotes delivered by hand, mail, fax, or any web portal will be rejected."},
+    "B4-E09": {"file": "SYN-MLPHL-26-0088_Request_for_Quotation.pdf", "page": 5, "section": null, "quote": "The award will result in a fixed-price agreement with an initial term of twenty-four (24) months from the award date, with one (1) optional twelve (12) month extension at the District's discretion."},
+    "B4-E10": {"file": "SYN-MLPHL-26-0088_Request_for_Quotation.pdf", "page": 4, "section": null, "quote": "Vendor installation is NOT required. District laboratory IT staff will install and image all equipment."},
+    "B4-E11": {"file": "SYN-MLPHL-26-0088_Request_for_Quotation.pdf", "page": 2, "section": null, "quote": "Each quote must be accompanied by bid security equal to five percent (5%) of the total quoted price, in the form of a bid bond from a surety licensed in the State of Exland (fictional) or a certified check."},
+    "B4-E12": {"file": "SYN-MLPHL-26-0088_Request_for_Quotation.pdf", "page": 4, "section": null, "quote": "no later than thirty (30) calendar days after receipt of the District's purchase order."},
+    "B4-E13": {"file": "SYN-MLPHL-26-0088_Request_for_Quotation.pdf", "page": 4, "section": null, "quote": "Delivery shall be FOB destination, inside delivery to Receiving Dock 3, Building C, 1200 Fennimore Road, Meridian Lakes, EX 00088"},
+    "B4-E14": {"file": "SYN-MLPHL-26-0088_Request_for_Quotation.pdf", "page": 5, "section": null, "quote": "Payment terms are Net 45 days after the District's receipt of a proper invoice for accepted equipment."},
+    "B4-E15": {"file": "SYN-MLPHL-26-0088_Request_for_Quotation.pdf", "page": 5, "section": null, "quote": "Invoices must reference the District purchase order number and each CLIN delivered, and must be emailed to accountspayable@mlphl.example.org."},
+    "B4-E16": {"file": "SYN-MLPHL-26-0088_Request_for_Quotation.pdf", "page": 5, "section": null, "quote": "(2) Form A Non-Collusion Affidavit, notarized (Attachment 3) - mandatory;"},
+    "B4-E17": {"file": "SYN-MLPHL-26-0088_Request_for_Quotation.pdf", "page": 5, "section": null, "quote": "(3) Form B Drug-Free Workplace Certification (Attachment 3) - mandatory;"},
+    "B4-E18": {"file": "SYN-MLPHL-26-0088_Request_for_Quotation.pdf", "page": 5, "section": null, "quote": "(4) Form C Debarment and Suspension Certification (Attachment 3) - mandatory;"},
+    "B4-E19": {"file": "SYN-MLPHL-26-0088_Request_for_Quotation.pdf", "page": 5, "section": null, "quote": "(7) Form D Voluntary Small Business Self-Identification (Attachment 3) - optional; completing Form D has no effect on evaluation."},
+    "B4-E20": {"file": "SYN-MLPHL-26-0088_Attachment_3_Vendor_Affidavits.pdf", "page": 2, "section": null, "quote": "FORM D - VOLUNTARY SMALL BUSINESS SELF-IDENTIFICATION (OPTIONAL)"},
+    "B4-E21": {"file": "SYN-MLPHL-26-0088_Attachment_3_Vendor_Affidavits.pdf", "page": 1, "section": null, "quote": "FORM A - NON-COLLUSION AFFIDAVIT (MANDATORY - MUST BE NOTARIZED)"},
+    "B4-E22": {"file": "SYN-MLPHL-26-0088_Request_for_Quotation.pdf", "page": 3, "section": null, "quote": "A vendor that is not the manufacturer must be an Orvane Systems Authorized Healthcare Reseller and must include a Manufacturer's Certificate of Authorization (MCA), issued by Orvane Systems, with its quote."},
+    "B4-E23": {"file": "SYN-MLPHL-26-0088_Request_for_Quotation.pdf", "page": 1, "section": null, "quote": "Quotes are solicited only from vendors holding an active award under the fictional Lakes Region Cooperative Purchasing Alliance (LRCPA) contract LRCPA-IT-2025-019"},
+    "B4-E24": {"file": "SYN-MLPHL-26-0088_Procurement_Notice.html", "page": null, "section": "Solicitation Summary", "quote": "Purchasing vehicle LRCPA contract LRCPA-IT-2025-019 (fictional cooperative)"},
+    "B4-E25": {"file": "SYN-MLPHL-26-0088_Request_for_Quotation.pdf", "page": 3, "section": null, "quote": "CLIN 0001 - Laboratory Analysis Workstation, Orvane LabStation T7 (fictional manufacturer Orvane Systems). Quantity: 24 each. Required."},
+    "B4-E26": {"file": "SYN-MLPHL-26-0088_Request_for_Quotation.pdf", "page": 3, "section": null, "quote": "CLIN 0002 - Clinical Review Display, 27-inch 4K, Orvane ClearView 27M. Quantity: 48 each (two per workstation). Required."},
+    "B4-E27": {"file": "SYN-MLPHL-26-0088_Request_for_Quotation.pdf", "page": 3, "section": null, "quote": "CLIN 0003 - Under-Desk Uninterruptible Power Supply, Orvane PowerGuard 1000. Quantity: 24 each. OPTIONAL - vendors may choose not to quote CLIN 0003 without penalty"},
+    "B4-E28": {"file": "SYN-MLPHL-26-0088_Attachment_1_Workstation_Spec_Sheet.pdf", "page": 1, "section": null, "quote": "Manufacturer Part Number: OLS-T7-32-W11"},
+    "B4-E29": {"file": "SYN-MLPHL-26-0088_Attachment_1_Workstation_Spec_Sheet.pdf", "page": 1, "section": null, "quote": "Memory: 32 GB DDR5 ECC (2 x 16 GB), expandable to 128 GB"},
+    "B4-E30": {"file": "SYN-MLPHL-26-0088_Attachment_1_Workstation_Spec_Sheet.pdf", "page": 2, "section": null, "quote": "Manufacturer Part Number: OCV-27M-4K"},
+    "B4-E31": {"file": "SYN-MLPHL-26-0088_Attachment_1_Workstation_Spec_Sheet.pdf", "page": 3, "section": null, "quote": "Manufacturer Part Number: OPG-1000-UD"},
+    "B4-E32": {"file": "SYN-MLPHL-26-0088_Addendum_No_2.pdf", "page": 1, "section": null, "quote": "The quantity for CLIN 0001 is revised to 30 each."},
+    "B4-E33": {"file": "SYN-MLPHL-26-0088_Addendum_No_2.pdf", "page": 1, "section": null, "quote": "the quantity for CLIN 0002 is revised from 48 each to 60 each."},
+    "B4-E34": {"file": "SYN-MLPHL-26-0088_Addendum_No_2.pdf", "page": 1, "section": null, "quote": "The memory requirement is revised to 64 GB DDR5 ECC (2 x 32 GB), and the corresponding Manufacturer Part Number is revised to OLS-T7-64-W11."},
+    "B4-E35": {"file": "SYN-MLPHL-26-0088_Addendum_No_2.pdf", "page": 1, "section": null, "quote": "Article 3 of the RFQ and Attachment 2 listed CLIN 0001 Quantity: 24 each."},
+    "B4-E36": {"file": "SYN-MLPHL-26-0088_Request_for_Quotation.pdf", "page": 2, "section": null, "quote": "Priya Castellanos (fictional), Contract Specialist, Procurement & Contracts Unit, 1200 Fennimore Road, Building C, Meridian Lakes, EX 00088. Telephone (555) 010-8826. Email priya.castellanos@mlphl.example.org."},
+    "B4-E37": {"file": "SYN-MLPHL-26-0088_Procurement_Notice.html", "page": null, "section": "Buyer Contact", "quote": "Priya Castellanos (fictional), Contract Specialist, (555) 010-8826, priya.castellanos@mlphl.example.org"},
+    "B4-E38": {"file": "SYN-MLPHL-26-0088_Request_for_Quotation.pdf", "page": 1, "section": null, "quote": "The Meridian Lakes Public Health Laboratory District (\"the District\") requests quotations for high-performance analysis workstations, clinical review displays, and optional under-desk uninterruptible power supplies for its molecular diagnostics and microbiology laboratories."},
+    "B4-E39": {"file": "SYN-MLPHL-26-0088_Attachment_1_Workstation_Spec_Sheet.pdf", "page": 1, "section": null, "quote": "Processor: x86-64, minimum 12 physical cores, base frequency at least 2.4 GHz"},
+    "B4-E40": {"file": "SYN-MLPHL-26-0088_Attachment_1_Workstation_Spec_Sheet.pdf", "page": 2, "section": null, "quote": "Resolution: 3840 x 2160"},
+    "B4-E42": {"file": "SYN-MLPHL-26-0088_Request_for_Quotation.pdf", "page": 4, "section": null, "quote": "6.1 Workstations and displays (CLINs 0001 and 0002) require a five (5) year manufacturer warranty with on-site, next-business-day parts and labor."},
+    "B4-E43": {"file": "SYN-MLPHL-26-0088_Request_for_Quotation.pdf", "page": 4, "section": null, "quote": "This keep-your-drive provision is mandatory."},
+    "B4-E44": {"file": "SYN-MLPHL-26-0088_Request_for_Quotation.pdf", "page": 4, "section": null, "quote": "6.3 The optional UPS (CLIN 0003), if quoted, requires a three (3) year warranty including the battery."},
+    "B4-E45": {"file": "SYN-MLPHL-26-0088_Request_for_Quotation.pdf", "page": 2, "section": null, "quote": "Quoted prices shall remain firm for ninety (90) calendar days after the quote due date"},
+    "B4-E46": {"file": "SYN-MLPHL-26-0088_Addendum_No_2.pdf", "page": 1, "section": null, "quote": "All other requirements, including the quote due date, remain unchanged."},
+    "B4-E47": {"file": "SYN-MLPHL-26-0088_Addendum_No_1.pdf", "page": 1, "section": null, "quote": "A2. No. CLIN 0003 remains an optional line item."},
+    "B4-E50": {"file": "SYN-MLPHL-26-0088_Request_for_Quotation.pdf", "page": 2, "section": null, "quote": "Vendors may email questions to priya.castellanos@mlphl.example.org until November 16, 2026, 5:00 PM CT."}
+  }
+}

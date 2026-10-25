@@ -1,0 +1,67 @@
+version: "3.8"
+
+services:
+  api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+      target: api
+    container_name: rfp-api-backend
+    ports:
+      - "8000:8000"
+    environment:
+      - GEMINI_API_KEY=${GEMINI_API_KEY}
+      - GEMINI_MODEL=${GEMINI_MODEL:-gemini-3.5-flash}
+      - API_HOST=0.0.0.0
+      - API_PORT=8000
+      - CHROMA_PERSIST_DIR=/app/data/index/chroma
+      - BM25_PERSIST_DIR=/app/data/index/bm25
+      - DATA_RAW_DIR=/app/data/raw
+      - OUTPUTS_DIR=/app/outputs
+      - REPORTS_DIR=/app/reports
+      - LOGS_DIR=/app/logs
+      - TELEMETRY_DB_PATH=/app/data/telemetry.db
+      - SEMANTIC_CACHE_ENABLED=true
+    volumes:
+      - ./data/raw:/app/data/raw
+      - ./data/index:/app/data/index
+      - ./data:/app/data
+      - ./outputs:/app/outputs
+      - ./reports:/app/reports
+      - ./logs:/app/logs
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8000/health"]
+      interval: 15s
+      timeout: 5s
+      retries: 3
+      start_period: 10s
+
+  ui:
+    build:
+      context: .
+      dockerfile: Dockerfile
+      target: ui
+    container_name: rfp-streamlit-ui
+    ports:
+      - "8501:8501"
+    environment:
+      - RFP_API_BASE_URL=http://api:8000
+      - STREAMLIT_SERVER_PORT=8501
+      - STREAMLIT_SERVER_ADDRESS=0.0.0.0
+      - STREAMLIT_SERVER_HEADLESS=true
+    depends_on:
+      api:
+        condition: service_healthy
+    volumes:
+      - ./data/raw:/app/data/raw:ro
+      - ./outputs:/app/outputs:ro
+      - ./reports:/app/reports:ro
+      - ./config:/app/config:ro
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8501/_stcore/health"]
+      interval: 15s
+      timeout: 5s
+      retries: 3
+      start_period: 10s

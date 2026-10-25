@@ -1,0 +1,268 @@
+{
+  "bid_id": "Bid2",
+  "fields": {
+    "Bid Number": {
+      "value": "BPM044557",
+      "sources": [
+        {
+          "file": "Dell Laptops w_Extended Warranty - Bid Information - {3} _ BidNet Direct.html",
+          "page": null,
+          "quote": "Solicitation Number BPM044557",
+          "chunk_id": null
+        }
+      ],
+      "confidence": 1.0,
+      "notes": "Also referenced as PORFP Number #E20P4600040 in PORFP_-_Dell_Laptop_Final.pdf"
+    },
+    "Title": {
+      "value": "Dell Laptops w/Extended Warranty",
+      "sources": [
+        {
+          "file": "Dell Laptops w_Extended Warranty - Bid Information - {3} _ BidNet Direct.html",
+          "page": null,
+          "quote": "Title Dell Laptops w/Extended Warranty",
+          "chunk_id": null
+        }
+      ],
+      "confidence": 1.0,
+      "notes": ""
+    },
+    "Bid Submission Type": {
+      "value": "Purchase Order Request for Proposal (PORFP) responses will only be accepted through the State's eMaryland Marketplace Advantage (eMMA) e-Procurement system.",
+      "sources": [
+        {
+          "file": "PORFP_-_Dell_Laptop_Final.pdf",
+          "page": 1,
+          "quote": "Purchase Order Request for Proposal (PORFP) responses will only be accepted through the State's eMaryland Marketplace Advantage (eMMA) e-Procurement system.",
+          "chunk_id": null
+        }
+      ],
+      "confidence": 1.0,
+      "notes": ""
+    },
+    "contact_info": {
+      "value": "Tamaira Hawkins, Phone: 410-260-7533, Email: thawkins@treasurer.state.md.us, Mailing Address: MD State Treasurer\u2019s Office, 80 Calvert Street, Room 109, Annapolis, MD 21401",
+      "sources": [
+        {
+          "file": "PORFP_-_Dell_Laptop_Final.pdf",
+          "page": 3,
+          "quote": "Agency POC Name:\nTamaira Hawkins\nAgency POC\nPhone Number:\n410-260-7533\nAgency POC Email\nAddress:\nthawkins@treasurer.state.md\n.us\nAgency POC Mailing\nAddress:\nMD State Treasurer\u2019s Office\n80 Calvert Street, Room 109\nAnnapolis, MD 21401",
+          "chunk_id": null
+        }
+      ],
+      "confidence": 1.0,
+      "notes": ""
+    },
+    "company_name": {
+      "value": "State of Maryland Treasurer's Office",
+      "sources": [
+        {
+          "file": "Dell Laptops w_Extended Warranty - Bid Information - {3} _ BidNet Direct.html",
+          "page": null,
+          "quote": "Issuing Organization State of Maryland Treasurer's Office",
+          "chunk_id": null
+        }
+      ],
+      "confidence": 1.0,
+      "notes": "Refers to the issuing organization/agency."
+    },
+    "Due Date": {
+      "value": "06/10/2024 at 2:00 PM EDT",
+      "sources": [
+        {
+          "file": "PORFP_-_Dell_Laptop_Final.pdf",
+          "page": 1,
+          "quote": "PROPOSAL DUE DATE and TIME: 06/10/2024",
+          "chunk_id": null
+        },
+        {
+          "file": "Dell Laptops w_Extended Warranty - Bid Information - {3} _ BidNet Direct.html",
+          "page": null,
+          "quote": "Closing Date 06/10/2024 02:00 PM EDT",
+          "chunk_id": null
+        }
+      ],
+      "confidence": 1.0,
+      "notes": ""
+    },
+    "Term of Bid": {
+      "value": "90 days after the set due date",
+      "sources": [
+        {
+          "file": "PORFP_-_Dell_Laptop_Final.pdf",
+          "page": 2,
+          "quote": "3. Please allow proposals/quotes provided in response to this PORFP to be valid for at least 90 days after the set due date above.",
+          "chunk_id": null
+        }
+      ],
+      "confidence": 1.0,
+      "notes": "Refers to bid validity/proposal validity period."
+    },
+    "Pre Bid Meeting": {
+      "value": null,
+      "sources": [],
+      "confidence": 0.0,
+      "notes": "Not found in documents"
+    },
+    "Delivery Date": {
+      "value": "Within 45 days of Award",
+      "sources": [
+        {
+          "file": "PORFP_-_Dell_Laptop_Final.pdf",
+          "page": 2,
+          "quote": "9. Delivery within 45 days of Award.",
+          "chunk_id": null
+        }
+      ],
+      "confidence": 1.0,
+      "notes": ""
+    },
+    "Payment Terms": {
+      "value": null,
+      "sources": [],
+      "confidence": 0.0,
+      "notes": "Not found in documents"
+    },
+    "Bid Bond Requirement": {
+      "value": null,
+      "sources": [],
+      "confidence": 0.0,
+      "notes": "Not found in documents"
+    },
+    "Installation": {
+      "value": null,
+      "sources": [],
+      "confidence": 0.0,
+      "notes": "Not found in documents"
+    },
+    "Any Additional Documentation Required": {
+      "value": "Letter of Authorization (LOA) from the Manufacturer or Distributor, Mercury Affidavit, Warranty certificate or Affidavit, Proof of delivery including packing slip or delivery confirmation, and equipment serial numbers.",
+      "sources": [
+        {
+          "file": "PORFP_-_Dell_Laptop_Final.pdf",
+          "page": 2,
+          "quote": "4. The Master Contractor must be an authorized reseller for Dell. The state reserves the right to request a Letter of Authorization (LOA) from the Manufacturer or Distributor.",
+          "chunk_id": null
+        },
+        {
+          "file": "PORFP_-_Dell_Laptop_Final.pdf",
+          "page": 2,
+          "quote": "8. The Master Contractor must provide a Mercury Affidavit: https://doit.maryland.gov/contracts/Documents/hardware_contract/hwmercury_affidavit.pdf",
+          "chunk_id": null
+        },
+        {
+          "file": "PORFP_-_Dell_Laptop_Final.pdf",
+          "page": 2,
+          "quote": "3. Proof of delivery including packing slip or delivery confirmation, and equipment serial numbers.",
+          "chunk_id": null
+        },
+        {
+          "file": "PORFP_-_Dell_Laptop_Final.pdf",
+          "page": 3,
+          "quote": "Warranty certificate or Affidavit to be presented upon award",
+          "chunk_id": null
+        }
+      ],
+      "confidence": 1.0,
+      "notes": ""
+    },
+    "MFG for Registration": {
+      "value": "Dell",
+      "sources": [
+        {
+          "file": "PORFP_-_Dell_Laptop_Final.pdf",
+          "page": 1,
+          "quote": "Manufacturer Name Dell",
+          "chunk_id": null
+        }
+      ],
+      "confidence": 1.0,
+      "notes": ""
+    },
+    "Contract or Cooperative to use": {
+      "value": "Desktop, Laptop and Tablet 2015 Master Contract, 060B5400007",
+      "sources": [
+        {
+          "file": "PORFP_-_Dell_Laptop_Final.pdf",
+          "page": 1,
+          "quote": "Only Master Contractors that are awarded a contract under the Desktop, Laptop and Tablet 2015 Master Contract, 060B5400007, are eligible to submit a bid in response to this secondary competition Purchase Order Request for Proposal (PORFP).",
+          "chunk_id": null
+        }
+      ],
+      "confidence": 1.0,
+      "notes": ""
+    },
+    "Model_no": {
+      "value": "Latitude 5550",
+      "sources": [
+        {
+          "file": "PORFP_-_Dell_Laptop_Final.pdf",
+          "page": 3,
+          "quote": "1. SI# CC7802 Dell\nLatitude 5550\nSI# CC7802 Dell Latitude\n5550\n*Laptops must be\nMicrosoft Copilot ready*\nSI# CC7802\n30\n06/10/2024\n2. Dell Thunderbolt 4\nDock \u2013 WD22TB4\nDell Thunderbolt 4 Dock \u2013\nWD22TB4\nWD22TB4\n30\n06/10/2024",
+          "chunk_id": null
+        }
+      ],
+      "confidence": 1.0,
+      "notes": ""
+    },
+    "Part_no": {
+      "value": "WD22TB4",
+      "sources": [
+        {
+          "file": "PORFP_-_Dell_Laptop_Final.pdf",
+          "page": 3,
+          "quote": "2. Dell Thunderbolt 4\nDock \u2013 WD22TB4\nDell Thunderbolt 4 Dock \u2013\nWD22TB4\nWD22TB4\n30\n06/10/2024",
+          "chunk_id": null
+        }
+      ],
+      "confidence": 0.9,
+      "notes": "Listed under Model # column for the dock."
+    },
+    "Product": {
+      "value": "Dell Latitude 5550 and Dell Thunderbolt 4 Dock \u2013 WD22TB4",
+      "sources": [
+        {
+          "file": "PORFP_-_Dell_Laptop_Final.pdf",
+          "page": 3,
+          "quote": "1. SI# CC7802 Dell\nLatitude 5550\nSI# CC7802 Dell Latitude\n5550\n*Laptops must be\nMicrosoft Copilot ready*\nSI# CC7802\n30\n06/10/2024\n2. Dell Thunderbolt 4\nDock \u2013 WD22TB4\nDell Thunderbolt 4 Dock \u2013\nWD22TB4\nWD22TB4\n30\n06/10/2024",
+          "chunk_id": null
+        }
+      ],
+      "confidence": 1.0,
+      "notes": ""
+    },
+    "Bid Summary": {
+      "value": "Office is in need of a refresh of laptops and must acquire enough laptops to accommodate MD529 employees who have been included in our staff as of June 1, 2023.",
+      "sources": [
+        {
+          "file": "PORFP_-_Dell_Laptop_Final.pdf",
+          "page": 3,
+          "quote": "Office is in need of a refresh of laptops and must acquire enough laptops to accommodate MD529 employees who have been included in our staff as of June 1, 2023.",
+          "chunk_id": null
+        }
+      ],
+      "confidence": 1.0,
+      "notes": ""
+    },
+    "Product Specification": {
+      "value": "Dell Latitude 5550 XCTO Base, Intel Core Ultra 5 125U processor, Windows 11 Pro, 16 GB DDR5, 256 GB SSD, 15.6\" FHD display, backlit keyboard, Wi-Fi 6E, 3-cell 54 Wh battery, 65W AC adapter.",
+      "sources": [
+        {
+          "file": "Dell_Laptop_Specs.pdf",
+          "page": 1,
+          "quote": "Dell Latitude 5550 XCTO Base\nIntel Core Ultra 5 125U processor (12 MB cache, 12 cores, 14\nthreads, up to 4.3 GHz Turbo)\nWindows 11 Pro...\n16 GB: 2 x 8 GB, DDR5, 5600 MT/s...\n256 GB, M.2 2230, TLC, Gen 4 PCIe NVMe, SSD\n15.6\", FHD 1920x1080, 60Hz, IPS, Non-Touch...",
+          "chunk_id": null
+        }
+      ],
+      "confidence": 1.0,
+      "notes": ""
+    }
+  },
+  "addendum_changes": [],
+  "validation": {
+    "passed": 20,
+    "failed": 0,
+    "not_found": 4
+  },
+  "cached": false
+}
